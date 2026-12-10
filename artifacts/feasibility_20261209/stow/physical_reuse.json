@@ -1,0 +1,693 @@
+{
+  "args": {
+    "part": "reuse",
+    "seeds": [
+      9100,
+      9101,
+      9102,
+      9103,
+      9104,
+      9105,
+      9106,
+      9107,
+      9108,
+      9109,
+      9110,
+      9111,
+      9112,
+      9113,
+      9114,
+      9115,
+      9116,
+      9117,
+      9118,
+      9119
+    ],
+    "controllers": [
+      "stage0",
+      "full_stroke",
+      "full_stroke_hard_press",
+      "full_then_slow"
+    ],
+    "extraction_seeds": [
+      9000,
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009
+    ],
+    "tag": ""
+  },
+  "extraction_seeds": [
+    9000,
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009
+  ],
+  "goal": [
+    "clear_of_walls(cube_a)",
+    "gripper_open()",
+    "in_region(cube_a,src_a)",
+    "in_region(cube_b,src_b)",
+    "not in_region(cube_a,pocket)",
+    "not in_region(cube_b,mouth)",
+    "not tcp_near(cube_a)",
+    "not tcp_near(cube_b)"
+  ],
+  "goal_equals_round2_goal": true,
+  "forward_effects": [
+    "not in_region(cube_a,src_a)"
+  ],
+  "learned_action": {
+    "name": "LEARNED[clear_of_walls(cube_a)]",
+    "pre": [
+      "in_region(cube_a,pocket)",
+      "in_region(cube_b,src_b)",
+      "tcp_near(cube_a)"
+    ],
+    "pre_absent": [
+      "clear_of_walls(cube_a)",
+      "gripper_open()",
+      "in_region(cube_a,src_a)",
+      "in_region(cube_b,mouth)",
+      "tcp_near(cube_b)"
+    ],
+    "add": [
+      "clear_of_walls(cube_a)"
+    ],
+    "delete": [
+      "in_region(cube_a,pocket)"
+    ],
+    "hole_for": null,
+    "learned_for": {
+      "atom": "clear_of_walls(cube_a)",
+      "polarity": "positive"
+    }
+  },
+  "summary": {
+    "episodes": 20,
+    "goal_met": 16,
+    "goal_met_boolean": 16,
+    "target_in_first_attempt": 16,
+    "target_within_3_attempts": 16,
+    "fence_breaks": 0,
+    "median_env_steps": 4.0
+  },
+  "rows": [
+    {
+      "seed": 9100,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.5883800507031793,
+      "b_err_mm": 2.2729117179902625
+    },
+    {
+      "seed": 9101,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.6022204810058716,
+      "b_err_mm": 0.9217435553684307
+    },
+    {
+      "seed": 9102,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 2.5060957931664967,
+      "b_err_mm": 3.09860202972126
+    },
+    {
+      "seed": 9103,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.82",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.149164774840173,
+      "b_err_mm": 0.0013189960972687478
+    },
+    {
+      "seed": 9104,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": false,
+      "goal_met_boolean": false,
+      "goal_unmet": [
+        "clear_of_walls(cube_a)",
+        "gripper_open()",
+        "not in_region(cube_a,pocket)",
+        "in_region(cube_a,src_a)",
+        "not tcp_near(cube_a)"
+      ],
+      "failed_at": "LEARNED[clear_of_walls(cube_a)]: precondition not met: not clear_of_walls(cube_a) (0.46), in_region(cube_a,pocket) (0.58)",
+      "learned_step": {
+        "ok": false,
+        "attempts": 0,
+        "detail": "precondition not met: not clear_of_walls(cube_a) (0.46), in_region(cube_a,pocket) (0.58)",
+        "fences_broken": [],
+        "env_steps": 0
+      },
+      "a_err_mm": 113.33563641941268,
+      "b_err_mm": 0.0013319756610376265
+    },
+    {
+      "seed": 9105,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.82",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 2.054349406588601,
+      "b_err_mm": 0.6143387944360085
+    },
+    {
+      "seed": 9106,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.55499330976997,
+      "b_err_mm": 0.0013212844293296988
+    },
+    {
+      "seed": 9107,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.83",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.4814619406374476,
+      "b_err_mm": 0.0013364714410885414
+    },
+    {
+      "seed": 9108,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.7053837212338876,
+      "b_err_mm": 1.091137454269808
+    },
+    {
+      "seed": 9109,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": false,
+      "goal_met_boolean": false,
+      "goal_unmet": [
+        "clear_of_walls(cube_a)",
+        "gripper_open()",
+        "not in_region(cube_a,pocket)",
+        "in_region(cube_a,src_a)",
+        "not tcp_near(cube_a)"
+      ],
+      "failed_at": "LEARNED[clear_of_walls(cube_a)]: precondition not met: not clear_of_walls(cube_a) (0.23)",
+      "learned_step": {
+        "ok": false,
+        "attempts": 0,
+        "detail": "precondition not met: not clear_of_walls(cube_a) (0.23)",
+        "fences_broken": [],
+        "env_steps": 0
+      },
+      "a_err_mm": 125.32607290445141,
+      "b_err_mm": 2.8157160996995865
+    },
+    {
+      "seed": 9110,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.90",
+        "fences_broken": [],
+        "env_steps": 5
+      },
+      "a_err_mm": 1.7919929826677792,
+      "b_err_mm": 0.0013255158404223866
+    },
+    {
+      "seed": 9111,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.82",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.900369075345852,
+      "b_err_mm": 0.7507579681231166
+    },
+    {
+      "seed": 9112,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.1708551024041802,
+      "b_err_mm": 0.21849842305313077
+    },
+    {
+      "seed": 9113,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.84",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.5198163310657375,
+      "b_err_mm": 0.0013256146805626545
+    },
+    {
+      "seed": 9114,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "clear_of_walls(cube_a)",
+        "gripper_open()",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": false,
+      "goal_met_boolean": false,
+      "goal_unmet": [
+        "clear_of_walls(cube_a)",
+        "not in_region(cube_a,pocket)",
+        "in_region(cube_a,src_a)"
+      ],
+      "failed_at": "pick(cube_a): precondition not met: clear_of_walls(cube_a) (0.50)",
+      "learned_step": null,
+      "a_err_mm": 114.5054012836989,
+      "b_err_mm": 0.001324428787404616
+    },
+    {
+      "seed": 9115,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "clear_of_walls(cube_a)",
+        "gripper_open()",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": false,
+      "goal_met_boolean": false,
+      "goal_unmet": [
+        "clear_of_walls(cube_a)",
+        "not in_region(cube_a,pocket)",
+        "in_region(cube_a,src_a)"
+      ],
+      "failed_at": "pick(cube_a): precondition not met: clear_of_walls(cube_a) (0.50)",
+      "learned_step": null,
+      "a_err_mm": 110.4727837684541,
+      "b_err_mm": 0.5407534747991196
+    },
+    {
+      "seed": 9116,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.83",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.637720031925915,
+      "b_err_mm": 1.3262999307672318
+    },
+    {
+      "seed": 9117,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.83",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 2.3778647993829805,
+      "b_err_mm": 6.063174962942416
+    },
+    {
+      "seed": 9118,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.83",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.4917612167353265,
+      "b_err_mm": 0.0013305603127613593
+    },
+    {
+      "seed": 9119,
+      "forward_rerolls": 0,
+      "measured_state": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)"
+      ],
+      "plan": [
+        "approach(cube_a)",
+        "LEARNED[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "failed_at": null,
+      "learned_step": {
+        "ok": true,
+        "attempts": 1,
+        "detail": "clear_of_walls(cube_a) 0.82",
+        "fences_broken": [],
+        "env_steps": 4
+      },
+      "a_err_mm": 1.9148468328866906,
+      "b_err_mm": 0.0013280438674079854
+    }
+  ]
+}

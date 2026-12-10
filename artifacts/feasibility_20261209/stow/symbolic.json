@@ -1,0 +1,545 @@
+{
+  "inputs": {
+    "operator": "artifacts/signed_literals_20261111/E1_stage1/stow_stage1_operator.json",
+    "stage2": "artifacts/signed_literals_20261111/E2_stage2/stow_stage2_plan.json",
+    "spec": "artifacts/signed_literals_20261111/E2_stage2/stow_hole_spec.json",
+    "learned": "artifacts/round2_20261112/R2_stage4/stow_learned_operator.json"
+  },
+  "start": [
+    "gripper_open()",
+    "in_region(cube_a,pocket)",
+    "in_region(cube_b,mouth)"
+  ],
+  "goal_positive": [
+    "clear_of_walls(cube_a)",
+    "gripper_open()",
+    "in_region(cube_a,src_a)",
+    "in_region(cube_b,src_b)"
+  ],
+  "goal_negative": [
+    "in_region(cube_a,pocket)",
+    "in_region(cube_b,mouth)",
+    "tcp_near(cube_a)",
+    "tcp_near(cube_b)"
+  ],
+  "A": {
+    "candidates": [
+      "clear_of_walls(cube_a)",
+      "gripper_open()",
+      "not in_region(cube_a,pocket)",
+      "in_region(cube_a,src_a)",
+      "not in_region(cube_b,mouth)",
+      "in_region(cube_b,src_b)",
+      "not tcp_near(cube_a)",
+      "not tcp_near(cube_b)"
+    ],
+    "chosen_plan": [
+      "pick(cube_b)",
+      "place(cube_b,src_b)",
+      "approach(cube_a)",
+      "HOLE[clear_of_walls(cube_a)]",
+      "pick(cube_a)",
+      "place(cube_a,src_a)",
+      "retreat_to_safe"
+    ],
+    "chosen_spec": {
+      "hole": "HOLE[clear_of_walls(cube_a)]",
+      "target": {
+        "atom": "clear_of_walls(cube_a)",
+        "polarity": "positive"
+      },
+      "start": [
+        "tcp_near(cube_a)"
+      ],
+      "start_absent": [],
+      "preserve": [
+        "in_region(cube_b,src_b)"
+      ],
+      "preserve_absent": [
+        "in_region(cube_b,mouth)"
+      ],
+      "handoff_state": [
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)",
+        "tcp_near(cube_a)"
+      ],
+      "handoff_conditions": {
+        "hold": [
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,src_b)",
+          "tcp_near(cube_a)"
+        ],
+        "absent": [
+          "clear_of_walls(cube_a)",
+          "in_region(cube_b,mouth)"
+        ]
+      },
+      "plan": [
+        "pick(cube_b)",
+        "place(cube_b,src_b)",
+        "approach(cube_a)",
+        "HOLE[clear_of_walls(cube_a)]",
+        "pick(cube_a)",
+        "place(cube_a,src_a)",
+        "retreat_to_safe"
+      ],
+      "hole_index": 3,
+      "cost": [
+        1,
+        0,
+        2,
+        1,
+        7
+      ]
+    },
+    "chosen_spec_same_as_round2": true,
+    "minimal_sets": [
+      {
+        "holes": [
+          "clear_of_walls(cube_a)"
+        ],
+        "admissible": true,
+        "refused_because": {},
+        "plan": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "HOLE[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "planning_cost": [
+          1,
+          0,
+          7
+        ],
+        "upstream_of_each": {
+          "clear_of_walls(cube_a)": []
+        }
+      },
+      {
+        "holes": [
+          "in_region(cube_a,src_a)"
+        ],
+        "admissible": false,
+        "refused_because": {
+          "in_region(cube_a,src_a)": [
+            "clear_of_walls(cube_a)"
+          ]
+        },
+        "plan": [
+          "pick(cube_b)",
+          "place(cube_b,src_a)",
+          "approach(cube_a)",
+          "HOLE[in_region(cube_a,src_a)]",
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "retreat_to_safe"
+        ],
+        "planning_cost": [
+          1,
+          0,
+          7
+        ],
+        "upstream_of_each": {
+          "in_region(cube_a,src_a)": [
+            "clear_of_walls(cube_a)"
+          ]
+        }
+      }
+    ],
+    "refused_specs": {
+      "in_region(cube_a,src_a)": {
+        "spec": {
+          "hole": "HOLE[in_region(cube_a,src_a)]",
+          "target": {
+            "atom": "in_region(cube_a,src_a)",
+            "polarity": "positive"
+          },
+          "achieve": "in_region(cube_a,src_a)",
+          "object": "cube_a",
+          "start": [
+            "tcp_near(cube_a)"
+          ],
+          "start_absent": [],
+          "preserve": [],
+          "preserve_absent": [],
+          "fences": [],
+          "handoff_state": [
+            "in_region(cube_a,pocket)",
+            "in_region(cube_b,src_a)",
+            "tcp_near(cube_a)"
+          ],
+          "handoff_conditions": {
+            "hold": [
+              "in_region(cube_a,pocket)",
+              "tcp_near(cube_a)"
+            ],
+            "absent": [
+              "clear_of_walls(cube_a)",
+              "in_region(cube_a,src_a)"
+            ]
+          },
+          "prefix": [
+            {
+              "name": "pick(cube_b)",
+              "pre": [],
+              "pre_absent": [
+                "holding(cube_a)",
+                "holding(cube_b)"
+              ],
+              "add": [
+                "holding(cube_b)",
+                "tcp_near(cube_b)"
+              ],
+              "delete": [
+                "gripper_open()",
+                "in_region(cube_b,mouth)",
+                "in_region(cube_b,pocket)",
+                "in_region(cube_b,src_a)",
+                "in_region(cube_b,src_b)",
+                "tcp_near(cube_a)"
+              ],
+              "hole_for": null
+            },
+            {
+              "name": "place(cube_b,src_a)",
+              "pre": [
+                "holding(cube_b)"
+              ],
+              "pre_absent": [],
+              "add": [
+                "gripper_open()",
+                "in_region(cube_b,src_a)"
+              ],
+              "delete": [
+                "holding(cube_b)"
+              ],
+              "hole_for": null
+            },
+            {
+              "name": "approach(cube_a)",
+              "pre": [],
+              "pre_absent": [
+                "holding(cube_a)",
+                "holding(cube_b)"
+              ],
+              "add": [
+                "tcp_near(cube_a)"
+              ],
+              "delete": [
+                "gripper_open()",
+                "tcp_near(cube_b)"
+              ],
+              "hole_for": null
+            }
+          ],
+          "suffix": [
+            {
+              "name": "pick(cube_b)",
+              "pre": [],
+              "pre_absent": [
+                "holding(cube_a)",
+                "holding(cube_b)"
+              ],
+              "add": [
+                "holding(cube_b)",
+                "tcp_near(cube_b)"
+              ],
+              "delete": [
+                "gripper_open()",
+                "in_region(cube_b,mouth)",
+                "in_region(cube_b,pocket)",
+                "in_region(cube_b,src_a)",
+                "in_region(cube_b,src_b)",
+                "tcp_near(cube_a)"
+              ],
+              "hole_for": null
+            },
+            {
+              "name": "place(cube_b,src_b)",
+              "pre": [
+                "holding(cube_b)"
+              ],
+              "pre_absent": [],
+              "add": [
+                "gripper_open()",
+                "in_region(cube_b,src_b)"
+              ],
+              "delete": [
+                "holding(cube_b)"
+              ],
+              "hole_for": null
+            },
+            {
+              "name": "retreat_to_safe",
+              "pre": [
+                "gripper_open()"
+              ],
+              "pre_absent": [
+                "holding(cube_a)",
+                "holding(cube_b)"
+              ],
+              "add": [],
+              "delete": [
+                "tcp_near(cube_a)",
+                "tcp_near(cube_b)"
+              ],
+              "hole_for": null
+            }
+          ],
+          "plan": [
+            "pick(cube_b)",
+            "place(cube_b,src_a)",
+            "approach(cube_a)",
+            "HOLE[in_region(cube_a,src_a)]",
+            "pick(cube_b)",
+            "place(cube_b,src_b)",
+            "retreat_to_safe"
+          ],
+          "hole_index": 3,
+          "cost": [
+            1,
+            0,
+            3,
+            1,
+            7
+          ]
+        },
+        "replay_problems": [],
+        "tied_plans": [
+          [
+            "pick(cube_b)",
+            "place(cube_b,src_b)",
+            "approach(cube_a)",
+            "HOLE[in_region(cube_a,src_a)]",
+            "pick(cube_a)",
+            "place(cube_a,src_a)",
+            "retreat_to_safe"
+          ]
+        ]
+      }
+    },
+    "without_preference_cheapest_first": [
+      {
+        "holes": [
+          "clear_of_walls(cube_a)"
+        ],
+        "planning_cost": [
+          1,
+          0,
+          7
+        ]
+      },
+      {
+        "holes": [
+          "in_region(cube_a,src_a)"
+        ],
+        "planning_cost": [
+          1,
+          0,
+          7
+        ]
+      }
+    ]
+  },
+  "B": {
+    "learned_action": {
+      "name": "LEARNED[clear_of_walls(cube_a)]",
+      "pre": [
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,src_b)",
+        "tcp_near(cube_a)"
+      ],
+      "pre_absent": [
+        "clear_of_walls(cube_a)",
+        "gripper_open()",
+        "in_region(cube_a,src_a)",
+        "in_region(cube_b,mouth)",
+        "tcp_near(cube_b)"
+      ],
+      "add": [
+        "clear_of_walls(cube_a)"
+      ],
+      "delete": [
+        "in_region(cube_a,pocket)"
+      ],
+      "hole_for": null,
+      "learned_for": {
+        "atom": "clear_of_walls(cube_a)",
+        "polarity": "positive"
+      }
+    },
+    "tasks": {
+      "round2 (stow both)": {
+        "start": [
+          "gripper_open()",
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)"
+        ],
+        "goal_positive": [
+          "clear_of_walls(cube_a)",
+          "gripper_open()",
+          "in_region(cube_a,src_a)",
+          "in_region(cube_b,src_b)"
+        ],
+        "goal_negative": [
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)",
+          "tcp_near(cube_a)",
+          "tcp_near(cube_b)"
+        ],
+        "goal_source": "the Round 2 extracted operator",
+        "plan_k0_with_learned": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "LEARNED[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "uses_learned": true,
+        "replay_problems": [],
+        "plan_without_learned_k2": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "HOLE[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "holes_without_learned": [
+          "clear_of_walls(cube_a)"
+        ]
+      },
+      "stow A only (B never moves)": {
+        "start": [
+          "gripper_open()",
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,src_b)"
+        ],
+        "goal_positive": [
+          "clear_of_walls(cube_a)",
+          "gripper_open()",
+          "in_region(cube_a,src_a)",
+          "in_region(cube_b,src_b)"
+        ],
+        "goal_negative": [
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)",
+          "tcp_near(cube_a)",
+          "tcp_near(cube_b)"
+        ],
+        "goal_source": "assumed equal to the Round 2 goal; to be confirmed by extracting the new forward skill",
+        "plan_k0_with_learned": [
+          "approach(cube_a)",
+          "LEARNED[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "uses_learned": true,
+        "replay_problems": [],
+        "plan_without_learned_k2": [
+          "approach(cube_a)",
+          "HOLE[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "holes_without_learned": [
+          "clear_of_walls(cube_a)"
+        ]
+      },
+      "stow A, then B moved off every scored slot": {
+        "start": [
+          "gripper_open()",
+          "in_region(cube_a,pocket)"
+        ],
+        "goal_positive": [
+          "clear_of_walls(cube_a)",
+          "gripper_open()",
+          "in_region(cube_a,src_a)",
+          "in_region(cube_b,src_b)"
+        ],
+        "goal_negative": [
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)",
+          "tcp_near(cube_a)",
+          "tcp_near(cube_b)"
+        ],
+        "goal_source": "the Round 2 goal; the inverse starts after a disturbance moved B somewhere unscored",
+        "plan_k0_with_learned": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "LEARNED[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "uses_learned": true,
+        "replay_problems": [],
+        "plan_without_learned_k2": [
+          "approach(cube_a)",
+          "HOLE[clear_of_walls(cube_a)]",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "retreat_to_safe"
+        ],
+        "holes_without_learned": [
+          "clear_of_walls(cube_a)"
+        ]
+      },
+      "retrieve A, keep B stowed (not G = Pre)": {
+        "start": [
+          "gripper_open()",
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)"
+        ],
+        "goal_positive": [
+          "clear_of_walls(cube_a)",
+          "gripper_open()",
+          "in_region(cube_a,src_a)",
+          "in_region(cube_b,mouth)"
+        ],
+        "goal_negative": [
+          "in_region(cube_a,pocket)",
+          "tcp_near(cube_a)",
+          "tcp_near(cube_b)"
+        ],
+        "goal_source": "a partial goal, written by hand: not the Method's G = Pre(forward)",
+        "plan_k0_with_learned": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "LEARNED[clear_of_walls(cube_a)]",
+          "push(cube_b,src_b->mouth)",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "uses_learned": true,
+        "replay_problems": [],
+        "plan_without_learned_k2": [
+          "pick(cube_b)",
+          "place(cube_b,src_b)",
+          "approach(cube_a)",
+          "HOLE[clear_of_walls(cube_a)]",
+          "push(cube_b,src_b->mouth)",
+          "pick(cube_a)",
+          "place(cube_a,src_a)",
+          "retreat_to_safe"
+        ],
+        "holes_without_learned": [
+          "clear_of_walls(cube_a)"
+        ]
+      }
+    }
+  }
+}

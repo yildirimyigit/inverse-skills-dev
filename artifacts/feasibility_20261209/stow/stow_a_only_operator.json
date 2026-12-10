@@ -1,0 +1,322 @@
+{
+  "seeds": [
+    9000,
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009
+  ],
+  "operator": {
+    "schema_version": "signed_literals_v1",
+    "skill_name": "stow_a",
+    "preconditions": [
+      {
+        "key": "clear_of_walls(cube_a)",
+        "weight": 0.9999740283641345,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open()",
+        "weight": 0.9820137837212314,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_a,pocket)",
+        "weight": 0.9999999993254387,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_a,src_a)",
+        "weight": 0.9820112945177669,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_b,mouth)",
+        "weight": 0.9999999999999774,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_b,src_b)",
+        "weight": 0.9820113010985327,
+        "polarity": "positive"
+      },
+      {
+        "key": "tcp_near(cube_a)",
+        "weight": 0.9998715081506699,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(cube_b)",
+        "weight": 0.9999848940034824,
+        "polarity": "negative"
+      }
+    ],
+    "effects": [
+      {
+        "key": "in_region(cube_a,src_a)",
+        "weight": 0.981885997520418,
+        "polarity": "negative"
+      }
+    ],
+    "add_effects": [],
+    "delete_effects": [
+      {
+        "key": "in_region(cube_a,src_a)",
+        "weight": 0.981885997520418,
+        "polarity": "positive"
+      }
+    ],
+    "restoration_goal": [
+      {
+        "key": "clear_of_walls(cube_a)",
+        "weight": 0.9999740283641345,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open()",
+        "weight": 0.9820137837212314,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_a,pocket)",
+        "weight": 0.9999999993254387,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_a,src_a)",
+        "weight": 0.9820112945177669,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_b,mouth)",
+        "weight": 0.9999999999999774,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_b,src_b)",
+        "weight": 0.9820113010985327,
+        "polarity": "positive"
+      },
+      {
+        "key": "tcp_near(cube_a)",
+        "weight": 0.9998715081506699,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(cube_b)",
+        "weight": 0.9999848940034824,
+        "polarity": "negative"
+      }
+    ],
+    "inverse_target_terms": [
+      {
+        "key": "clear_of_walls(cube_a)",
+        "weight": 0.9999740283641345,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open()",
+        "weight": 0.9820137837212314,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_a,pocket)",
+        "weight": 0.9999999993254387,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_a,src_a)",
+        "weight": 0.9820112945177669,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(cube_b,mouth)",
+        "weight": 0.9999999999999774,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_region(cube_b,src_b)",
+        "weight": 0.9820113010985327,
+        "polarity": "positive"
+      },
+      {
+        "key": "tcp_near(cube_a)",
+        "weight": 0.9998715081506699,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(cube_b)",
+        "weight": 0.9999848940034824,
+        "polarity": "negative"
+      }
+    ],
+    "metadata": {
+      "num_rollouts": 10,
+      "extractor": "first_last_score_min_max_signed_v1",
+      "true_threshold": 0.8,
+      "false_threshold": 0.2
+    }
+  },
+  "scores": {
+    "clear_of_walls(cube_a)": {
+      "start_min": 0.9999740283641345,
+      "start_max": 0.999988647101348,
+      "end_min": 0.11924334279087995,
+      "end_max": 0.9921705123518381,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 1,
+        "false_at_end": 8
+      },
+      "precondition": {
+        "atom": "clear_of_walls(cube_a)",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "gripper_open()": {
+      "start_min": 0.9820137837212314,
+      "start_max": 0.9820137837212314,
+      "end_min": 0.9759754009000714,
+      "end_max": 0.9759755057179738,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "gripper_open()",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "in_region(cube_a,pocket)": {
+      "start_min": 1.2889134204385755e-10,
+      "start_max": 6.745612957104186e-10,
+      "end_min": 2.7887215463928694e-05,
+      "end_max": 0.9805753091926159,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 8,
+        "false_at_end": 1
+      },
+      "precondition": {
+        "atom": "in_region(cube_a,pocket)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "in_region(cube_a,src_a)": {
+      "start_min": 0.9820112945177669,
+      "start_max": 0.9820113142600573,
+      "end_min": 1.2939804783229647e-10,
+      "end_max": 0.00012529699734886712,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "in_region(cube_a,src_a)",
+        "polarity": "positive"
+      },
+      "effect": {
+        "atom": "in_region(cube_a,src_a)",
+        "polarity": "negative"
+      },
+      "changed_by_the_skill": true
+    },
+    "in_region(cube_b,mouth)": {
+      "start_min": 3.164135620181696e-15,
+      "start_max": 2.2593038551121936e-14,
+      "end_min": 3.164135620181696e-15,
+      "end_max": 2.3925306180672123e-14,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "in_region(cube_b,mouth)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "in_region(cube_b,src_b)": {
+      "start_min": 0.9820113010985327,
+      "start_max": 0.9820113142600573,
+      "end_min": 0.9806029489343386,
+      "end_max": 0.9820098269479571,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "in_region(cube_b,src_b)",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "tcp_near(cube_a)": {
+      "start_min": 4.8209297711099275e-06,
+      "start_max": 0.0001284918493301146,
+      "end_min": 0.0005817909008151712,
+      "end_max": 0.0028241317211927797,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "tcp_near(cube_a)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "tcp_near(cube_b)": {
+      "start_min": 8.311456889398272e-08,
+      "start_max": 1.5105996517550402e-05,
+      "end_min": 2.1854884013627895e-09,
+      "end_max": 3.672570708657119e-08,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "tcp_near(cube_b)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "goal_positive": [
+    "gripper_open(left)",
+    "gripper_open(right)",
+    "in_region(peg,src)",
+    "in_region(socket,home)"
+  ],
+  "goal_negative": [
+    "in_socket(peg)",
+    "secured(socket,left)",
+    "tcp_near(peg,right)",
+    "tcp_near(socket,left)"
+  ],
+  "start": [
+    "gripper_open(left)",
+    "gripper_open(right)",
+    "in_region(socket,home)",
+    "in_socket(peg)"
+  ],
+  "plan": {
+    "actions": [
+      "approach(socket,left)",
+      "HOLE[secured(socket,left)]",
+      "extract(peg,right)",
+      "place(peg,src,right)",
+      "retreat(right)",
+      "release(socket,left)"
+    ],
+    "planning_cost": [
+      1,
+      0,
+      6
+    ],
+    "ties": [
+      [
+        "approach(socket,left)",
+        "HOLE[secured(socket,left)]",
+        "extract(peg,right)",
+        "place(peg,src,right)",
+        "release(socket,left)",
+        "retreat(right)"
+      ]
+    ],
+    "spec": {
+      "hole": "HOLE[secured(socket,left)]",
+      "target": {
+        "atom": "secured(socket,left)",
+        "polarity": "positive"
+      },
+      "start": [
+        "tcp_near(socket,left)"
+      ],
+      "start_absent": [],
+      "preserve": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "preserve_absent": [],
+      "handoff_state": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)",
+        "tcp_near(socket,left)"
+      ],
+      "handoff_conditions": {
+        "hold": [
+          "gripper_open(left)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "absent": [
+          "secured(socket,left)"
+        ]
+      }
+    },
+    "replay_problems": []
+  },
+  "minimal_sets": [
+    {
+      "holes": [
+        "in_region(peg,src)"
+      ],
+      "admissible": false,
+      "refused_by": {
+        "in_region(peg,src)": [
+          "in_region(socket,home)",
+          "not in_socket(peg)"
+        ]
+      },
+      "planning_cost": [
+        1,
+        0,
+        1
+      ],
+      "plans": [
+        [
+          "HOLE[in_region(peg,src)]"
+        ]
+      ]
+    },
+    {
+      "holes": [
+        "not in_socket(peg)"
+      ],
+      "admissible": false,
+      "refused_by": {
+        "not in_socket(peg)": [
+          "in_region(socket,home)",
+          "secured(socket,left)"
+        ]
+      },
+      "planning_cost": [
+        1,
+        0,
+        4
+      ],
+      "plans": [
+        [
+          "HOLE[not in_socket(peg)]",
+          "pick(peg,right)",
+          "place(peg,src,right)",
+          "retreat(right)"
+        ]
+      ]
+    },
+    {
+      "holes": [
+        "secured(socket,left)"
+      ],
+      "admissible": true,
+      "refused_by": {},
+      "planning_cost": [
+        1,
+        0,
+        6
+      ],
+      "plans": [
+        [
+          "approach(socket,left)",
+          "HOLE[secured(socket,left)]",
+          "extract(peg,right)",
+          "place(peg,src,right)",
+          "retreat(right)",
+          "release(socket,left)"
+        ],
+        [
+          "approach(socket,left)",
+          "HOLE[secured(socket,left)]",
+          "extract(peg,right)",
+          "place(peg,src,right)",
+          "release(socket,left)",
+          "retreat(right)"
+        ]
+      ]
+    }
+  ],
+  "upstream": {
+    "gripper_open(left)": [
+      "secured(socket,left)"
+    ],
+    "not in_socket(peg)": [
+      "in_region(socket,home)",
+      "secured(socket,left)"
+    ],
+    "in_region(peg,src)": [
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "not in_socket(peg)",
+      "secured(socket,left)"
+    ],
+    "not tcp_near(socket,left)": [
+      "gripper_open(left)",
+      "not secured(socket,left)",
+      "secured(socket,left)"
+    ],
+    "secured(socket,left)": [],
+    "in_region(socket,home)": [],
+    "not tcp_near(peg,right)": [
+      "gripper_open(right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "not in_socket(peg)",
+      "secured(socket,left)"
+    ],
+    "not secured(socket,left)": [
+      "secured(socket,left)"
+    ],
+    "gripper_open(right)": [
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "not in_socket(peg)",
+      "secured(socket,left)"
+    ],
+    "in_socket(peg)": [
+      "in_region(socket,home)",
+      "secured(socket,left)"
+    ]
+  },
+  "without_release": {
+    "plan": [
+      "HOLE[not in_socket(peg)]",
+      "pick(peg,right)",
+      "place(peg,src,right)",
+      "retreat(right)"
+    ],
+    "no_context": [
+      "gripper_open(left)",
+      "gripper_open(right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "not secured(socket,left)",
+      "not tcp_near(peg,right)"
+    ],
+    "unmet_needs": []
+  },
+  "socket_glued": {
+    "plan": [
+      "extract(peg,right)",
+      "place(peg,src,right)",
+      "retreat(right)"
+    ],
+    "holes": []
+  }
+}

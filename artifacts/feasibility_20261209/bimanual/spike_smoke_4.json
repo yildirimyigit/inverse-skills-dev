@@ -1,0 +1,85 @@
+{
+  "mode": "smoke",
+  "defaults": {
+    "mu": 0.5,
+    "socket_mass": 0.4,
+    "pad_k": 5000.0,
+    "preload": 0.002,
+    "table_mu": 0.5,
+    "sim_freq": 500,
+    "solver_iters": 50
+  },
+  "criteria": {
+    "disturbed_mm": 10.0,
+    "still_mm": 3.0
+  },
+  "rows": [
+    {
+      "kind": "insert",
+      "seed": 0,
+      "socket_xy": [
+        0.002739233746429086,
+        -0.004604265724722594
+      ],
+      "peg_axis_error_mm": 0.42,
+      "inserted": true,
+      "socket": {
+        "max_rise_mm": 0.0,
+        "final_rise_mm": 0.0,
+        "final_slide_mm": 1.16
+      },
+      "ok": "True",
+      "seconds": 2.9
+    },
+    {
+      "kind": "unsecured",
+      "seed": 0,
+      "socket_xy": [
+        0.002739233746429086,
+        -0.004604265724722594
+      ],
+      "peg_out": false,
+      "peg_bottom_above_socket_top_mm": -34.9,
+      "socket": {
+        "max_rise_mm": 142.5,
+        "final_rise_mm": 126.87,
+        "final_slide_mm": 21.7
+      },
+      "ok": "True",
+      "seconds": 1.4
+    },
+    {
+      "kind": "secured",
+      "seed": 0,
+      "socket_xy": [
+        0.002739233746429086,
+        -0.004604265724722594
+      ],
+      "left_grasp_error_mm": 1.8,
+      "socket_after_grasp": {
+        "max_rise_mm": 0.25,
+        "final_rise_mm": 0.25,
+        "final_slide_mm": 1.85
+      },
+      "peg_out": true,
+      "peg_bottom_above_socket_top_mm": 112.4,
+      "socket": {
+        "max_rise_mm": 3.3,
+        "final_rise_mm": 1.36,
+        "final_slide_mm": 3.19
+      },
+      "socket_after_release": {
+        "max_rise_mm": 3.3,
+        "final_rise_mm": -0.0,
+        "final_slide_mm": 2.77
+      },
+      "ok": false,
+      "seconds": 3.3
+    }
+  ],
+  "summary": {
+    "insert": "1/1",
+    "unsecured": "1/1",
+    "secured": "0/1"
+  }
+}
