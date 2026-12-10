@@ -1,0 +1,151 @@
+{
+  "learned_operator": {
+    "name": "LEARNED[handle_grasped(drawer)]",
+    "pre": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)"
+    ],
+    "pre_absent": [
+      "drawer_open(drawer)",
+      "handle_grasped(drawer)"
+    ],
+    "add": [
+      "handle_grasped(drawer)"
+    ],
+    "delete": [
+      "at_handle_standoff(drawer)"
+    ],
+    "hole_for": null,
+    "learned_for": {
+      "atom": "handle_grasped(drawer)",
+      "polarity": "positive"
+    }
+  },
+  "all_four_seeds_identical": true,
+  "start": [
+    "drawer_closed(drawer)",
+    "in_drawer(cube)"
+  ],
+  "goal": {
+    "true": [
+      "drawer_open(drawer)",
+      "in_region(cube,src)"
+    ],
+    "false": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)",
+      "handle_grasped(drawer)",
+      "in_drawer(cube)"
+    ]
+  },
+  "with_learned_operator": {
+    "plan": [
+      "approach_handle(drawer)",
+      "LEARNED[handle_grasped(drawer)]",
+      "pull_open(drawer)",
+      "pick(cube,drawer)",
+      "place(cube,src)"
+    ],
+    "holes": [],
+    "state_before_learned_step": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)",
+      "in_drawer(cube)"
+    ],
+    "precondition_at_use": {
+      "at_handle_standoff(drawer)": {
+        "holds": true,
+        "label": "required"
+      },
+      "drawer_closed(drawer)": {
+        "holds": true,
+        "label": "incidental"
+      },
+      "not drawer_open(drawer)": {
+        "holds": true,
+        "label": "incidental"
+      },
+      "not handle_grasped(drawer)": {
+        "holds": true,
+        "label": "required"
+      }
+    },
+    "new_atoms_unmentioned_by_the_operator": [
+      "in_drawer(cube)",
+      "in_region(cube,src)"
+    ]
+  },
+  "library_with_holes": {
+    "plan": [
+      "approach_handle(drawer)",
+      "HOLE[handle_grasped(drawer)]",
+      "pull_open(drawer)",
+      "pick(cube,drawer)",
+      "place(cube,src)"
+    ],
+    "holes": [
+      "handle_grasped(drawer)"
+    ],
+    "hole_spec": {
+      "hole": "HOLE[handle_grasped(drawer)]",
+      "target": {
+        "atom": "handle_grasped(drawer)",
+        "polarity": "positive"
+      },
+      "start": [
+        "at_handle_standoff(drawer)"
+      ],
+      "preserve": [
+        "in_drawer(cube)"
+      ],
+      "preserve_absent": [],
+      "handoff_conditions": {
+        "hold": [
+          "at_handle_standoff(drawer)",
+          "in_drawer(cube)"
+        ],
+        "absent": [
+          "handle_grasped(drawer)"
+        ]
+      },
+      "plan": [
+        "approach_handle(drawer)",
+        "HOLE[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick(cube,drawer)",
+        "place(cube,src)"
+      ]
+    }
+  },
+  "library_only": {
+    "plan": null,
+    "capability_gaps": []
+  },
+  "original_drawer_plan_with_learned_operator": {
+    "plan": [
+      "approach_handle(drawer)",
+      "LEARNED[handle_grasped(drawer)]",
+      "pull_open(drawer)"
+    ],
+    "holes": []
+  },
+  "ajar": {
+    "with_learned_operator_no_holes": {
+      "plan": null,
+      "capability_gaps": []
+    },
+    "with_learned_operator_holes_allowed": {
+      "plan": [
+        "approach_handle(drawer)",
+        "HOLE[drawer_closed(drawer)]",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick(cube,drawer)",
+        "place(cube,src)"
+      ],
+      "holes": [
+        "drawer_closed(drawer)"
+      ]
+    }
+  }
+}

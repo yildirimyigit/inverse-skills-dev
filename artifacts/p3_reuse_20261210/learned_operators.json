@@ -1,0 +1,1384 @@
+{
+  "seeds": [
+    8100,
+    8101,
+    8102,
+    8103,
+    8104,
+    8105,
+    8106,
+    8107,
+    8108,
+    8109
+  ],
+  "offset": [
+    0.0,
+    0.0
+  ],
+  "handoff_conditions": {
+    "hold": [
+      "at_handle_standoff(drawer)"
+    ],
+    "absent": [
+      "handle_grasped(drawer)"
+    ]
+  },
+  "policies": {
+    "0": {
+      "rollouts": 10,
+      "handoff_attempts": [
+        {
+          "seed": 8100,
+          "number": 0,
+          "scene_seed": 8100,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991631860943657,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8101,
+          "number": 0,
+          "scene_seed": 8101,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991609304635181,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8102,
+          "number": 0,
+          "scene_seed": 8102,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991648427551588,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8103,
+          "number": 0,
+          "scene_seed": 8103,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991651920893226,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8104,
+          "number": 0,
+          "scene_seed": 8104,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606118412929,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8105,
+          "number": 0,
+          "scene_seed": 8105,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606580802499,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8106,
+          "number": 0,
+          "scene_seed": 8106,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991636718569445,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8107,
+          "number": 0,
+          "scene_seed": 8107,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999163690534493,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8108,
+          "number": 0,
+          "scene_seed": 8108,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991633605031027,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8109,
+          "number": 0,
+          "scene_seed": 8109,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999161182776519,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        }
+      ],
+      "handoff_summary": {
+        "attempts": 10,
+        "failed_forward": 0,
+        "failed_prefix": 0,
+        "reached_the_handoff": 10,
+        "invalid_handoffs": 0,
+        "valid_handoffs": 10,
+        "raw_handoff_validity": 1.0
+      },
+      "operator": {
+        "schema_version": "signed_literals_v1",
+        "skill_name": "learned:handle_grasped(drawer)",
+        "preconditions": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.998750205782019,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.801936129126952,
+            "polarity": "positive"
+          }
+        ],
+        "add_effects": [
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.801936129126952,
+            "polarity": "positive"
+          }
+        ],
+        "delete_effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.998750205782019,
+            "polarity": "positive"
+          }
+        ],
+        "restoration_goal": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "inverse_target_terms": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "metadata": {
+          "num_rollouts": 10,
+          "extractor": "first_last_score_min_max_signed_v1",
+          "true_threshold": 0.8,
+          "false_threshold": 0.2
+        }
+      },
+      "scores": {
+        "at_handle_standoff(drawer)": {
+          "start_min": 0.9991606118412929,
+          "start_max": 0.9991651920893226,
+          "end_min": 1.144668395453019e-05,
+          "end_max": 0.0004104060592738379,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "positive"
+          },
+          "effect": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "negative"
+          },
+          "changed_by_the_skill": true
+        },
+        "drawer_closed(drawer)": {
+          "start_min": 0.8676446046406072,
+          "start_max": 0.9911758642401896,
+          "end_min": 0.9933071490757152,
+          "end_max": 0.9933071490757152,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "drawer_closed(drawer)",
+            "polarity": "positive"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "drawer_open(drawer)": {
+          "start_min": 0.00035455932246525323,
+          "start_max": 0.0006256720743662014,
+          "end_min": 0.000335350130466483,
+          "end_max": 0.000335350130466483,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "drawer_open(drawer)",
+            "polarity": "negative"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "handle_grasped(drawer)": {
+          "start_min": 0.11920292202211757,
+          "start_max": 0.11920292202211757,
+          "end_min": 0.9211390511490696,
+          "end_max": 0.9962821230276709,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "negative"
+          },
+          "effect": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "positive"
+          },
+          "changed_by_the_skill": true
+        }
+      },
+      "action": {
+        "name": "LEARNED[handle_grasped(drawer)]",
+        "pre": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)"
+        ],
+        "pre_absent": [
+          "drawer_open(drawer)",
+          "handle_grasped(drawer)"
+        ],
+        "add": [
+          "handle_grasped(drawer)"
+        ],
+        "delete": [
+          "at_handle_standoff(drawer)"
+        ],
+        "hole_for": null,
+        "learned_for": {
+          "atom": "handle_grasped(drawer)",
+          "polarity": "positive"
+        }
+      },
+      "precondition_labels": {
+        "at_handle_standoff(drawer)": "required",
+        "drawer_closed(drawer)": "incidental",
+        "not drawer_open(drawer)": "incidental",
+        "not handle_grasped(drawer)": "required"
+      },
+      "effects_contain_the_target": true
+    },
+    "1": {
+      "rollouts": 10,
+      "handoff_attempts": [
+        {
+          "seed": 8100,
+          "number": 0,
+          "scene_seed": 8100,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991631860943657,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8101,
+          "number": 0,
+          "scene_seed": 8101,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991609304635181,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8102,
+          "number": 0,
+          "scene_seed": 8102,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991648427551588,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8103,
+          "number": 0,
+          "scene_seed": 8103,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991651920893226,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8104,
+          "number": 0,
+          "scene_seed": 8104,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606118412929,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8105,
+          "number": 0,
+          "scene_seed": 8105,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606580802499,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8106,
+          "number": 0,
+          "scene_seed": 8106,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991636718569445,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8107,
+          "number": 0,
+          "scene_seed": 8107,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999163690534493,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8108,
+          "number": 0,
+          "scene_seed": 8108,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991633605031027,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8109,
+          "number": 0,
+          "scene_seed": 8109,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999161182776519,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        }
+      ],
+      "handoff_summary": {
+        "attempts": 10,
+        "failed_forward": 0,
+        "failed_prefix": 0,
+        "reached_the_handoff": 10,
+        "invalid_handoffs": 0,
+        "valid_handoffs": 10,
+        "raw_handoff_validity": 1.0
+      },
+      "operator": {
+        "schema_version": "signed_literals_v1",
+        "skill_name": "learned:handle_grasped(drawer)",
+        "preconditions": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991605589942247,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8721152050106096,
+            "polarity": "positive"
+          }
+        ],
+        "add_effects": [
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8721152050106096,
+            "polarity": "positive"
+          }
+        ],
+        "delete_effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991605589942247,
+            "polarity": "positive"
+          }
+        ],
+        "restoration_goal": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "inverse_target_terms": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "metadata": {
+          "num_rollouts": 10,
+          "extractor": "first_last_score_min_max_signed_v1",
+          "true_threshold": 0.8,
+          "false_threshold": 0.2
+        }
+      },
+      "scores": {
+        "at_handle_standoff(drawer)": {
+          "start_min": 0.9991606118412929,
+          "start_max": 0.9991651920893226,
+          "end_min": 2.6588679813421834e-08,
+          "end_max": 5.284706822150653e-08,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "positive"
+          },
+          "effect": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "negative"
+          },
+          "changed_by_the_skill": true
+        },
+        "drawer_closed(drawer)": {
+          "start_min": 0.8676446046406072,
+          "start_max": 0.9911758642401896,
+          "end_min": 0.9757772566587068,
+          "end_max": 0.9933071490757152,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "drawer_closed(drawer)",
+            "polarity": "positive"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "drawer_open(drawer)": {
+          "start_min": 0.00035455932246525323,
+          "start_max": 0.0006256720743662014,
+          "end_min": 0.000335350130466483,
+          "end_max": 0.00043523528062022754,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "drawer_open(drawer)",
+            "polarity": "negative"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "handle_grasped(drawer)": {
+          "start_min": 0.11920292202211757,
+          "start_max": 0.11920292202211757,
+          "end_min": 0.9913181270327271,
+          "end_max": 0.9963085843202895,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "negative"
+          },
+          "effect": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "positive"
+          },
+          "changed_by_the_skill": true
+        }
+      },
+      "action": {
+        "name": "LEARNED[handle_grasped(drawer)]",
+        "pre": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)"
+        ],
+        "pre_absent": [
+          "drawer_open(drawer)",
+          "handle_grasped(drawer)"
+        ],
+        "add": [
+          "handle_grasped(drawer)"
+        ],
+        "delete": [
+          "at_handle_standoff(drawer)"
+        ],
+        "hole_for": null,
+        "learned_for": {
+          "atom": "handle_grasped(drawer)",
+          "polarity": "positive"
+        }
+      },
+      "precondition_labels": {
+        "at_handle_standoff(drawer)": "required",
+        "drawer_closed(drawer)": "incidental",
+        "not drawer_open(drawer)": "incidental",
+        "not handle_grasped(drawer)": "required"
+      },
+      "effects_contain_the_target": true
+    },
+    "2": {
+      "rollouts": 10,
+      "handoff_attempts": [
+        {
+          "seed": 8100,
+          "number": 0,
+          "scene_seed": 8100,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991631860943657,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8101,
+          "number": 0,
+          "scene_seed": 8101,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991609304635181,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8102,
+          "number": 0,
+          "scene_seed": 8102,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991648427551588,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8103,
+          "number": 0,
+          "scene_seed": 8103,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991651920893226,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8104,
+          "number": 0,
+          "scene_seed": 8104,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606118412929,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8105,
+          "number": 0,
+          "scene_seed": 8105,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606580802499,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8106,
+          "number": 0,
+          "scene_seed": 8106,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991636718569445,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8107,
+          "number": 0,
+          "scene_seed": 8107,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999163690534493,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8108,
+          "number": 0,
+          "scene_seed": 8108,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991633605031027,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8109,
+          "number": 0,
+          "scene_seed": 8109,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999161182776519,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        }
+      ],
+      "handoff_summary": {
+        "attempts": 10,
+        "failed_forward": 0,
+        "failed_prefix": 0,
+        "reached_the_handoff": 10,
+        "invalid_handoffs": 0,
+        "valid_handoffs": 10,
+        "raw_handoff_validity": 1.0
+      },
+      "operator": {
+        "schema_version": "signed_literals_v1",
+        "skill_name": "learned:handle_grasped(drawer)",
+        "preconditions": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606090941733,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8055975349151419,
+            "polarity": "positive"
+          }
+        ],
+        "add_effects": [
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8055975349151419,
+            "polarity": "positive"
+          }
+        ],
+        "delete_effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606090941733,
+            "polarity": "positive"
+          }
+        ],
+        "restoration_goal": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "inverse_target_terms": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "metadata": {
+          "num_rollouts": 10,
+          "extractor": "first_last_score_min_max_signed_v1",
+          "true_threshold": 0.8,
+          "false_threshold": 0.2
+        }
+      },
+      "scores": {
+        "at_handle_standoff(drawer)": {
+          "start_min": 0.9991606118412929,
+          "start_max": 0.9991651920893226,
+          "end_min": 2.3585394748337762e-09,
+          "end_max": 2.747119642876328e-09,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "positive"
+          },
+          "effect": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "negative"
+          },
+          "changed_by_the_skill": true
+        },
+        "drawer_closed(drawer)": {
+          "start_min": 0.8676446046406072,
+          "start_max": 0.9911758642401896,
+          "end_min": 0.6637455941491434,
+          "end_max": 0.9721626098826377,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 8,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "drawer_closed(drawer)",
+            "polarity": "positive"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "drawer_open(drawer)": {
+          "start_min": 0.00035455932246525323,
+          "start_max": 0.0006256720743662014,
+          "end_min": 0.0004478391011530358,
+          "end_max": 0.0007952915442943076,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "drawer_open(drawer)",
+            "polarity": "negative"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "handle_grasped(drawer)": {
+          "start_min": 0.11920292202211757,
+          "start_max": 0.11920292202211757,
+          "end_min": 0.9248004569372594,
+          "end_max": 0.9327558671049363,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "negative"
+          },
+          "effect": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "positive"
+          },
+          "changed_by_the_skill": true
+        }
+      },
+      "action": {
+        "name": "LEARNED[handle_grasped(drawer)]",
+        "pre": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)"
+        ],
+        "pre_absent": [
+          "drawer_open(drawer)",
+          "handle_grasped(drawer)"
+        ],
+        "add": [
+          "handle_grasped(drawer)"
+        ],
+        "delete": [
+          "at_handle_standoff(drawer)"
+        ],
+        "hole_for": null,
+        "learned_for": {
+          "atom": "handle_grasped(drawer)",
+          "polarity": "positive"
+        }
+      },
+      "precondition_labels": {
+        "at_handle_standoff(drawer)": "required",
+        "drawer_closed(drawer)": "incidental",
+        "not drawer_open(drawer)": "incidental",
+        "not handle_grasped(drawer)": "required"
+      },
+      "effects_contain_the_target": true
+    },
+    "3": {
+      "rollouts": 10,
+      "handoff_attempts": [
+        {
+          "seed": 8100,
+          "number": 0,
+          "scene_seed": 8100,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991631860943657,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8101,
+          "number": 0,
+          "scene_seed": 8101,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991609304635181,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8102,
+          "number": 0,
+          "scene_seed": 8102,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991648427551588,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8103,
+          "number": 0,
+          "scene_seed": 8103,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991651920893226,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8104,
+          "number": 0,
+          "scene_seed": 8104,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606118412929,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8105,
+          "number": 0,
+          "scene_seed": 8105,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991606580802499,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8106,
+          "number": 0,
+          "scene_seed": 8106,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991636718569445,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8107,
+          "number": 0,
+          "scene_seed": 8107,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999163690534493,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8108,
+          "number": 0,
+          "scene_seed": 8108,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.9991633605031027,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        },
+        {
+          "seed": 8109,
+          "number": 0,
+          "scene_seed": 8109,
+          "stage": "valid",
+          "reasons": [],
+          "scores": {
+            "at_handle_standoff(drawer)": 0.999161182776519,
+            "handle_grasped(drawer)": 0.11920292202211757
+          }
+        }
+      ],
+      "handoff_summary": {
+        "attempts": 10,
+        "failed_forward": 0,
+        "failed_prefix": 0,
+        "reached_the_handoff": 10,
+        "invalid_handoffs": 0,
+        "valid_handoffs": 10,
+        "raw_handoff_validity": 1.0
+      },
+      "operator": {
+        "schema_version": "signed_literals_v1",
+        "skill_name": "learned:handle_grasped(drawer)",
+        "preconditions": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.999160346982177,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.847642084444433,
+            "polarity": "positive"
+          }
+        ],
+        "add_effects": [
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.847642084444433,
+            "polarity": "positive"
+          }
+        ],
+        "delete_effects": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.999160346982177,
+            "polarity": "positive"
+          }
+        ],
+        "restoration_goal": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "inverse_target_terms": [
+          {
+            "key": "at_handle_standoff(drawer)",
+            "weight": 0.9991606118412929,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_closed(drawer)",
+            "weight": 0.8676446046406072,
+            "polarity": "positive"
+          },
+          {
+            "key": "drawer_open(drawer)",
+            "weight": 0.9993743279256337,
+            "polarity": "negative"
+          },
+          {
+            "key": "handle_grasped(drawer)",
+            "weight": 0.8807970779778824,
+            "polarity": "negative"
+          }
+        ],
+        "metadata": {
+          "num_rollouts": 10,
+          "extractor": "first_last_score_min_max_signed_v1",
+          "true_threshold": 0.8,
+          "false_threshold": 0.2
+        }
+      },
+      "scores": {
+        "at_handle_standoff(drawer)": {
+          "start_min": 0.9991606118412929,
+          "start_max": 0.9991651920893226,
+          "end_min": 2.0247141530038704e-07,
+          "end_max": 2.648591158060931e-07,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "positive"
+          },
+          "effect": {
+            "atom": "at_handle_standoff(drawer)",
+            "polarity": "negative"
+          },
+          "changed_by_the_skill": true
+        },
+        "drawer_closed(drawer)": {
+          "start_min": 0.8676446046406072,
+          "start_max": 0.9911758642401896,
+          "end_min": 0.8918290570199139,
+          "end_max": 0.9922821417664669,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 10,
+            "false_at_start": 0,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "drawer_closed(drawer)",
+            "polarity": "positive"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "drawer_open(drawer)": {
+          "start_min": 0.00035455932246525323,
+          "start_max": 0.0006256720743662014,
+          "end_min": 0.00034511278193133377,
+          "end_max": 0.0005976470687280022,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 0,
+            "false_at_end": 10
+          },
+          "precondition": {
+            "atom": "drawer_open(drawer)",
+            "polarity": "negative"
+          },
+          "effect": null,
+          "changed_by_the_skill": false
+        },
+        "handle_grasped(drawer)": {
+          "start_min": 0.11920292202211757,
+          "start_max": 0.11920292202211757,
+          "end_min": 0.9668450064665506,
+          "end_max": 0.9699134375103904,
+          "support": {
+            "demonstrations": 10,
+            "true_at_start": 0,
+            "false_at_start": 10,
+            "true_at_end": 10,
+            "false_at_end": 0
+          },
+          "precondition": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "negative"
+          },
+          "effect": {
+            "atom": "handle_grasped(drawer)",
+            "polarity": "positive"
+          },
+          "changed_by_the_skill": true
+        }
+      },
+      "action": {
+        "name": "LEARNED[handle_grasped(drawer)]",
+        "pre": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)"
+        ],
+        "pre_absent": [
+          "drawer_open(drawer)",
+          "handle_grasped(drawer)"
+        ],
+        "add": [
+          "handle_grasped(drawer)"
+        ],
+        "delete": [
+          "at_handle_standoff(drawer)"
+        ],
+        "hole_for": null,
+        "learned_for": {
+          "atom": "handle_grasped(drawer)",
+          "polarity": "positive"
+        }
+      },
+      "precondition_labels": {
+        "at_handle_standoff(drawer)": "required",
+        "drawer_closed(drawer)": "incidental",
+        "not drawer_open(drawer)": "incidental",
+        "not handle_grasped(drawer)": "required"
+      },
+      "effects_contain_the_target": true
+    }
+  }
+}
