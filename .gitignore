@@ -116,3 +116,11 @@ CLAUDE.md
 # the report cites. Console logs stay local.
 !artifacts/feasibility_20261209/
 artifacts/feasibility_20261209/logs/
+# Round 3 (2026-12-10): the plan, the scripts, the report, the results, the figure, the run configs and
+# summaries, the test outputs and manifest.json. Checkpoints, console logs and the large validation
+# outputs stay local; their checksums (and the validation counts) are in manifest.json.
+!artifacts/round3_20261210/
+artifacts/round3_20261210/**/*.zip
+artifacts/round3_20261210/**/*.log
+artifacts/round3_20261210/logs/
+artifacts/round3_20261210/R2_eval/validation_*.json
