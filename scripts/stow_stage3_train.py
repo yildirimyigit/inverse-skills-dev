@@ -156,11 +156,12 @@ def rollout(env: StowHoleEnv, seeds, policy=None) -> dict:
 class EvalBest(BaseCallback):
     """Every `every` steps, validate, and keep the checkpoint the frozen rule selects."""
 
-    def __init__(self, env: StowHoleEnv, every: int, path: Path):
+    def __init__(self, env: StowHoleEnv, every: int, path: Path, keep_dir: Path | None = None):
         super().__init__()
         self.env = env
         self.every = every
         self.path = path
+        self.keep_dir = keep_dir        # if set, every validated checkpoint is also kept there
         self.history: list[dict] = []
 
     def _on_step(self) -> bool:
@@ -168,6 +169,8 @@ class EvalBest(BaseCallback):
             return True
         stats = rollout(self.env, VALIDATION_SEEDS, policy=self.model)
         stats["timesteps"] = self.num_timesteps
+        if self.keep_dir is not None:
+            self.model.save(self.keep_dir / f"ckpt_{self.num_timesteps}")
         self.history.append(stats)
         if select(self.history) is stats:
             self.model.save(self.path)
@@ -221,6 +224,8 @@ def main() -> None:
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--spec", type=Path, default=Path("artifacts/stow/hole_spec.json"))
     ap.add_argument("--out-dir", type=Path, default=Path("artifacts/stow/stage3"))
+    ap.add_argument("--keep-checkpoints", action="store_true",
+                    help="also save every validated checkpoint as ckpt_<interactions>.zip (off by default)")
     args = ap.parse_args()
     spec = load_spec(args.spec)
     target = spec_target(spec)
@@ -253,7 +258,8 @@ def main() -> None:
 
     model = SAC("MlpPolicy", train_env, verbose=0, seed=args.seed, device=args.device,
                 learning_starts=1_000, batch_size=256, train_freq=1, gradient_steps=1)
-    evaluator = EvalBest(exact_env, args.eval_every, best_path)
+    evaluator = EvalBest(exact_env, args.eval_every, best_path,
+                         keep_dir=run_dir if args.keep_checkpoints else None)
     print(f"training SAC for {args.timesteps} steps ({args.device})")
     started = time.perf_counter()
     model.learn(total_timesteps=args.timesteps,
