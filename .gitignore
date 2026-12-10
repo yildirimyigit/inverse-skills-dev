@@ -128,3 +128,9 @@ artifacts/round3_20261210/R2_eval/validation_*.json
 !artifacts/socket/
 artifacts/socket/*
 !artifacts/socket/*.json
+# P3 skill reuse (2026-12-10): the plan, the scripts, the checks, the calibration, the learned
+# operators, the summary, S2's symbolic check, the report and manifest.json. Console logs and the
+# per-episode test outputs stay local; their checksums are in manifest.json.
+!artifacts/p3_reuse_20261210/
+artifacts/p3_reuse_20261210/logs/
+artifacts/p3_reuse_20261210/s1_test_*.json
