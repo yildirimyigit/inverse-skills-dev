@@ -1,0 +1,2475 @@
+{
+  "environment": {
+    "python": "3.10.21",
+    "packages": {
+      "torch": "2.7.1+cu128",
+      "stable-baselines3": "2.8.0",
+      "gymnasium": "1.2.3",
+      "mani-skill": "3.0.1",
+      "sapien": "3.0.3",
+      "numpy": "2.2.6",
+      "matplotlib": "3.10.9"
+    },
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "files": {
+    "artifacts/round3_20261210/BIMANUAL_DRAFT.md": {
+      "bytes": 7537,
+      "sha256": "b0837385e7819a103c05b28130797fa7379fa45a95e6ac040ed48662c60e8ec8"
+    },
+    "artifacts/round3_20261210/P3_ASSESSMENT.md": {
+      "bytes": 4676,
+      "sha256": "01662850657241681d6b0599c12fe464dedc6504d925f31d788968637037d0bf"
+    },
+    "artifacts/round3_20261210/PLAN.md": {
+      "bytes": 7026,
+      "sha256": "3739ee2a6e7ababdba1b1bc35ce0ac03ba13093681ca36818ee970f63b9b2ac0"
+    },
+    "artifacts/round3_20261210/R0_checks/evaluator_regression.json": {
+      "bytes": 90,
+      "sha256": "52f4fd47a8af9f17cbe14aa153e7c7a99460a8ec4ff8d626c9db4d967982e057"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "405d1ac74783550d4a80939e921d5337e47d22bf60e81443c664b58388128d22"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "c734269a5011c2979015c6a4156dccfb0f3e67c01e97384baab8e51a1c475f18"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "1b02f13426fc4eae9679fb766d609779cb7fffdde111c8ede6d103f16529d195"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "ec49ad8117e21390c4673bd6cd3e7bac95b9d98ec1176e0f59f9d18357603eb7"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "e848a964367b55506db264743a90c187cfa6917d02876f4c18c9a3b29de6a67e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "301c38b8194dd76f58a2a4dbe2532986cc909b1ec4ee57ad1c34ede107186e01"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "64e727906ccbac7cd33738c67d13c267dcc420867faa1aa2dae5cd66264dc3c9"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "098d903d1127a76d8f354a473df5fa280f9ec4ae2aebea43224efd90e34be396"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "b9f2bb0e27465f68e86146bc75e4702392b0662c4c882209693d1ca6a4bc8660"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "7a1302aba150cd1cb7e575e3abeb3c2aa8a104618868cebf3a8d2b33ca2fc9c0"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "86d69b791488db1bfb14e25f54be2ac3c2a810c759dc291434e988c6669d41d8"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "cfcd3d9a9ecf330edf0c74492ff866dc1401aadcbba9d8824db413824515a688"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "44e5a1f7bfac6d48e429147e74e1b17cb6170d618d0eb8d529e968670f77062d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "8a06ffdeca31bef01e02c94602be36d36228902df3fb1669d01270775acdd1e9"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "e0dfadcdef3d76e209a4af9668e5c8bdb8ecf05fa4c5af4a8409a4d79f14c1c7"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "37bd62f2f8c785e5e6ba1259fd52c8d666bdf046cabccf5312794b4b50009949"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "0cc31ed51875f2395fa8498d895bf5998e04ce328f6a623bb4dd4eee59e36b80"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "293f34e1345d97399b2e07dfb9d762ff97698cbfeed79c4127ec93dee7bd5646"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "9ce433ef7bbb73b56a458c5b95b1766a7fe63125cde53346a34d428c1290edc1"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "6856323c3e451b7eb98655e41d8fcfa17b8c0e82609d099ace79651d08ff8ab4"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "e90e5aa3b35eaab3067398854ffe52e34a50a434d274f72536333d3f0a336a93"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "eb043c4a576c8285a0869133c6c2059b1127d8e2d1eaf88399f6ea9743c6655e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "6fe3adb3a0d0c5033074de7231e162324302c44b5a0e0f35960568a1ca3443a7"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "d9ec8ae4b6661bb1f2f9e1d58bcc36a0b9267efb3fd2a3a12634fbdc895f4e5c"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "9248eb25fc973c8fef2a247b544cdda9aff545a312e19f58782eedc7abf402ef"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "bdf5cdc7662bc9b935a40caa9a487a9a03011fe8751777d52425443b02f28573"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "9fce394bb45c4d4bf5b716c6148c28d63450c405058fefad14c633832f2b1b2d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "9a71a1bdc15fdb18952e29498b4420c242bec8ffdaaa869a0fd89b6732055b15"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "c1db4942d0afc68e5848ec005ed01f7de28ba904874baaa3daba2779ff0c6c55"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "ebeaeba057c507e2cdcd41216da0ac2f1b451199a3eba1407365bdf30ccff9ce"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/config.json": {
+      "bytes": 2389,
+      "sha256": "9d1ed38720d274e38e20bf4a2235ef8185f77d70a7e2731e6ee50493f2826b29"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/sac_hole_best.zip": {
+      "bytes": 3036954,
+      "sha256": "e848a964367b55506db264743a90c187cfa6917d02876f4c18c9a3b29de6a67e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "7bdbec64d4406e3c30b42e1c9dcba21fe8a59bfa885e134596383192aa1b47ff"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/summary.json": {
+      "bytes": 563288,
+      "sha256": "c92a87427c91c89ca9b742a653e4e80f336a939fb6359bb960e5eb206b3eddaa"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "ccbfc036b040e3912082680c4b0cbe9e16b761f6c38acafe995bef7885cf3898"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "4ad84381cf90b6a0e218443a2a22ea9681c9ab013b1cfedab8965deb6233f7a0"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "6c85a9f9500ff0e4586bd3bbe3b357e117f5b7ac57871f7f667a84a1300f0150"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "865f1a6596d71a22c41d85cc4707ba5c53e3eeebe93d27a88395ab1168426a7e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "4284340ce4cf0ce8db132062c70bb2624025f458445079884b70bdcc6c416d24"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "16a10bd915099a84ccc1f1e68c07ed450a770f977360bcba06bacb0d1d7d76e4"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "b7cc4731250373cd2eb3846eaec6fb06c10ceec4666518498d747eba8f9ee52e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "4da6e990f99c20b9ff592ede8355d731779a5cc5749b06a5126445b956274be1"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "4e57b6a5541de74ce7de79f4ce2b2e2e9f65fc82bc50a022ca2c924b56000997"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "f58d1df9108e828f43e75252e43b6f2cff305119c94f7c0e8fa2a5747f5145b8"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "c1a8e9f8ea6f59b1369bb8cca730a0223fdb100b305a4bfd893d78aec31040f3"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "27e1dae566e29cdc1b5d876e9c8b350f266f1ea1a71f69a12d936ff5bd1b457a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "313689badb848f5cb1332ae6ad3e3624dc4881077adee56ce6217392c3e8c090"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "dc674490335c928c62ae60188536b964293800d42a8c9804997e468ea45a6337"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "2a2a55f6b7a2a9a7f8bdce18426ed5c479a9ae34fb9524f6f0e10271e5e7b38e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "7dfef431f2e08c883442f1c6f61b54fe445cda44118546a08f81ca312d125ae9"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "7fc88a138940063585f85e772ac901763949230db9d65ae75611863fee850524"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "2d394a27c52193bcb9e7c703fce475a9fc11a29d90c99a16ed3d33d47732fc4a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "e92128a128682061d7a4ab67e786e441d5b13497d388ff6dd7f6c80fb8c7e3d9"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "c2ae222c3804eeaa5f54070cd69955e2add1588d1214064a623fc420770f3392"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "2b8484a82888e7fa4e7b42055084ec071a253418a032b3f8f172d40289058e98"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "435ea61e2c4778a83e336898c1dfa4138dbea558c34512de7597f4df508a6b9e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "957f5e97913f8720672b1146df8f3ce9d3c2cfed5a65fcc8c6a9360d2c49b4d1"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "e1173bac64beb7d000f8ae7de51d05df0c1664b24700f4b159ffd866d9ad6741"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "2dfaf5054648619ccb0000273ab34800d57f32faa9b566bc89453a6c1ba5a8dd"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "a92dba6ecc4b55afaef1cfb19600fcb5d442e7836f3fb65f13c419f7ed0b29cd"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "c4a8c5ac747b1f782b55ff7ac555d4e89e4f0dbefc10f41ca323c383bdfd4a63"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "88a83e016d195fc7c3521558fc3a3de8f37a345df5998ab243a9fb3c37b85576"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "b5904fee08fdb0dfd3f61866865dcc441a6f8cce8a7787672ccb8a87ae1f5398"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "390bf7f27cf6e1b48decf9167a9762cf3a1797abc51991046563ff197b121bba"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/config.json": {
+      "bytes": 2389,
+      "sha256": "137b789de1002018279bac16fecdacb3f0c9596fb78087482cd4c59292d91510"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/sac_hole_best.zip": {
+      "bytes": 3036955,
+      "sha256": "b7cc4731250373cd2eb3846eaec6fb06c10ceec4666518498d747eba8f9ee52e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "9cfad923d799ce3d6a1766f7bfdf05f76b044007cc6c1deb6915949bde7cf4b1"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/summary.json": {
+      "bytes": 563519,
+      "sha256": "62495bd21c56085cce3eceb750f2971cc366278a7ea96e4b513ca0e7cc425f4b"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "b50c58a08845ada5c8eecf36b86c5625642b7ac426efa7f5d8982e3e88293af7"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "b1985998152e586b2ad6aac2d4bd766a35e90ede1446a6b9559b86afcc64d586"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "e8d302e71f0bacf19869a513ac95ab143fabe53a2b1299d04ff53720160c1a0d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "0f03d2a071360b2eb361104d9acb4b19d7d7197d5e830542291c77be7179034f"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "bdb5f07acb1c12c63ccf4b90248f48e81c7880d95a52f539b273f2881cc2e799"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "e4df7816163d72ff2bb9fd9934b756bffaeb791121b83b416f2dc51936cbf5dc"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "0e30f00c48159a0caac41441487bf8af6d6203f5f7a37a93bf076bb6526d3fcf"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "1c3c59121c80b53a38bb8c0513db756c79287984f76ac5b51271bee24c457aa9"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "6229b97f47f5f4f7d2feaccbddc26cf4b3f3e2b565b26480f37726e1743a9410"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "133efb4ae267b6493e61b76566968a2a92b4e5601a35fe52aa873009b721a5a1"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "7c0abb9796e284422d08000bdcd27f7d9af73b8a132e53288f5508ad44e59dd7"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "ef543ef5c13c6da0e8f34b46dfac6f334cac26ce62c2be32c25db8229f5c327a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "5e8c7e36cc484059aaba50e84cf6fce1d3feea23e20102bfcbcf01e14cb40b27"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "3d8b0ac1dc895954bd7401de2bafa0be81c84dd2b99f75739309e9ccf834efbf"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "1f311d241548460fb395188fa96d11cbcd723aff0050baadf873f64a70810d4a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "57bcebdc06e24a786cbac341b6be4b069ae24ed81ec946218a2fe1d219cd4069"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "d9e2f8ca7951c5ca6e81e0cc90e562ed1cd73a2aaeda492416425188e53e0fd5"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "1658d72315edb80f03464aeb93400374dd24a669f46d8336814ad05b96bc7f12"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "7d1683abd234495826976e5989611b992da1c8ca74c772be163b8535ecca1682"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "066356d127ea9d1617740cec5328fcab7589b314b01c8b2027c9432be8fed53d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "10a63825cb2f97109e550c130feb7913e95d3e004f0216c2847808a4a1d53ef2"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "d594eee53bf45a9639463d30056f7f10716eb2a6a49feae27b6ef521f5cbb473"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "03dec7817b171b87451d38ddd92b1f7199907e4fd3201d21badc72fc50ea8b73"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "35d7a2e8cfd2b650eb25c7691644f2bc777b0b72631f7a7f5973fcc2f98e7c82"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "a7ad6efd7fc580d924c2b433ff5cc3db8ebcc26dcbc56351232a429a50f47ff4"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "0783d2e876108dc785b449d388e055f5fb1a4e6bb44152f0236af503fe7baec3"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "ac7c3a1fe7dd92d3af58a70a6823ad18069ef00e8f263bcdb46f2148e47c880c"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "cc7f700099a17adc1306b456186a95b894ff2dc5a19d825030278165c2394bb4"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "63d13b2dc416c8866ac85b919b826bc5e2b5f2cb6084d81f000e3d5629caf878"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "e616bd5b791d89b0255badf9d80c4edf7be810b56c287efe94e3f002230a2044"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/config.json": {
+      "bytes": 2389,
+      "sha256": "65809196dd28fb6ea4e7b32b286572080e4c18a37aaa79866e88cc710bea7e1c"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/sac_hole_best.zip": {
+      "bytes": 3036953,
+      "sha256": "0f03d2a071360b2eb361104d9acb4b19d7d7197d5e830542291c77be7179034f"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "373dce121747f4679fd9a373afe0faaaea9f2abdbfcd8992c1496b70c2824d30"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/summary.json": {
+      "bytes": 563077,
+      "sha256": "c12fa543756cf5f3c9e4211bd61a37076573a8c331389d42c7066c19de691738"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "22b442757119347c013171940916ed900d2a7b299f1236c93702134916372b8e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "4041597eccde1c069678532a7dc68e1b015923641a2929d3b3d00870e53fde0d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "e7da3aa42267414ed8ecb9bf7dbaecac4fbf9bdb308b1c06c23fea86effb2fdf"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "24a3ef15d20dd102ed20bcc964b23e5a078e173433f63c18258a191910565028"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "0af877cc89519118b89f49be2ab510cac9de63dd1a772fcafc726eadeb91682a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "056edc3db16d7e7ed8155ee933cfac4fb5b1cad853737fd743c80604b0f9bb12"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "bec4e7ce0b1cf1b113669b0d63564cc04fd78dbdd758ef64da9ba734c3b21267"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "2cc413309767bb3a11e5d2a863b2eab68cedea224920b3b9d1074e5ebb963831"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "d357480d0c16a056b23873c1790b52668c5c17b50350c9f038261432c8fea33b"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "5ac4115a65eb3a693ff5f2cc2336e0d8cad3935da8b002f5a9599ea3048dbc64"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "23f1e5504fd1070623f6f9d93d2b4fe5e9f6103b5a310436351682c6942def5a"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "533ef9fdc369a7fa3771245ac8812ed60373591e35217fd9e66f5b7f4e6178ee"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "7dd6c6a45d202e94d0dd627758b4de3d4373e6cae5133b356ed8aa15ea3e9b22"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "63abe37bd3dd0008a4d2107f9ee72d9bc9673740e02d76ded75c937b78137e13"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "4495259c4dddcafef87a07289c1c4fb1194bb9c45b737bd9b0fb60cd3ad2bfdf"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "56ac3522a405c36a1e197f17bceb752ddc75b78730d006e0d6fbf96cbe15fe96"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "27abce7fe1dc06c98d7b891bc5f3d45b228041a034677d85df22cecbea70bb4d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "1b84010f728a0f9596614c1f651aecc010e29292cc537a76f44a33f0a1ad7cca"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "09c1564ab7c75673cc26de810b433639f6d0525d07a18b38c332a32fc64b7fff"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "cff25596f5e3f4df6f30957d715c7005f86ea9c75b6d9b7c5db365ca1d22c90c"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "7fe74a32dc46ff0bdd349edfdab27b5f180b61066cf280e9051c97fcca4cf252"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "8fec18e9de02fbf8b856de88619812c09d40dbaab57f6b2d06f8d040decebd83"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "d7c271c872020fb306bd614bfff85ef2ad9e04ccdb55778352b63024f090bddb"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "80d4602adfe99c890268da795c5136d072ae3b50898d77c8285001e4b71c05da"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "37bb7fd751696c71f2afcba0daa0b7a8c76241dde943f80fbdbbb13164af3ee0"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "c9324aae2871ed97568d4bda8d6c0d0f63618e8aaa5bb60f8f25494b6f9f1bdd"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "d6365c91f5abf13d9f1f0ec6ef7b7f2258fcf97b153902457cb6da94255bca09"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "d736300886b6a452606ff6f600e21af295153edf56ae940edb0b44f15c819a4f"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "95763e8d41314079d2080ab06263dcf57512029f814b016322484ac184094651"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "85d705ed29583407e5f1401bf4c56e7de8403665daf55f751478439ac277683e"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/config.json": {
+      "bytes": 2389,
+      "sha256": "96419c436db56f14381149dc90dbfe21b373260b4e0fbc54eb979546f0d82c01"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/sac_hole_best.zip": {
+      "bytes": 3036950,
+      "sha256": "27abce7fe1dc06c98d7b891bc5f3d45b228041a034677d85df22cecbea70bb4d"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "94c2ac7fe15033351d4267384c4b699938d6756efd5d31236a192adc44c2d2c2"
+    },
+    "artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/summary.json": {
+      "bytes": 562585,
+      "sha256": "47c9e7e4c3dc90c211db95dbb1019652062835df0aeae1382c3d70af43dba4fa"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "bd9d189890dfa0f8374e3b9f476aaa7901a7d3619d5d81373a85a94a53621e10"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "c58d6c1fd1efb9093151dab7023b1d2cc29819078ae83c8a22f608ae71622b30"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "df023fa0b7bb426d3409f5a96538d4dd7258ceb32c73ecd0d836720a89c983c6"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "6e5b8a5e579a0357365a7929e91ddfa8652d767c7457d8282a002728286e4d5c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "da96cbe1ca23719e9869ec667dbde4e71d24728c91b6248e8e59a806ec48331b"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "d174044e446e635610d819425ca22cc59b407cf0785d4e6380adb683dbb28b33"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "7a1e3b565cb7183316efb5e332c932fbe6ae795ec2c3bb579485ea4b9c3fccb2"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "191e3b2f715f5ba35d03cc4519d077bdc2d1815dcaf61f0d5f73901da421ed10"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "cba172c2eaa65860158981111afa49a49027f929b65e06ec038b47b57f399334"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "6d98ea3667f4846fbf696a298d5756977ccad1f73aff243063f11249f8c20c9f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "207cf3e23071541096acbb15c7f14fd9b9d029f640f728b90163aea9e8e2d0c3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "f813b67b0e9f60bfcf8f815601fc3ba881f3cc97ef39be2b2df17835541a6842"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "70f7e688ee63d4ce76da5ddfd3d529afd11dafa93923001cb59efd5b5fe461e3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "f3294a44ac0d9746ec2438246e771ece6885d97600bd657b41f6c7239d104d34"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "a063863f6eec26912db7044a5e7dba89f58b14f90ecb1724875b7c118d12f223"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "3092eeae4911b471df45d027bc2be98f7b07fa45c37cf39bac51210d54013631"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "4e3029121917c013c07085e14908bad902a377f003c05564dac92e5865d797d3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "2016e2b868f283c72f2617e1cf74a43b66d3ac746b86c88cfca0d61f34e6dcd9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "9cd75d155c672a4ae26794f6383d420390ebae6aabfcd1bcc9323f54403163ff"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "5b9fb3039855a615e718a3b3a8afaaf4c1451cd2c974f29b3c8d67a9191fa069"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "3b0124846e8c02e308841f316b361e7150e6fe5de430201e851904a5f69f5fa5"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "64aaa7db329a6a08ebad27041beb290fcbf2c81db25c158c60253847816a68a3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "98e20391832663dcddb152012c469972d052238d6d40518a34dfeea60a9f9c54"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "4e34299eb50d418404f21319e65694e2c39646d16014c7992cc8f6cc89a8f237"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "efe112e99a71d95a0ad7ec7cd0d841c515298130c10d683c39c683acab5e64d3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "22e853b99affe52828754192cde157c94c15a7fce94dfe6a8a83e9113e666190"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "c71a5a37a44c4fd74c5aa132600a1176746f9617cc50016edbf66511dcbc260f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "9fd9c229954462492555ae9b578f1e715728940bc42304ffd13836547f410b38"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "e6be5e0bc5adadd38a72e10af178f9b38bb3c57013f61f84e6d9a82bdd659ba9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "4e858c222db225f043704b200483880815d98a41aa0764ee9014e8d73943d470"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/config.json": {
+      "bytes": 2379,
+      "sha256": "5575dffe9630afe3acb8faf10f3059d6720760267e75e38cfdca1f948110da59"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/sac_hole_best.zip": {
+      "bytes": 3036949,
+      "sha256": "70f7e688ee63d4ce76da5ddfd3d529afd11dafa93923001cb59efd5b5fe461e3"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "7b35a4d45c308d34956d1f3c5a5a7a4d7157559d471a2ea6c9579d208a381524"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed0/1796898695/summary.json": {
+      "bytes": 560173,
+      "sha256": "f00030680ddb0773585aba33176c027f415dbf6d690a5cc5a2d9ad299b28aee5"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "96804df0663e41f2f752f2305bcad2f24649ad23b2a4c4318aa88d88ace8c7d8"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "761507ebfc6fa2196b4fbfab15ef79e782a074dbabcb2bd3042cb1bebf6b4a1e"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "e8e3fcb623c19c589cc53219dd6b8a1ead46f962bcd7771214766b4e2b75057a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "1f24126d4778769fdb274ee9e509d071a1c83b625ff4104ec56c7db164d11bc4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "90b5bbc9756584c5a876317c88a3ceaaf8e0015b7fefa4939142634300294aab"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "5033e77067ab395082505bf00173beb18da505fb0fa572f7e9b20d0dd1e8f577"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "621a4a7fc296695208f7399e485675ed5268cea915b31af415d756c868b3b4b2"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "bca32ac6b5242a118bef750428000b009c98a60d57a44dff6cdb64f2b78b9081"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "e5c42ce4264a967e7cbae2ea2e63536039102cbf436b30690d52f506d8aa0e8c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "7bb141d0c70a784833d1a918f4428dbb4acbca795efbaa3e6e0f1f11b975061a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "2d01710188d9a8c1a8a4d9d580d2809587ab454a92c2934aa4c97fddaf1efb04"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "0d58f86ee605a17a3e124b26d2a879e33293b6ac6a6964b7578531d4c701859a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "89f757d5d54bcb22dd333a0de2347339cc1f2254439cae5d47b72ae46467e790"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "cb9e252d3a6afb3375486d77d78c4bf429bea2a39f98e03a19d1843df3bade5f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "a63445a1e722af4c4423897494e5d25c1f298da231525bbb2fdc37168a5a810c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "79dfd5c5eb28ad92c0ff2b1f604f9039a7cf317cdb1f12d020ce934cfb8f8df2"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "70c638c2a688fe8d91f8f54acb7dde88434974cae698f7a4509c6b549e41799d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "4ec55edfcb99e7d4fadf3e36d7affa5413e456f40b7df5f9398afd329217530d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "ea154d4a732d3dd8ad4b8f1630b723392a23e507a67531c16670cab171b7b6e6"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "a4b2c4504482bfe1b905f48327c6d7cb33eaeb07e2abef130bbbad82351e9714"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "ac5f30b5095baad9ad092f82fb0d0abe665cbce794c4d6be6b936589f21be7f0"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "bfb05cd1d4f3bd9a8ce18a1b982bff7705e0c62a5198b16d611d5d3163fe6ba5"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "929f01be34b9ef7d4b00cfc3465e5dcf31f1edb4b208ff5aea55c7bc43a23911"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "6bb93557b9239c7c04210da5f0097380e2e7e03eb8a5ac508ba655c3bedfd7c0"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "694f37a7c1cd66f47f9d593ff2d0b098a51f8ac8e0e61750da5d20f1d7307797"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "99ac1deb16f58537a4aabf3527f3296ec51db4c468dc1abf4bd840c35f2ec532"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "659c79afb5766e58a45a2f389ee5f5575f709bd9145389d57aa5290cff81bd1f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "9b0382f27fe9ad46175296683465611d17d706c080c8e39118292a3666d629de"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "c8f1f0521a06769248b880d9784344f64f269c4f7b88e3df8a25737b5e799abf"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "3298b256bb25db4e5c0cb303149b5de9ee14db4d27e16d3617f5e029aad2f796"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/config.json": {
+      "bytes": 2379,
+      "sha256": "52cf66a9f42c3ead36d9df265eac4143208e34fd9fc3f84a70071d05898f7b36"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/sac_hole_best.zip": {
+      "bytes": 3036940,
+      "sha256": "6bb93557b9239c7c04210da5f0097380e2e7e03eb8a5ac508ba655c3bedfd7c0"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "1acf6c08941bb9992e6ddcd808e39ba4cf9b4ef13203bdcd08a63f118d8d2ce0"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed1/1796898700/summary.json": {
+      "bytes": 560650,
+      "sha256": "b49f94395dc6341246438f700762586ec773c39aaa89b242ded423eaf5688e06"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "9a48a495e874363a108ffcd51053f72c17164bcd3ed19f38e6d6af246b84b461"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "d9852175cd6be5c12f1227d77157dad60045d68cc16b68687b1602f850cbf797"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "cca2cebd052eea4b0c73677a2792e4092c256708cbdbcd8f312ebd1264a2f830"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "51169ee31535570b0f17a3078bd4a0ebad195793ba6a57bd58d6af15f191d4d9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "6a181e20ff5c7f837937371c108540fb93be13d054eb08a200f9425c21c4045a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "f8639569278c697eda142dbd4c1a2d7b63a287be9a15a483579d62a415e60621"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "c846542988a09547708dc6ee42cf2e3ff8d5614674fcf483fb5f1c2420088942"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "f37f69b71d34715f81588c0646fc564fbfaf708c0e85b8b013dbc1a8ee5a473b"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "0359676958c0cd40bc6c7a300cd4aece0cbfa49a179478434866c92031d9b1a4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "8763a8445d5e3b485872ffe9c3bb1bad3878c7f4903b1c3eea6d4948fb4518e1"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "6b99552a9548151bf60e93d61dbcca4c14600e0f62923f4d23ecb7a166fb9fcb"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "516e20ecb88ae8e13405b91bd9db1548642f822304ff955e86cc56b7c7c84f7e"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "2ce10fe96e46f1d0f98979574a2475b907721ec51b67ae6cf1a034ff62b1b6aa"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "02fe92ad77fba4317f3c8c093655e704ddef85fd1dbf0e5fda63f022bf8042d8"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "110ab7fd5d8a8e9fce514f78bc917f5b5229ba1cdcea1ca6b76258eb1602a536"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "f89c07424299a7413dc32caeb0c3374487b535de0910d1110c0294f1d67b2b8d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "157b1ecbc8c7ce63a0991d28ba6232760743c169b312bac25af0ddfa2928556b"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "68d5cc7090be5ad78bf791214391b680305e59a5e29072dcf8f43d84726cd368"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "34ff09694c8894421179a67147e4b903a1657a8abbb53e0f44acdd6c7d30a3de"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "06539c8e4bdf2d145903951c8c65f1d61de7e6fdfa30d54f56dc983572342be4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "18738a1064af673eaf4825982c4fdf8dd61da7a0dd1ca13debc7192df844189c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "73d4e7e86267cfda082e21afbd2d8f5d8339bb4c40cd119dc9b8c0ad705ebfbd"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "774c7bdff09b921ebf60d1a9a3902c2203b76e923f74f8ac87e67e0cb58b73fc"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "23ef33dd7d06bc3a90f0206f82417ea32be029f14aa97a80d24c802e9cf4dba9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "507f0c767ba2bbebec20c08bf48ef5c9ba8b046fbcd61e8c26f8ffbf740be577"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "b0ebc24cca7e082edc940d2a49f18284c81e68f1eab3a6a5fe28e480ed6dca2c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "5e710ccbba39c8a4eae61c92240594c51d6f13ce0c47a9f9f5738dea132770d2"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "eed750bf79b760e28cd9889823ca658d782e0a094e1f44234f22a06e61bced0c"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "497dce3aa9e0b9884342e1158ce4a971c5305c8c942a12b42f6522f63ae85b22"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "c10de9a4cdbdc0ba9c578c4dafaf3bff817a0d3ded36ce8e23b7fe306070786d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/config.json": {
+      "bytes": 2379,
+      "sha256": "221a8d7109f560f893d0c3093a61a33614140d083060306716491b3ea2b86b9d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/sac_hole_best.zip": {
+      "bytes": 3036949,
+      "sha256": "f8639569278c697eda142dbd4c1a2d7b63a287be9a15a483579d62a415e60621"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "c6d62e2a1db2d87e5d998b6278156ad1a14a30914a3752ff13560986e19292f9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed2/1796900986/summary.json": {
+      "bytes": 567428,
+      "sha256": "cf23f5898f158612f6548d9833e26bcdcf3859cc077487081faa9d5948d623a4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_100000.zip": {
+      "bytes": 3036952,
+      "sha256": "4807e4271b3ed3cea9505067dccee33570ee53dc8b997edd7819dc436e0867ae"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_104000.zip": {
+      "bytes": 3036952,
+      "sha256": "b937e16e6dac384fede2a62615f02863e0a3d40118baaf06b2d10f0b02933a6d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_108000.zip": {
+      "bytes": 3036953,
+      "sha256": "4934808d47809995b1f3b4a2bed4a05d2ddec730f7c1634db46b05f7886beeed"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_112000.zip": {
+      "bytes": 3036953,
+      "sha256": "d402db3dd2332898fc1d2035f87553c78d170d030c9bfeca16b0a462e1245519"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_116000.zip": {
+      "bytes": 3036954,
+      "sha256": "88c505e12b9af1675afe4c7762687f816e18dea85257cd01898c2c1d869257a4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_12000.zip": {
+      "bytes": 3036949,
+      "sha256": "1288815dce6095c4a04d439925572b9f3167a3632ff4c12b93238e7b79a7ae00"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_120000.zip": {
+      "bytes": 3036955,
+      "sha256": "b3dc2adfea292628101ac8db541b73d16095a55bed4704893d70b50f8ba8ba33"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_16000.zip": {
+      "bytes": 3036939,
+      "sha256": "2fdad9b4bcc696705e2c8c81df55d014765ced50ddaa2dcc84889d161e6feb67"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_20000.zip": {
+      "bytes": 3036949,
+      "sha256": "21e2cd7da11314c81946ee3f6f8e86ba58781666314b99fe833490e4a8cfaae7"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_24000.zip": {
+      "bytes": 3036949,
+      "sha256": "6d34e997f3119d3cf5f4e126ed863f37e10d1fdfe5ce6fa59c3e880c80192fbd"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_28000.zip": {
+      "bytes": 3036939,
+      "sha256": "0f766413c3d94709abf3e8a3702d4e595bb9eb917fd0edec8d0f636a5eebef45"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_32000.zip": {
+      "bytes": 3036949,
+      "sha256": "1629bb6acc0b93b0be54877d011e1f87053bd876e2aad246ca3cfcf58af1abaa"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_36000.zip": {
+      "bytes": 3036949,
+      "sha256": "5c5f397eb3734eb096576ccc2cf0bce2e5d2bd410ab61958c20862bc209ad03d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_4000.zip": {
+      "bytes": 3036896,
+      "sha256": "b0f5c3e7d8dc8fd56ec6851d854688019b40802d6899782b05885343a38022d2"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_40000.zip": {
+      "bytes": 3036939,
+      "sha256": "7b0859c6f8a06aa21d243bbc42dfdf16a8b433426efbeb176dd8f374c28198c6"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_44000.zip": {
+      "bytes": 3036950,
+      "sha256": "b0ae51aaf5b9c178f308ac35b7b838e260840faa7054899785fe31fdeb8ed06a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_48000.zip": {
+      "bytes": 3036950,
+      "sha256": "3d6c736cf38c45dc401f34bb6526dcb41ea4d1b0ff66fc321c4655a677b4953d"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_52000.zip": {
+      "bytes": 3036940,
+      "sha256": "8a556e9bf0680fa71466be2a505f2c2115bc4908069b94e575c23f9e86cfad41"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_56000.zip": {
+      "bytes": 3036950,
+      "sha256": "367a14ba2f850047ec5bbbee50c4f5b598a9cdd5b68b9e589d8f2a6366aecb2f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_60000.zip": {
+      "bytes": 3036950,
+      "sha256": "4469280337c0c598e587ca23c740817b5ca3543c9161fc45855c2e0f1a707da1"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_64000.zip": {
+      "bytes": 3036951,
+      "sha256": "14e9b36610aaaa10a879e1395e5f707182a9c691ccc7f5799430da3bb4345097"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_68000.zip": {
+      "bytes": 3036950,
+      "sha256": "5d7180e6c290e702d15a761e0de301e6ab006f7a086299c3c18cf58d8007bdd1"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_72000.zip": {
+      "bytes": 3036950,
+      "sha256": "735cef63a3160442d87978686a4cfdee695f89b0b52195ab8f992d41e4db7c21"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_76000.zip": {
+      "bytes": 3036940,
+      "sha256": "982bfc0798792d90c7e2c7969e32d235528c79f4fdf69561cb76ae7db46ddd90"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_8000.zip": {
+      "bytes": 3036947,
+      "sha256": "4ed9f444a08fdbdb7abef531d9e9e2dfbe8c5919fc2a2610b4fc4b0ca2b36caa"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_80000.zip": {
+      "bytes": 3036951,
+      "sha256": "842f0f16cfcaa02d4422f74682387fb7511466c2710b13dca889577527f65ad4"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_84000.zip": {
+      "bytes": 3036950,
+      "sha256": "159437aeb74aa463302083a138e9457cfa73e142903c52ae06e7f1d91d8ff44a"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_88000.zip": {
+      "bytes": 3036940,
+      "sha256": "12105b926cc53a32993cbc5a24f058527d0da54def2462016c4336945d5247c7"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_92000.zip": {
+      "bytes": 3036951,
+      "sha256": "9bffe6370e2ec4e920a8f176e8b8008d3022cd3a23dd50a14406c7bf04e95f18"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_96000.zip": {
+      "bytes": 3036951,
+      "sha256": "5e48003e4a5c7137f8e1180ba7d523f6b23b3d955cb746d5d32685ce9dfa9ebc"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/config.json": {
+      "bytes": 2379,
+      "sha256": "9e82d6fb54fdfe428f9335aba001e859f3e466fe4212a4565d16303eafb246b9"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/sac_hole_best.zip": {
+      "bytes": 3036951,
+      "sha256": "5e48003e4a5c7137f8e1180ba7d523f6b23b3d955cb746d5d32685ce9dfa9ebc"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/sac_hole_final.zip": {
+      "bytes": 3036937,
+      "sha256": "e617756a92bc8b86c96b4c47de07c22410918c11f621a5403224fb2134ab823f"
+    },
+    "artifacts/round3_20261210/R1_training/refused/seed3/1796901000/summary.json": {
+      "bytes": 566489,
+      "sha256": "924839a6c6d2e2a60b81c9905b081244db54ce89788df5b621d66b1aeda5c1d9"
+    },
+    "artifacts/round3_20261210/R2_eval/reproduction_chosen_seed0.json": {
+      "bytes": 505,
+      "sha256": "e0fcc0ee580dccdd195a9a6cf128697da1f03f73e3b4fe6d4e802e1596d431ae"
+    },
+    "artifacts/round3_20261210/R2_eval/test_chosen.json": {
+      "bytes": 644787,
+      "sha256": "c3c385b604c6578a080482e7c3cebae3a76d5d7ac9a9908ce811e8d7b3ae367c"
+    },
+    "artifacts/round3_20261210/R2_eval/test_refused.json": {
+      "bytes": 653522,
+      "sha256": "b294030d385f377fb2ff41f17934090a90f34ca643b735618a23aba9637ca6b4"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed0.json": {
+      "bytes": 1967134,
+      "sha256": "ddd53095c97b838af5e71a1fde125eb76ddcc9ac6bb498fb875329656c971c99"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed1.json": {
+      "bytes": 1967045,
+      "sha256": "7392248151d3282f23f6a162898b0fbbda41239ee1ac102538b016269fbf4d3f"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed2.json": {
+      "bytes": 1968091,
+      "sha256": "686cca39ff8672fc388de7945a2435836d899a1d4d9beca2eb32ad550436aaac"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed3.json": {
+      "bytes": 1964689,
+      "sha256": "82973d6d74f089ccb1b1d19c2144dd8626a47c4c5bc9488318a07281f237b4d3"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed0.json": {
+      "bytes": 1946178,
+      "sha256": "f411a1f59020756aee49ea75a1bddf6aef60a49bad1c294fd43b436c326dc1a5"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed1.json": {
+      "bytes": 1914855,
+      "sha256": "08c5a7ff3a08526e9967abb8377e1f821c30aa4a1a8490ea2613f6f212e94a94"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed2.json": {
+      "bytes": 1945025,
+      "sha256": "26e0c8e1ca7e5579eb6f14293315386c9fed5056c05d6539ba4b05d193e0d60e"
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed3.json": {
+      "bytes": 1963256,
+      "sha256": "3465b99c1a9573813417c3c71724b5c761876d9c416f9beba53cc935d8282e4d"
+    },
+    "artifacts/round3_20261210/REPORT.md": {
+      "bytes": 4424,
+      "sha256": "ffefd3475704c2171490a2548d9ab29c8dec178460a3b05ab4e80fc71b03589c"
+    },
+    "artifacts/round3_20261210/evaluate.py": {
+      "bytes": 7137,
+      "sha256": "0e98fe9324471fa3af584158c4b7892ba4e9fcbe5d778538e3684a0aeb95795a"
+    },
+    "artifacts/round3_20261210/evaluate_all.py": {
+      "bytes": 4451,
+      "sha256": "a0f9f6822a9a6dae3a7c1b43ffc0fbf59a92549073598808ffb627326dbf03c0"
+    },
+    "artifacts/round3_20261210/figure.py": {
+      "bytes": 2990,
+      "sha256": "0c86a0ef670bf46069d481c4c21d54f544f48e8aa11bc095d5f196d5791d22dc"
+    },
+    "artifacts/round3_20261210/logs_train_runner.log": {
+      "bytes": 432,
+      "sha256": "848ef2b57f12c189d04bdd71c2222024e62f0a5989e532bfe20dddba17d74499"
+    },
+    "artifacts/round3_20261210/manifest.py": {
+      "bytes": 2542,
+      "sha256": "cc2ceb00c454a85f2698a59a3e2465ba2b1f3d963607a933817d5a91a8c2a8aa"
+    },
+    "artifacts/round3_20261210/paper/learning_curves.pdf": {
+      "bytes": 16068,
+      "sha256": "1f29dc8f47140621930662e2bb9d1ce3cc60ff946440ae07b81458002fd0925a"
+    },
+    "artifacts/round3_20261210/paper/learning_curves.png": {
+      "bytes": 155299,
+      "sha256": "868297e26fbbf5491d40e7232b691220d731dd39e26d4c068b672829f1b39cc2"
+    },
+    "artifacts/round3_20261210/refused_contracts.json": {
+      "bytes": 9849,
+      "sha256": "930ccfbf6d0405409859fc8820c04378a9e4145fb78bade71411a89955891493"
+    },
+    "artifacts/round3_20261210/refused_contracts.py": {
+      "bytes": 3878,
+      "sha256": "139d720a1c0a4bd5e5bc3335b139bec1f4bb935115b3873c72ddb6c1056d246d"
+    },
+    "artifacts/round3_20261210/results.json": {
+      "bytes": 31696,
+      "sha256": "2094a756441e4e6a764f42eecb486b0ad659502cc2ee7ebe50e47ba728262d9f"
+    },
+    "artifacts/round3_20261210/summarize.py": {
+      "bytes": 4264,
+      "sha256": "e19c3fb3a23c792c04b4e67e18fcb3ed8b415878ce3382f86336a21e379a8a74"
+    },
+    "artifacts/round3_20261210/train.py": {
+      "bytes": 2291,
+      "sha256": "557349e036312326d3023e9142309151374fb900942b73fb067fdd9fd76bf021"
+    }
+  },
+  "large": {
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed0.json": {
+      "sha256": "ddd53095c97b838af5e71a1fde125eb76ddcc9ac6bb498fb875329656c971c99",
+      "hole": "chosen",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_4000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_8000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_12000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_16000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_20000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_24000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_28000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_32000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_44000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_48000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_76000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_80000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_84000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_88000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_92000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_96000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_100000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_104000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_108000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_112000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_116000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed0/1796898693/ckpt_120000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed1.json": {
+      "sha256": "7392248151d3282f23f6a162898b0fbbda41239ee1ac102538b016269fbf4d3f",
+      "hole": "chosen",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_4000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_8000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_12000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_16000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_20000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_24000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_28000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_32000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_44000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_48000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_76000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_80000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_84000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_88000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_92000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_96000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_100000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_104000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_108000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_112000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_116000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed1/1796898698/ckpt_120000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed2.json": {
+      "sha256": "686cca39ff8672fc388de7945a2435836d899a1d4d9beca2eb32ad550436aaac",
+      "hole": "chosen",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_4000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_8000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_12000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_16000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_20000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_24000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_28000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_32000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_44000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_48000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_76000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_80000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_84000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_88000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_92000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_96000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_100000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_104000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_108000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_112000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_116000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed2/1796900974/ckpt_120000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_chosen_seed3.json": {
+      "sha256": "82973d6d74f089ccb1b1d19c2144dd8626a47c4c5bc9488318a07281f237b4d3",
+      "hole": "chosen",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_4000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_8000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_12000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_16000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_20000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_24000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_28000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_32000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_44000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_48000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_76000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_80000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_84000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_88000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_92000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_96000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_100000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_104000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_108000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_112000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_116000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/chosen/seed3/1796900998/ckpt_120000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed0.json": {
+      "sha256": "f411a1f59020756aee49ea75a1bddf6aef60a49bad1c294fd43b436c326dc1a5",
+      "hole": "refused",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_4000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_8000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_12000.zip": {
+          "goal_met": 10,
+          "goal_met_boolean": 10,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_16000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_20000.zip": {
+          "goal_met": 5,
+          "goal_met_boolean": 5,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_24000.zip": {
+          "goal_met": 11,
+          "goal_met_boolean": 11,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_28000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_32000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_44000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_48000.zip": {
+          "goal_met": 14,
+          "goal_met_boolean": 14,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_76000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_80000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_84000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 14,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_88000.zip": {
+          "goal_met": 14,
+          "goal_met_boolean": 14,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_92000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_96000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_100000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_104000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_108000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_112000.zip": {
+          "goal_met": 10,
+          "goal_met_boolean": 10,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_116000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed0/1796898695/ckpt_120000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed1.json": {
+      "sha256": "08c5a7ff3a08526e9967abb8377e1f821c30aa4a1a8490ea2613f6f212e94a94",
+      "hole": "refused",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_4000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_8000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_12000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_16000.zip": {
+          "goal_met": 12,
+          "goal_met_boolean": 12,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_20000.zip": {
+          "goal_met": 5,
+          "goal_met_boolean": 5,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_24000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_28000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_32000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_40000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_44000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_48000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_52000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_56000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_60000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_68000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_72000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_76000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_80000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_84000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_88000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_92000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_96000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_100000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_104000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_108000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_112000.zip": {
+          "goal_met": 7,
+          "goal_met_boolean": 7,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_116000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed1/1796898700/ckpt_120000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed2.json": {
+      "sha256": "26e0c8e1ca7e5579eb6f14293315386c9fed5056c05d6539ba4b05d193e0d60e",
+      "hole": "refused",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_4000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_8000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_12000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_16000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_20000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_24000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_28000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_32000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_36000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_40000.zip": {
+          "goal_met": 11,
+          "goal_met_boolean": 11,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_44000.zip": {
+          "goal_met": 11,
+          "goal_met_boolean": 11,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_48000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_52000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_56000.zip": {
+          "goal_met": 14,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_60000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_64000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_68000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_72000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_76000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_80000.zip": {
+          "goal_met": 1,
+          "goal_met_boolean": 1,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_84000.zip": {
+          "goal_met": 1,
+          "goal_met_boolean": 1,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_88000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_92000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_96000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_100000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_104000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_108000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_112000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_116000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed2/1796900986/ckpt_120000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        }
+      }
+    },
+    "artifacts/round3_20261210/R2_eval/validation_refused_seed3.json": {
+      "sha256": "3465b99c1a9573813417c3c71724b5c761876d9c416f9beba53cc935d8282e4d",
+      "hole": "refused",
+      "scenes": "validation",
+      "policies": {
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_4000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_8000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_12000.zip": {
+          "goal_met": 0,
+          "goal_met_boolean": 0,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_16000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_20000.zip": {
+          "goal_met": 15,
+          "goal_met_boolean": 15,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_24000.zip": {
+          "goal_met": 13,
+          "goal_met_boolean": 13,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_28000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_32000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_36000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_40000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_44000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_48000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_52000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_56000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_60000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_64000.zip": {
+          "goal_met": 20,
+          "goal_met_boolean": 20,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_68000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_72000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_76000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_80000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_84000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_88000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_92000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_96000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 16,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_100000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_104000.zip": {
+          "goal_met": 16,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_108000.zip": {
+          "goal_met": 17,
+          "goal_met_boolean": 17,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_112000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_116000.zip": {
+          "goal_met": 18,
+          "goal_met_boolean": 18,
+          "episodes": 20
+        },
+        "/workspace/inverse-skills-dev/artifacts/round3_20261210/R1_training/refused/seed3/1796901000/ckpt_120000.zip": {
+          "goal_met": 19,
+          "goal_met_boolean": 19,
+          "episodes": 20
+        }
+      }
+    }
+  }
+}
