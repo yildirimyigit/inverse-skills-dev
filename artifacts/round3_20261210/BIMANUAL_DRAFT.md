@@ -1,12 +1,13 @@
-# Bimanual (SocketPeg-v1): status, the values to freeze, and the direct baseline's cost (draft)
+# Bimanual (SocketPeg-v1): status, the frozen values, and the direct baseline's cost
 
-First written 2026-12-10, revised the same day after your decisions:
-- train only the chosen hole, with four seeds, after you approve §3;
-- do not train the refused holes; document them instead;
-- estimate the direct baseline's cost before deciding whether to run it.
+First written 2026-12-10, revised twice the same day.
 
-Nothing is trained. Nothing here is frozen until you approve §3. The layout also waits for your
-confirmation of the FR3 arrangement.
+**Approved (2026-12-10).** §3 is approved **except the layout (§3.4)**: the physics, numerics,
+geometry, predicate thresholds, learning specification, training protocol and evaluation criteria.
+The layout waits for the confirmed FR3 arrangement. If the layout changes, the physical and symbolic
+feasibility are revalidated before the protocol is frozen and the four seeds are trained.
+
+Nothing is trained yet. The refused holes and the direct baseline are not to be built for now.
 
 **Correction (2026-12-10).** The first version's §4 called both refused contracts "close to
 unsatisfiable". A follow-up check shows that one of them, {¬in_socket(peg)}, can be met by a
@@ -53,12 +54,14 @@ Committed in 00aebf7 and 936bcfa.
 
   No failing grip is ever robustly secured, and contact alone never makes it true. These grips are
   scripted. §3.7 re-checks the same relation on the learned grips.
-- **The refused holes:** see `BIMANUAL_REFUSED.md`.
-  - The right arm alone is physically impossible.
-  - Of the two-arm alternatives:
-    - {¬in_socket(peg)} can meet its contract, but only through a narrow coordinated sequence;
-    - {in_region(peg,src)} cannot meet its contract at the executive's stop, although the same
-      controller restores the complete goal.
+- **The refused holes:** see `BIMANUAL_REFUSED.md`. Neither is physically impossible.
+  - Physically, the right arm alone cannot extract the peg without lifting the socket.
+  - The two-arm alternatives fail only through the derived fences, judged where the target first
+    holds:
+    - {¬in_socket(peg)}: met 10/10 by a release-first controller;
+    - {in_region(peg,src)}: 0/10 at the stop, on gripper_open(right) alone, although the same
+      controller restores the complete goal 10/10.
+  - Nothing is claimed about how hard either would be to learn.
 
 ## 3. The values to freeze: please approve
 
@@ -85,19 +88,52 @@ Robust thresholds follow from the score 0.5(1 + tanh(margin/T)): robustly true a
 | Simulation | 500 Hz, 50 solver position iterations, CPU |
 | Control | 20 Hz (25 simulation steps per control step), `pd_ee_delta_pos` for both arms, ManiSkill's default gains |
 
-**Sensitivity** (`artifacts/feasibility_20261209/bimanual/spike_numerics.json`, 3 positions × 2 seeds):
+**Sensitivity, reconciled (2026-12-10).** Each table has one denominator per setting, and each
+number has a recorded source:
+- `sensitivity.py` and `sensitivity.json`;
+- the earlier version of this table, which mixed 6, 16 and 20, is replaced.
 
-| Setting | Unsecured extraction lifts the socket | Secured extraction works | Secured: largest rise |
+**The frozen environment, the same 10 scenes (0–9) at each setting; only the frequency and the
+iterations change:**
+
+| Setting | Peg robustly inserted | Pad force on the peg | Unsecured extraction lifts the socket (≥ 10 mm) | Secured extraction succeeds (peg robustly out, socket robustly home) | Secured: largest rise |
+|---|---|---|---|---|---|
+| 100 Hz / 15 iterations (ManiSkill default) | 10/10 | 1.0–1.1 N | **0/10** | 10/10 | 0.3 mm |
+| **500 Hz / 50 iterations (frozen)** | 10/10 | 9.4–9.6 N | **10/10** | 10/10 | 2.6 mm |
+| 1000 Hz / 100 iterations | 7/10 | 9.9–10.1 N (0 N in the scene where the peg never reached the pads) | 9/10 | 9/10 | 7.7 mm |
+
+- The nominal pad force is k × preload = 10 N.
+- **At 1000 Hz, the scripted insertion was tuned at 500 Hz:**
+  - it left the peg robustly inserted in 7 scenes, partly inserted but gripped by the pads in 2, and
+    not inserted in 1;
+  - wherever the pads gripped the peg, the unsecured lift happened (9/9).
+- **The 1000 Hz secured failure (scene 3) depends on the episode before it, not on the setting:**
+  - run with the scene rebuilt (`reconfigure`), the same extraction succeeds;
+  - see "the reset" below.
+
+**The feasibility spike's environment, the same 6 configurations (3 socket positions × 2 seeds) at
+each setting** (`spike_*.json`, re-tabulated; nothing rerun):
+
+| Setting | Unsecured extraction lifts the socket | Secured extraction, functional* | Secured: largest rise |
 |---|---|---|---|
-| 100 Hz / 15 iterations (ManiSkill default) | **0/6** | 6/6 | 1.0 mm |
-| **500 Hz / 50 iterations (frozen)** | 19/20 (nominal set) | 16/16 within reach | 3.4 mm |
-| 1000 Hz / 100 iterations | 6/6 | 6/6 | 4.1 mm |
+| 100 Hz / 15 | **0/6** | 6/6 | 1.0 mm |
+| 500 Hz / 50 | 6/6 | 6/6 | 3.4 mm |
+| 1000 Hz / 100 | 6/6 | 6/6 | 4.1 mm |
 
-- **Why the default fails:** the solver has not converged, so the light pads press with about 1 N of
-  their 10 N. That is a solver artifact, not physics.
-- **Why 500 Hz / 50:** it is the lowest setting at which the pad force matches the spring and the
-  results equal those at 1000 Hz / 100.
-- **For the paper:** state the setting, the sensitivity, and that every run shows the unsecured lift.
+\*Functional: the peg came out, the socket rose less than 10 mm and ended within 5 mm of home.
+
+**What to say in the paper:**
+- **At ManiSkill's default numerics the solver has not converged.** The light pads press with about
+  1 N of their 10 N, the clip barely grips, and the unsecured lift disappears (0/10). This is a solver
+  artifact, not physics.
+- **At 500 Hz / 50 the pad force is within 6% of the spring's.** The outcomes agree with 1000 Hz / 100
+  wherever the peg was inserted: the unsecured lift, the secured success, and the pad force within
+  0.7 N.
+- **500 Hz / 50 is the lowest setting tested at which this holds.** Report the setting and both
+  tables.
+- **Wording changes:**
+  - "the results equal those at 1000 Hz" becomes "the outcomes agree";
+  - "the pad force matches the spring" becomes "within 6%".
 
 ### 3.3 Geometry (`socket_env.py`)
 
@@ -146,6 +182,16 @@ Derived by the planner (`artifacts/socket/hole_spec.json`).
 | Action, 4-D | left hand Δxyz, at most 2.5 cm per step; gripper command in [−1, 1] (continuous, so partial grips are possible); the right arm holds |
 | Episode | 40 steps in training. In execution the skill stops when the target robustly holds, at most 40 steps; up to 3 attempts |
 
+**The action space is our design decision, not the planner's.**
+- **What the planner derives:** the target, the start, the fences and the handoff conditions. It does
+  not decide which actuators the skill may use.
+- **What we chose:**
+  - We gave the securing skill the left arm only, the arm named in its target literal.
+  - The right arm holds its position throughout.
+- **To state in the paper:** this is an experimental design choice, alongside the observation.
+- **Its consequence for the refused holes:** a skill for either of them would need both arms, by the
+  physics of BIMANUAL_REFUSED §1, so it would need a different, two-arm interface.
+
 ### 3.7 Training and evaluation: frozen before training
 
 **Training (the Drawer grasp protocol, as in Round 2):**
@@ -178,18 +224,41 @@ Derived by the planner (`artifacts/socket/hole_spec.json`).
 - training: about 0.5 h per seed, all 4 together in about 1 h;
 - Stage 4 and the complete-restoration curves: about 2 h.
 
-### 3.8 To approve
+### 3.8 Approval status
 
-1. The physics and numerics (§3.1–3.2).
-2. The predicate thresholds (§3.5).
-3. The learning problem, training protocol and evaluation (§3.6–3.7).
-4. The layout (§3.4), after your FR3 arrangement.
+1. The physics and numerics (§3.1–3.2): approved 2026-12-10.
+2. The predicate thresholds (§3.5): approved.
+3. The learning problem, training protocol and evaluation (§3.6–3.7): approved.
+4. The layout (§3.4): **pending** your FR3 arrangement.
+
+### 3.9 The reset: to fix when the protocol is frozen (found 2026-12-10)
+
+**The problem.** `socket_primitives.reset` calls `env.reset(seed)` without rebuilding the scene. The
+contact solver's caches therefore carry over from one episode to the next, and an episode can depend
+on the one before it. Drawer met the same problem in October and fixed it with `reconfigure`
+(`motion.reset`).
+
+**Evidence** (scratch checks, nothing recorded as a result):
+
+| Setting | Episode order | Secured extraction after an unsecured one, same scene | Outcome changed? |
+|---|---|---|---|
+| 1000 Hz / 100 | not rebuilt | scene 3: socket off home (0.05) | **yes**: rebuilt, home 0.97 |
+| 500 Hz / 50 (frozen) | not rebuilt / rebuilt | scenes 0–4 | **no**: every score within 0.001 |
+
+**The fix, before training:**
+- `socket_primitives.reset` passes `reconfigure`, as Drawer does. Every validation and test episode
+  then depends only on its seed.
+- Rerun Stage 0's confirming checks and Stage 2 (about 30 min) under the fixed reset, as part of the
+  freeze, together with the layout revalidation.
+- The committed Stage 0–2 records stay as they are.
+- No approved value changes.
 
 ## 4. Decisions taken (2026-12-10)
 
-- **Chosen hole:** 4 seeds, after §3 is approved.
+- **Chosen hole:** §3 approved; 4 seeds once the layout is confirmed (and revalidated, if it
+  changes).
 - **Refused holes:** not trained. Their feasibility is in `BIMANUAL_REFUSED.md`.
-- **The direct baseline:** secondary; its cost is estimated in §5.
+- **The direct baseline:** not to be built for now; its cost is estimated in §5.
 
 ## 5. A fair direct bimanual baseline: design and cost (not built)
 
@@ -225,12 +294,13 @@ Derived by the planner (`artifacts/socket/hole_spec.json`).
   - a pre-check: a reference controller through the same interface, and random actions;
   - the training and evaluation scripts.
 
-**The risk:**
+**The risk (an expectation; untested):**
 - The reward is flat until the peg nears its rack.
 - Before any reward appears, the policy must secure, pull within the clip's geometry, carry and place.
   Random actions will essentially never do this. For comparison, Drawer's simpler direct task found
   1 grasp in 32 random episodes.
-- An unshaped run will most likely stay at 0% within 1 M, and possibly within 3 M.
+- We expect an unshaped run to stay at 0% within 1 M, and possibly within 3 M. This is a
+  forecast, not a result.
 - Shaping it would add task knowledge the targeted method does not get, which is unfair the other
   way.
 - **So a 0% result would be honest but weak:** it shows a budget, not an impossibility.

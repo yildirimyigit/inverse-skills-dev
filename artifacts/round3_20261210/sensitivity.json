@@ -1,0 +1,666 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "lifted_mm": 10.0,
+  "nominal_pad_force_N": 10.0,
+  "frozen_env": {
+    "100 Hz / 15 (ManiSkill default)": {
+      "summary": {
+        "scenes": 10,
+        "inserted": 10,
+        "pad_force_N": [
+          1.01,
+          1.06,
+          1.12
+        ],
+        "unsecured_lifted": 0,
+        "unsecured_off_home": 0,
+        "secured_robustly": 10,
+        "secured_succeeded": 10,
+        "secured_max_rise_mm": 0.3
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "inserted": true,
+          "pad_force_N": [
+            1.05,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.1,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 1,
+          "inserted": true,
+          "pad_force_N": [
+            1.12,
+            1.01
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.0,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 2,
+          "inserted": true,
+          "pad_force_N": [
+            1.06,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 1.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.2,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 3,
+          "inserted": true,
+          "pad_force_N": [
+            1.05,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.2,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 4,
+          "inserted": true,
+          "pad_force_N": [
+            1.08,
+            1.04
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.0,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 5,
+          "inserted": true,
+          "pad_force_N": [
+            1.06,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 1.7,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.3,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 6,
+          "inserted": true,
+          "pad_force_N": [
+            1.05,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.1,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 7,
+          "inserted": true,
+          "pad_force_N": [
+            1.05,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.9,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.3,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 8,
+          "inserted": true,
+          "pad_force_N": [
+            1.06,
+            1.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 1.1,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.2,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 9,
+          "inserted": true,
+          "pad_force_N": [
+            1.06,
+            1.05
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.7,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.3,
+            "succeeded": true
+          }
+        }
+      ]
+    },
+    "500 Hz / 50 (frozen)": {
+      "summary": {
+        "scenes": 10,
+        "inserted": 10,
+        "pad_force_N": [
+          9.41,
+          9.5,
+          9.58
+        ],
+        "unsecured_lifted": 10,
+        "unsecured_off_home": 10,
+        "secured_robustly": 10,
+        "secured_succeeded": 10,
+        "secured_max_rise_mm": 2.6
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "inserted": true,
+          "pad_force_N": [
+            9.41,
+            9.58
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.5,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.2,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 1,
+          "inserted": true,
+          "pad_force_N": [
+            9.5,
+            9.52
+          ],
+          "unsecured": {
+            "max_rise_mm": 141.0,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.2,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 2,
+          "inserted": true,
+          "pad_force_N": [
+            9.5,
+            9.49
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.8,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.8,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 3,
+          "inserted": true,
+          "pad_force_N": [
+            9.51,
+            9.5
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.7,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.9,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 4,
+          "inserted": true,
+          "pad_force_N": [
+            9.49,
+            9.51
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.3,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.6,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 5,
+          "inserted": true,
+          "pad_force_N": [
+            9.45,
+            9.48
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.7,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.9,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 6,
+          "inserted": true,
+          "pad_force_N": [
+            9.5,
+            9.49
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.4,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.9,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 7,
+          "inserted": true,
+          "pad_force_N": [
+            9.47,
+            9.47
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.5,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.8,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 8,
+          "inserted": true,
+          "pad_force_N": [
+            9.5,
+            9.5
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.6,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.9,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 9,
+          "inserted": true,
+          "pad_force_N": [
+            9.47,
+            9.47
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.7,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.2,
+            "succeeded": true
+          }
+        }
+      ]
+    },
+    "1000 Hz / 100": {
+      "summary": {
+        "scenes": 10,
+        "inserted": 7,
+        "pad_force_N": [
+          0.0,
+          9.96,
+          10.1
+        ],
+        "unsecured_lifted": 9,
+        "unsecured_off_home": 9,
+        "secured_robustly": 10,
+        "secured_succeeded": 9,
+        "secured_max_rise_mm": 7.7
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "inserted": true,
+          "pad_force_N": [
+            9.98,
+            9.97
+          ],
+          "unsecured": {
+            "max_rise_mm": 142.4,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.4,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 1,
+          "inserted": true,
+          "pad_force_N": [
+            9.94,
+            10.1
+          ],
+          "unsecured": {
+            "max_rise_mm": 141.5,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.0,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 2,
+          "inserted": true,
+          "pad_force_N": [
+            9.95,
+            9.95
+          ],
+          "unsecured": {
+            "max_rise_mm": 141.6,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.7,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 3,
+          "inserted": true,
+          "pad_force_N": [
+            9.96,
+            9.95
+          ],
+          "unsecured": {
+            "max_rise_mm": 140.0,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 7.7,
+            "succeeded": false
+          }
+        },
+        {
+          "seed": 4,
+          "inserted": true,
+          "pad_force_N": [
+            10.03,
+            10.06
+          ],
+          "unsecured": {
+            "max_rise_mm": 141.7,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.3,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 5,
+          "inserted": false,
+          "pad_force_N": [
+            0.0,
+            0.0
+          ],
+          "unsecured": {
+            "max_rise_mm": 0.0,
+            "lifted": false,
+            "off_home": false
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.0,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 6,
+          "inserted": true,
+          "pad_force_N": [
+            9.95,
+            9.95
+          ],
+          "unsecured": {
+            "max_rise_mm": 142.7,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 0.1,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 7,
+          "inserted": false,
+          "pad_force_N": [
+            9.97,
+            9.99
+          ],
+          "unsecured": {
+            "max_rise_mm": 143.3,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.3,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 8,
+          "inserted": false,
+          "pad_force_N": [
+            9.98,
+            9.96
+          ],
+          "unsecured": {
+            "max_rise_mm": 143.8,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 1.5,
+            "succeeded": true
+          }
+        },
+        {
+          "seed": 9,
+          "inserted": true,
+          "pad_force_N": [
+            9.97,
+            9.98
+          ],
+          "unsecured": {
+            "max_rise_mm": 142.6,
+            "lifted": true,
+            "off_home": true
+          },
+          "secured": {
+            "secured_score": 1.0,
+            "max_rise_mm": 2.6,
+            "succeeded": true
+          }
+        }
+      ]
+    }
+  },
+  "spike": {
+    "configurations": [
+      [
+        -0.0798,
+        0.009,
+        1
+      ],
+      [
+        -0.0773,
+        -0.0046,
+        0
+      ],
+      [
+        0.0002,
+        0.009,
+        1
+      ],
+      [
+        0.0027,
+        -0.0046,
+        0
+      ],
+      [
+        0.0802,
+        0.009,
+        1
+      ],
+      [
+        0.0827,
+        -0.0046,
+        0
+      ]
+    ],
+    "table": {
+      "500 Hz / 50 (nominal set, same 6)": {
+        "configurations": 6,
+        "unsecured_lifted": 6,
+        "secured_functional": 6,
+        "secured_max_rise_mm": 3.37
+      },
+      "1000Hz_100it": {
+        "configurations": 6,
+        "unsecured_lifted": 6,
+        "secured_functional": 6,
+        "secured_max_rise_mm": 4.05
+      },
+      "100Hz_15it_maniskill_default": {
+        "configurations": 6,
+        "unsecured_lifted": 0,
+        "secured_functional": 6,
+        "secured_max_rise_mm": 1.0
+      }
+    }
+  }
+}
