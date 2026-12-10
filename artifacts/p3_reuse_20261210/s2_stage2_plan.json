@@ -1,0 +1,83 @@
+{
+  "start": [
+    "drawer_closed(drawer)",
+    "in_drawer(cube)"
+  ],
+  "goal": {
+    "true": [
+      "drawer_open(drawer)",
+      "in_region(cube,src)"
+    ],
+    "false": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)",
+      "handle_grasped(drawer)",
+      "in_drawer(cube)"
+    ]
+  },
+  "policies": {
+    "0": {
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ]
+    },
+    "1": {
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ]
+    },
+    "2": {
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ]
+    },
+    "3": {
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ]
+    }
+  },
+  "library_with_holes": {
+    "plan": [
+      "approach_handle(drawer)",
+      "HOLE[handle_grasped(drawer)]",
+      "pull_open(drawer)",
+      "pick_from_drawer(cube)",
+      "place_at_src(cube)"
+    ],
+    "fences": {
+      "true": [
+        "in_drawer(cube)"
+      ],
+      "false": []
+    },
+    "handoff_conditions": {
+      "hold": [
+        "at_handle_standoff(drawer)",
+        "in_drawer(cube)"
+      ],
+      "absent": [
+        "handle_grasped(drawer)"
+      ]
+    }
+  },
+  "library_only": {
+    "plan": null
+  }
+}

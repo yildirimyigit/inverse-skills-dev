@@ -1,0 +1,6541 @@
+{
+  "condition": "learned_seed0",
+  "seeds": [
+    8600,
+    8601,
+    8602,
+    8603,
+    8604,
+    8605,
+    8606,
+    8607,
+    8608,
+    8609,
+    8610,
+    8611,
+    8612,
+    8613,
+    8614,
+    8615,
+    8616,
+    8617,
+    8618,
+    8619,
+    8620,
+    8621,
+    8622,
+    8623,
+    8624,
+    8625,
+    8626,
+    8627,
+    8628,
+    8629,
+    8630,
+    8631,
+    8632,
+    8633,
+    8634,
+    8635,
+    8636,
+    8637,
+    8638,
+    8639,
+    8640,
+    8641,
+    8642,
+    8643,
+    8644,
+    8645,
+    8646,
+    8647,
+    8648,
+    8649
+  ],
+  "goal": {
+    "true": [
+      "drawer_open(drawer)",
+      "in_region(cube,src)"
+    ],
+    "false": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)",
+      "handle_grasped(drawer)",
+      "in_drawer(cube)"
+    ]
+  },
+  "learned_action": {
+    "name": "LEARNED[handle_grasped(drawer)]",
+    "pre": [
+      "at_handle_standoff(drawer)",
+      "drawer_closed(drawer)"
+    ],
+    "pre_absent": [
+      "drawer_open(drawer)",
+      "handle_grasped(drawer)"
+    ],
+    "add": [
+      "handle_grasped(drawer)"
+    ],
+    "delete": [
+      "at_handle_standoff(drawer)"
+    ],
+    "hole_for": null,
+    "learned_for": {
+      "atom": "handle_grasped(drawer)",
+      "polarity": "positive"
+    }
+  },
+  "rows": [
+    {
+      "seed": 8600,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987894244009945,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525746525769061,
+        "in_drawer(cube)": 5.058979513083983e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.985,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8601,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987832812545778,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525747872122441,
+        "in_drawer(cube)": 3.475875071101697e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9858,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8602,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987843347113315,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748545297767,
+        "in_drawer(cube)": 2.389574565997421e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9852,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8603,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.993,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987902313003625,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525750564818303,
+        "in_drawer(cube)": 7.376317667784349e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9933,
+          "drawer_open(drawer)": 0.0003,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8604,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987872477795657,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525749386765651,
+        "in_drawer(cube)": 5.020892707152669e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9847,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8605,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 0.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987863991566446,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525751574575507,
+        "in_drawer(cube)": 2.5166594364023354e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9847,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8606,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.998787749452006,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525749723352407,
+        "in_drawer(cube)": 1.6791449841679906e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9862,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8607,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987843926069238,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525746694063433,
+        "in_drawer(cube)": 1.1843062808214455e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9849,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8608,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.981,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.1,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987875942805196,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748377004022,
+        "in_drawer(cube)": 4.773430095639242e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9813,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8609,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.982,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.0,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987810428054128,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525751574575507,
+        "in_drawer(cube)": 5.20893583821902e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9824,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8610,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.989,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.0,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987906075495467,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747030652003,
+        "in_drawer(cube)": 1.5402534525588152e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9892,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8611,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.982,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.0,
+          "tilt_deg": 3.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 4.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 4.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987833192817553,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525748545297767,
+        "in_drawer(cube)": 3.314221497241476e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9816,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8612,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987895631250685,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747872122441,
+        "in_drawer(cube)": 1.6096694033240766e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9841,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8613,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987828447624532,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748713591458,
+        "in_drawer(cube)": 1.531275961585976e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9846,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8614,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987864912699391,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747367240349,
+        "in_drawer(cube)": 1.016050354962772e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9846,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8615,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.972,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.9,
+          "tilt_deg": 1.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987886187670019,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525747535534437,
+        "in_drawer(cube)": 7.032540433327128e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9721,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8616,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987868632643417,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747703828467,
+        "in_drawer(cube)": 3.009394178299374e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9839,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8617,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.988,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.2,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987903645311441,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747872122441,
+        "in_drawer(cube)": 4.803934305908086e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9881,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8618,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 3.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 4.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987887016981203,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747030652003,
+        "in_drawer(cube)": 3.2750869793929382e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9857,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8619,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987888837661172,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.95257498916457,
+        "in_drawer(cube)": 1.3400321796641634e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9853,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8620,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.878,
+        "drawer_open(drawer)": 0.001,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 6.0,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987890892357725,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747367240349,
+        "in_drawer(cube)": 1.449809006182079e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.8785,
+          "drawer_open(drawer)": 0.0006,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8621,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.982,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.0,
+          "tilt_deg": 4.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 4.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 5.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987795106819461,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525748713591458,
+        "in_drawer(cube)": 4.445391249552344e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.982,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8622,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987936707927851,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525748713591458,
+        "in_drawer(cube)": 4.782473828068845e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9837,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8623,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.977,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.5,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987859493267375,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748377004022,
+        "in_drawer(cube)": 9.146979451646331e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9769,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8624,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987892694436464,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525752079453342,
+        "in_drawer(cube)": 2.36666980457656e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9843,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8625,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987909081048404,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747030652003,
+        "in_drawer(cube)": 2.3609021959636323e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9863,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8626,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987846187351925,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525747703828467,
+        "in_drawer(cube)": 2.5617443166758846e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9837,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8627,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.983,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.9,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987850726738824,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525746525769061,
+        "in_drawer(cube)": 3.2363414614877684e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9828,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8628,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987868795139274,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525749050178668,
+        "in_drawer(cube)": 4.1624216851055e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9862,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8629,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.976,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.6,
+          "tilt_deg": 5.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 6.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 5.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 6.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987853926802279,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748713591458,
+        "in_drawer(cube)": 8.159075581826158e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9764,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8630,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.998781608696361,
+        "handle_grasped(drawer)": 1.1102230246251565e-16,
+        "in_region(cube,src)": 0.9525749218472188,
+        "in_drawer(cube)": 7.917123717726682e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9842,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8631,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.983,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.9,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987856782644935,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525749050178668,
+        "in_drawer(cube)": 1.6964073978886773e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9831,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8632,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.993,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 5.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 4.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 5.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987855933192205,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747198946204,
+        "in_drawer(cube)": 8.717216226639124e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9933,
+          "drawer_open(drawer)": 0.0003,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8633,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 2.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987862438125266,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748377004022,
+        "in_drawer(cube)": 2.3850549646375896e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9847,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8634,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987844233628369,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747872122441,
+        "in_drawer(cube)": 5.580340745048318e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9862,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8635,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987890117381502,
+        "handle_grasped(drawer)": 1.6653345369377348e-16,
+        "in_region(cube,src)": 0.9525746020885608,
+        "in_drawer(cube)": 1.1497342788935327e-07
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9861,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8636,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.974,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 2.8,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987817972683622,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525751574575507,
+        "in_drawer(cube)": 9.477318657635792e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9737,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8637,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.983,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.9,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987864479233763,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525749386765651,
+        "in_drawer(cube)": 9.68907953868836e-10
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.983,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8638,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 5
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987889810981889,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747198946204,
+        "in_drawer(cube)": 8.061801004544122e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9851,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 5,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 41,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8639,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 3.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987893631411549,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525749386765651,
+        "in_drawer(cube)": 1.8209198426877293e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.985,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8640,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 2.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 3.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987864425049472,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525751237989999,
+        "in_drawer(cube)": 1.777020419702069e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9842,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8641,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.6,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 39
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987896586012444,
+        "handle_grasped(drawer)": 1.6653345369377348e-16,
+        "in_region(cube,src)": 0.9525751237989999,
+        "in_drawer(cube)": 1.1106841046881755e-07
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9851,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8642,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.987,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.3,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 2.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987918848439288,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525747872122441,
+        "in_drawer(cube)": 9.78306302634735e-09
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9871,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8643,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.922,
+        "drawer_open(drawer)": 0.001,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 5.1,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.2,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 39
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987861805853973,
+        "handle_grasped(drawer)": 1.1102230246251565e-16,
+        "in_region(cube,src)": 0.9525746694063433,
+        "in_drawer(cube)": 8.050746469479009e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9223,
+          "drawer_open(drawer)": 0.0006,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8644,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.4,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.998782973371817,
+        "handle_grasped(drawer)": 1.1102230246251565e-16,
+        "in_region(cube,src)": 0.9525747367240349,
+        "in_drawer(cube)": 5.932397056929162e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9838,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8645,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.984,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.8,
+          "tilt_deg": 0.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 39
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987842949065144,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525749386765651,
+        "in_drawer(cube)": 6.876772479236237e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.984,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8646,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.986,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.5,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.9,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 1.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987936366796628,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525749386765651,
+        "in_drawer(cube)": 4.264142816623462e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9856,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8647,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 2.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987843998436792,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.9525748545297767,
+        "in_drawer(cube)": 4.456206570413457e-09
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9848,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8648,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.992,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.4,
+          "tilt_deg": 3.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 4.3,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 4.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 38
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.2,
+          "tilt_deg": 3.0,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987943546473248,
+        "handle_grasped(drawer)": 5.551115123125783e-17,
+        "in_region(cube,src)": 0.9525749218472188,
+        "in_drawer(cube)": 5.756844079218837e-08
+      },
+      "final_opening_mm": 147.2,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.992,
+          "drawer_open(drawer)": 0.0003,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    },
+    {
+      "seed": 8649,
+      "measured_state": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "forward_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.985,
+        "drawer_open(drawer)": 0.0,
+        "handle_grasped(drawer)": 0.0,
+        "in_region(cube,src)": 0.0,
+        "in_drawer(cube)": 0.982
+      },
+      "forward_effects_unmet": [],
+      "ok": true,
+      "steps": [
+        {
+          "action": "approach_handle(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 1.7,
+          "tilt_deg": 1.1,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 9
+        },
+        {
+          "action": "LEARNED[handle_grasped(drawer)]",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 0.0,
+          "tilt_deg": 1.7,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 6
+        },
+        {
+          "action": "pull_open(drawer)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.5,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 27
+        },
+        {
+          "action": "pick_from_drawer(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 1.6,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 37
+        },
+        {
+          "action": "place_at_src(cube)",
+          "attempts": 1,
+          "ok": true,
+          "detail": "expected effects measured",
+          "divergence": [],
+          "opening_mm": 147.1,
+          "tilt_deg": 0.8,
+          "uncertain": [],
+          "fences_broken": [],
+          "control_steps": 40
+        }
+      ],
+      "plan": [
+        "approach_handle(drawer)",
+        "LEARNED[handle_grasped(drawer)]",
+        "pull_open(drawer)",
+        "pick_from_drawer(cube)",
+        "place_at_src(cube)"
+      ],
+      "goal_met": true,
+      "goal_met_boolean": true,
+      "goal_unmet": [],
+      "final_scores": {
+        "at_handle_standoff(drawer)": 0.0,
+        "drawer_closed(drawer)": 0.0,
+        "drawer_open(drawer)": 0.9987837700849596,
+        "handle_grasped(drawer)": 1.1102230246251565e-16,
+        "in_region(cube,src)": 0.9525747703828467,
+        "in_drawer(cube)": 6.142588143687178e-08
+      },
+      "final_opening_mm": 147.1,
+      "model_stopped": "",
+      "handoff": {
+        "scores": {
+          "at_handle_standoff(drawer)": 0.9992,
+          "drawer_closed(drawer)": 0.9848,
+          "drawer_open(drawer)": 0.0004,
+          "handle_grasped(drawer)": 0.1192,
+          "in_region(cube,src)": 0.0,
+          "in_drawer(cube)": 0.982
+        },
+        "state": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "grasp": {
+        "precondition_met": true,
+        "attempts": 1,
+        "ok": true,
+        "first_attempt_ok": true,
+        "control_steps": 6,
+        "detail": "expected effects measured"
+      },
+      "cube_in_drawer_until_pick": {
+        "control_steps": 42,
+        "min_score": 0.982,
+        "ever_below_robust": false,
+        "reached_pick": true
+      },
+      "final_cube_at_src": 0.9526
+    }
+  ]
+}

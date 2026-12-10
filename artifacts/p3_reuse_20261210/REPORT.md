@@ -147,3 +147,11 @@ none of it touching the Method, the policies or the existing Drawer files:
 4 cm open, plan, and let the executive refuse; then run the policy anyway. This would fill the
 audit's empty "precondition failed" row. It would show a conservative refusal, where the policy
 would in fact have succeeded.
+
+**Update, later on 2026-12-10.** You approved S2 and the ajar experiment. Both are done. See
+`REPORT_S2.md`:
+- the gate passed;
+- S2 restored the goal 4 × 50/50 with the operators unchanged;
+- all 400 ajar refusals were conservative.
+
+SAC 0's S1 failures are kept as recorded.
