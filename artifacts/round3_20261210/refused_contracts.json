@@ -1,0 +1,417 @@
+{
+  "in_region(peg,src)/right_only": {
+    "contract_met": 0,
+    "of": 10,
+    "target_reached": 0,
+    "fences_ever_broken": [
+      "in_region(socket,home)"
+    ],
+    "rows": [
+      {
+        "seed": 400,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 401,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 402,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 403,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 404,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 405,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 406,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 407,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 408,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 409,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      }
+    ]
+  },
+  "in_region(peg,src)/bimanual": {
+    "contract_met": 0,
+    "of": 10,
+    "target_reached": 10,
+    "fences_ever_broken": [
+      "gripper_open(left)",
+      "not secured(socket,left)",
+      "not tcp_near(peg,right)",
+      "not tcp_near(socket,left)"
+    ],
+    "rows": [
+      {
+        "seed": 400,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 401,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 402,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 403,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 404,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 405,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 406,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 407,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 408,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 409,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(peg,right)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      }
+    ]
+  },
+  "not in_socket(peg)/right_only": {
+    "contract_met": 0,
+    "of": 10,
+    "target_reached": 0,
+    "fences_ever_broken": [
+      "in_region(socket,home)"
+    ],
+    "rows": [
+      {
+        "seed": 400,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 401,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 402,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 403,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 404,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 405,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 406,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 407,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 408,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 409,
+        "target_reached": false,
+        "fences_broken_at_stop": [
+          "in_region(socket,home)"
+        ],
+        "contract": false
+      }
+    ]
+  },
+  "not in_socket(peg)/bimanual": {
+    "contract_met": 0,
+    "of": 10,
+    "target_reached": 10,
+    "fences_ever_broken": [
+      "gripper_open(left)",
+      "not secured(socket,left)",
+      "not tcp_near(socket,left)"
+    ],
+    "rows": [
+      {
+        "seed": 400,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 401,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 402,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 403,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 404,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 405,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 406,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 407,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 408,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      },
+      {
+        "seed": 409,
+        "target_reached": true,
+        "fences_broken_at_stop": [
+          "gripper_open(left)",
+          "not secured(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "contract": false
+      }
+    ]
+  }
+}

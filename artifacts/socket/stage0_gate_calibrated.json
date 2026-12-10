@@ -1,0 +1,6794 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sweep_seeds": [
+    103,
+    104,
+    105
+  ],
+  "A": [
+    {
+      "seed": 0,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9862162122002502,
+        "in_region(socket,home)": 0.9812907283965405,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.1038230344226925e-06,
+        "tcp_near(peg,right)": 2.4089301664531604e-09,
+        "gripper_open(left)": 0.993295542687249,
+        "gripper_open(right)": 0.9932866305220014
+      },
+      "socket_shift_mm": 0.2007521688938141
+    },
+    {
+      "seed": 1,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9949019591716874,
+        "in_region(socket,home)": 0.98184451561908,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.060076818439672e-06,
+        "tcp_near(peg,right)": 2.456939984796236e-09,
+        "gripper_open(left)": 0.9932991141803044,
+        "gripper_open(right)": 0.993287897312321
+      },
+      "socket_shift_mm": 0.04769861698150635
+    },
+    {
+      "seed": 2,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9938285457750651,
+        "in_region(socket,home)": 0.9816800369189127,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.0971592563933115e-06,
+        "tcp_near(peg,right)": 2.46638681700162e-09,
+        "gripper_open(left)": 0.9932893873499082,
+        "gripper_open(right)": 0.9932832263995892
+      },
+      "socket_shift_mm": 0.09362958371639252
+    },
+    {
+      "seed": 3,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9941295388934004,
+        "in_region(socket,home)": 0.9818072340068897,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.25547372348467e-06,
+        "tcp_near(peg,right)": 2.342343929928603e-09,
+        "gripper_open(left)": 0.9932901322454938,
+        "gripper_open(right)": 0.9932845186770736
+      },
+      "socket_shift_mm": 0.05814526230096817
+    },
+    {
+      "seed": 4,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9946881043395323,
+        "in_region(socket,home)": 0.9804427476210182,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.0628524433362614e-06,
+        "tcp_near(peg,right)": 2.4377704854749993e-09,
+        "gripper_open(left)": 0.9932992629514986,
+        "gripper_open(right)": 0.9932881456747374
+      },
+      "socket_shift_mm": 0.4267096519470215
+    },
+    {
+      "seed": 5,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9969384155632497,
+        "in_region(socket,home)": 0.9818242871034717,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.273262465630644e-06,
+        "tcp_near(peg,right)": 2.4092554617993756e-09,
+        "gripper_open(left)": 0.9932913239076103,
+        "gripper_open(right)": 0.9932813123811787
+      },
+      "socket_shift_mm": 0.053369440138339996
+    },
+    {
+      "seed": 6,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9849992572463127,
+        "in_region(socket,home)": 0.9814535055354106,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.085984640549544e-06,
+        "tcp_near(peg,right)": 3.4891017852700656e-09,
+        "gripper_open(left)": 0.9932880463308662,
+        "gripper_open(right)": 0.9932931110066563
+      },
+      "socket_shift_mm": 0.15623075887560844
+    },
+    {
+      "seed": 7,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9961619756597738,
+        "in_region(socket,home)": 0.9817431432564305,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.288319376126836e-06,
+        "tcp_near(peg,right)": 2.402209708929348e-09,
+        "gripper_open(left)": 0.9932931854588543,
+        "gripper_open(right)": 0.9932823813153842
+      },
+      "socket_shift_mm": 0.07605506107211113
+    },
+    {
+      "seed": 8,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9936539161227604,
+        "in_region(socket,home)": 0.9818353691816015,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.228321401871348e-06,
+        "tcp_near(peg,right)": 2.443559743436907e-09,
+        "gripper_open(left)": 0.9932890893686765,
+        "gripper_open(right)": 0.9932836240497356
+      },
+      "socket_shift_mm": 0.050263479351997375
+    },
+    {
+      "seed": 9,
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(peg,src)",
+        "in_region(socket,home)"
+      ],
+      "after_forward": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "steps": [
+        {
+          "action": "approach(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "grasp(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "extract(peg,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "place(peg,src,right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "retreat(right)",
+          "divergence": [],
+          "uncertain": {}
+        },
+        {
+          "action": "release(socket,left)",
+          "divergence": [],
+          "uncertain": {}
+        }
+      ],
+      "restored_robustly": true,
+      "final_scores": {
+        "in_socket(peg)": 0.0,
+        "in_region(peg,src)": 0.9878398671612436,
+        "in_region(socket,home)": 0.9818571550989499,
+        "secured(socket,left)": 0.0,
+        "tcp_near(socket,left)": 3.0290676087951773e-06,
+        "tcp_near(peg,right)": 2.4083878780167822e-09,
+        "gripper_open(left)": 0.993298519062719,
+        "gripper_open(right)": 0.9932862082057929
+      },
+      "socket_shift_mm": 0.044152140617370605
+    }
+  ],
+  "B": [
+    {
+      "seed": 0,
+      "home_before": 0.9814704622120363,
+      "home_after": 6.449629719185168e-11,
+      "in_socket_after": 0.9480933177442359,
+      "socket_shift_mm": 137.3220682144165,
+      "socket_left_home": true
+    },
+    {
+      "seed": 1,
+      "home_before": 0.9817287670441248,
+      "home_after": 5.959288618129222e-11,
+      "in_socket_after": 0.95753830475612,
+      "socket_shift_mm": 137.71742582321167,
+      "socket_left_home": true
+    },
+    {
+      "seed": 2,
+      "home_before": 0.9818894381119264,
+      "home_after": 5.939571057211879e-11,
+      "in_socket_after": 0.9383981312753639,
+      "socket_shift_mm": 137.73399591445923,
+      "socket_left_home": true
+    },
+    {
+      "seed": 3,
+      "home_before": 0.9817950564515192,
+      "home_after": 6.106204430977868e-11,
+      "in_socket_after": 0.9285876904675872,
+      "socket_shift_mm": 137.59565353393555,
+      "socket_left_home": true
+    },
+    {
+      "seed": 4,
+      "home_before": 0.9813982805025434,
+      "home_after": 6.79272194048508e-11,
+      "in_socket_after": 0.9449780624851598,
+      "socket_shift_mm": 137.0629221200943,
+      "socket_left_home": true
+    },
+    {
+      "seed": 5,
+      "home_before": 0.9819830692145014,
+      "home_after": 6.351091874634562e-11,
+      "in_socket_after": 0.9354463986686523,
+      "socket_shift_mm": 137.39904761314392,
+      "socket_left_home": true
+    },
+    {
+      "seed": 6,
+      "home_before": 0.9819143692077188,
+      "home_after": 6.573613875460182e-11,
+      "in_socket_after": 0.9388110346145275,
+      "socket_shift_mm": 137.226864695549,
+      "socket_left_home": true
+    },
+    {
+      "seed": 7,
+      "home_before": 0.9819879614840972,
+      "home_after": 6.539047081588478e-11,
+      "in_socket_after": 0.8935853887670167,
+      "socket_shift_mm": 137.25322484970093,
+      "socket_left_home": true
+    },
+    {
+      "seed": 8,
+      "home_before": 0.9818909683133618,
+      "home_after": 6.521727602404326e-11,
+      "in_socket_after": 0.9363685135539963,
+      "socket_shift_mm": 137.26648688316345,
+      "socket_left_home": true
+    },
+    {
+      "seed": 9,
+      "home_before": 0.981799836571278,
+      "home_after": 6.538891650365031e-11,
+      "in_socket_after": 0.9319873732103452,
+      "socket_shift_mm": 137.25334405899048,
+      "socket_left_home": true
+    }
+  ],
+  "C": [
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.9670524597168,
+        39.932899475097656
+      ],
+      "secured_score": 0.9340217994107661,
+      "home_before": 0.981891706871673,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816540642714553,
+      "socket_shift_mm": 0.10084547102451324,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.47601318359375,
+        27.48870277404785
+      ],
+      "secured_score": 0.9339681261348483,
+      "home_before": 0.9818981539253965,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816641284315135,
+      "socket_shift_mm": 0.0980505719780922,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.005071640014648,
+        15.021001815795898
+      ],
+      "secured_score": 0.933953644852285,
+      "home_before": 0.981901752301944,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816515616431258,
+      "socket_shift_mm": 0.10154023766517639,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.540189743041992,
+        7.52105712890625
+      ],
+      "secured_score": 0.9339641667548388,
+      "home_before": 0.9819082984205505,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815965468498307,
+      "socket_shift_mm": 0.11678971350193024,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.039865970611572,
+        6.033358097076416
+      ],
+      "secured_score": 0.7986391743629297,
+      "home_before": 0.9819076995042925,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9761788720851735,
+      "socket_shift_mm": 1.4346353709697723,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.031491756439209,
+        4.0465593338012695
+      ],
+      "secured_score": 0.21562535683026923,
+      "home_before": 0.9819107997609415,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.938888083969932,
+      "socket_shift_mm": 6.340052932500839,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.555809497833252,
+        2.535437822341919
+      ],
+      "secured_score": 0.036051725701769566,
+      "home_before": 0.9819372613923782,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.185962994476597e-10,
+      "socket_shift_mm": 134.27647948265076,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.04845498874783516,
+        0.05156892165541649
+      ],
+      "secured_score": 0.0013557280497172308,
+      "home_before": 0.9820135827708056,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.349365312350528e-11,
+      "socket_shift_mm": 139.29203152656555,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.97794723510742,
+        39.964027404785156
+      ],
+      "secured_score": 0.9693819122748886,
+      "home_before": 0.9819087384957838,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816445014869251,
+      "socket_shift_mm": 0.10349974036216736,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.50714683532715,
+        27.483013153076172
+      ],
+      "secured_score": 0.9693802864568304,
+      "home_before": 0.9819090792987072,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816481661212104,
+      "socket_shift_mm": 0.10248273611068726,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.03371810913086,
+        15.008018493652344
+      ],
+      "secured_score": 0.9693824155659951,
+      "home_before": 0.9819050355801987,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816475486873444,
+      "socket_shift_mm": 0.1026540994644165,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.532858848571777,
+        7.537570953369141
+      ],
+      "secured_score": 0.966982578454437,
+      "home_before": 0.9819235294970164,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9793246071980959,
+      "socket_shift_mm": 0.7104054093360901,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.036019325256348,
+        6.041671276092529
+      ],
+      "secured_score": 0.7992091890231205,
+      "home_before": 0.9819193963564659,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.929421214425799,
+      "socket_shift_mm": 7.1108378469944,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.038270473480225,
+        4.0408196449279785
+      ],
+      "secured_score": 0.21715794102323838,
+      "home_before": 0.9819219424807446,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.2275880312273557e-10,
+      "socket_shift_mm": 134.10399854183197,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5518453121185303,
+        2.5402040481567383
+      ],
+      "secured_score": 0.036273225853696744,
+      "home_before": 0.9819465886090191,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 8.592943023799648e-11,
+      "socket_shift_mm": 135.88747382164001,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.056756146252155304,
+        0.04370252043008804
+      ],
+      "secured_score": 0.001347176007638673,
+      "home_before": 0.9820135827708056,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 5.555444992921821e-11,
+      "socket_shift_mm": 138.068288564682,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.99067687988281,
+        39.948265075683594
+      ],
+      "secured_score": 0.8866123989129238,
+      "home_before": 0.981887102819675,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813995862066811,
+      "socket_shift_mm": 0.17102062702178955,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.513883590698242,
+        27.47044563293457
+      ],
+      "secured_score": 0.8866141250482149,
+      "home_before": 0.9818921142252652,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.98166193228441,
+      "socket_shift_mm": 0.09866058826446533,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.028666496276855,
+        15.00599193572998
+      ],
+      "secured_score": 0.8866153517088695,
+      "home_before": 0.9818801813315547,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816115311556249,
+      "socket_shift_mm": 0.11264067143201828,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.552127838134766,
+        7.509843349456787
+      ],
+      "secured_score": 0.8866126509638528,
+      "home_before": 0.981903764703139,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9722876161605291,
+      "socket_shift_mm": 2.211138606071472,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.029493808746338,
+        6.041152000427246
+      ],
+      "secured_score": 0.7978093204322572,
+      "home_before": 0.9819084704812913,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8251894000747009,
+      "socket_shift_mm": 12.240450829267502,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.0482869148254395,
+        4.028995513916016
+      ],
+      "secured_score": 0.21506296678007925,
+      "home_before": 0.9819187316608966,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 8.251183070129287e-11,
+      "socket_shift_mm": 136.09039783477783,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.569385290145874,
+        2.5115487575531006
+      ],
+      "secured_score": 0.034961012503698985,
+      "home_before": 0.981931042823412,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 6.920475303928697e-11,
+      "socket_shift_mm": 136.96976006031036,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.046172015368938446,
+        0.04563631862401962
+      ],
+      "secured_score": 0.0013506493473584569,
+      "home_before": 0.9820135794808327,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.8756498838287143e-11,
+      "socket_shift_mm": 138.72091472148895,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.94752883911133,
+        39.94715881347656
+      ],
+      "secured_score": 0.9983867524224388,
+      "home_before": 0.981899166970857,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981673409749985,
+      "socket_shift_mm": 0.09547173976898193,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.48832130432129,
+        27.478124618530273
+      ],
+      "secured_score": 0.9983866550241366,
+      "home_before": 0.9819090098151274,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816890391303625,
+      "socket_shift_mm": 0.09112618863582611,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.004613876342773,
+        15.029874801635742
+      ],
+      "secured_score": 0.9983865287647884,
+      "home_before": 0.9819085300404041,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816548995245777,
+      "socket_shift_mm": 0.10061357170343399,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.541038990020752,
+        7.5332536697387695
+      ],
+      "secured_score": 0.966999381739998,
+      "home_before": 0.9819237443949563,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816886574283097,
+      "socket_shift_mm": 0.09123235940933228,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.033963680267334,
+        6.049266815185547
+      ],
+      "secured_score": 0.7987689919123604,
+      "home_before": 0.9819118121117318,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817317002989877,
+      "socket_shift_mm": 0.07924623787403107,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.022934436798096,
+        4.069985389709473
+      ],
+      "secured_score": 0.21370187397004892,
+      "home_before": 0.9819322655560476,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816107343123258,
+      "socket_shift_mm": 0.11286139488220215,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5467889308929443,
+        2.555687189102173
+      ],
+      "secured_score": 0.03658139978780417,
+      "home_before": 0.9819432466798771,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9201281364009286,
+      "socket_shift_mm": 7.779553532600403,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.05522279441356659,
+        0.05929515138268471
+      ],
+      "secured_score": 0.0013680003403030994,
+      "home_before": 0.9820135794808327,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.35672053988867e-11,
+      "socket_shift_mm": 139.28358256816864,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95923614501953,
+        39.94306182861328
+      ],
+      "secured_score": 0.9998998476966308,
+      "home_before": 0.9819021958434465,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816126977806858,
+      "socket_shift_mm": 0.11231750249862671,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.481998443603516,
+        27.485679626464844
+      ],
+      "secured_score": 0.999899859881257,
+      "home_before": 0.9819044266292065,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816465956515811,
+      "socket_shift_mm": 0.1029185950756073,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.032974243164062,
+        15.000782012939453
+      ],
+      "secured_score": 0.9998998508928614,
+      "home_before": 0.981897951971773,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816596889302975,
+      "socket_shift_mm": 0.09928364306688309,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.5485687255859375,
+        7.526812553405762
+      ],
+      "secured_score": 0.9667242182662484,
+      "home_before": 0.9819183811152647,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816737482013433,
+      "socket_shift_mm": 0.09537767618894577,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.034521102905273,
+        6.046416282653809
+      ],
+      "secured_score": 0.7988884300417027,
+      "home_before": 0.9819147198296965,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817326523381689,
+      "socket_shift_mm": 0.07898081094026566,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.043262958526611,
+        4.050817012786865
+      ],
+      "secured_score": 0.2182917038669972,
+      "home_before": 0.9819289342449997,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9806944852219289,
+      "socket_shift_mm": 0.36064907908439636,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.548426866531372,
+        2.552626609802246
+      ],
+      "secured_score": 0.036658445859450384,
+      "home_before": 0.9819418165978261,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9772926061710526,
+      "socket_shift_mm": 1.1895224452018738,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.05956396460533142,
+        0.05450733006000519
+      ],
+      "secured_score": 0.0013666977379572232,
+      "home_before": 0.9820135860607779,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 6.862471702007156e-11,
+      "socket_shift_mm": 137.0118409395218,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.9302978515625,
+        39.96609115600586
+      ],
+      "secured_score": 0.9963219763717164,
+      "home_before": 0.9819100851268994,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981504198072455,
+      "socket_shift_mm": 0.1422874629497528,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.484201431274414,
+        27.48370361328125
+      ],
+      "secured_score": 0.9963216920814861,
+      "home_before": 0.9819260452987926,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815899842934265,
+      "socket_shift_mm": 0.11860579252243042,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.029840469360352,
+        15.005188941955566
+      ],
+      "secured_score": 0.9963220630081783,
+      "home_before": 0.9819178255198435,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816739995226411,
+      "socket_shift_mm": 0.09530782699584961,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.537222385406494,
+        7.53704309463501
+      ],
+      "secured_score": 0.9671602372200963,
+      "home_before": 0.981940168397711,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817067528948087,
+      "socket_shift_mm": 0.08619669824838638,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.050450325012207,
+        6.033627033233643
+      ],
+      "secured_score": 0.798696833350824,
+      "home_before": 0.9819222532821998,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9795387742006159,
+      "socket_shift_mm": 0.657249242067337,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.039181232452393,
+        4.0538458824157715
+      ],
+      "secured_score": 0.21736445107671015,
+      "home_before": 0.9819336963805583,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8679952733700786,
+      "socket_shift_mm": 10.583257302641869,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.556396722793579,
+        2.543741464614868
+      ],
+      "secured_score": 0.036438465840890444,
+      "home_before": 0.9819456772340164,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 9.23783272099854e-11,
+      "socket_shift_mm": 135.525643825531,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.056303661316633224,
+        0.05867918208241463
+      ],
+      "secured_score": 0.0013699705604815482,
+      "home_before": 0.9820135893507497,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 1.3485179639616263e-10,
+      "socket_shift_mm": 133.63422453403473,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95191192626953,
+        39.94827651977539
+      ],
+      "secured_score": 0.9939048314526493,
+      "home_before": 0.9819658522961716,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817076660712822,
+      "socket_shift_mm": 0.08594244718551636,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.48201560974121,
+        27.48543930053711
+      ],
+      "secured_score": 0.9939048366610318,
+      "home_before": 0.9819834317105962,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817117463865516,
+      "socket_shift_mm": 0.08480623364448547,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.007343292236328,
+        15.02558708190918
+      ],
+      "secured_score": 0.9939046762739061,
+      "home_before": 0.9819853824757236,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817682469979885,
+      "socket_shift_mm": 0.06904732435941696,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.53034782409668,
+        7.542871952056885
+      ],
+      "secured_score": 0.9668755176211191,
+      "home_before": 0.9819868717716662,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9818626357162048,
+      "socket_shift_mm": 0.042613595724105835,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0454511642456055,
+        6.034682750701904
+      ],
+      "secured_score": 0.7989230561542127,
+      "home_before": 0.9819875043563766,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817980990936678,
+      "socket_shift_mm": 0.06070174276828766,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.027318000793457,
+        4.062687397003174
+      ],
+      "secured_score": 0.21468563078117298,
+      "home_before": 0.9819857251562925,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816004832817893,
+      "socket_shift_mm": 0.11570006608963013,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.537879467010498,
+        2.55979061126709
+      ],
+      "secured_score": 0.036165032783611384,
+      "home_before": 0.9819828648953657,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9807477902173339,
+      "socket_shift_mm": 0.3465525805950165,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.055951692163944244,
+        0.05603310465812683
+      ],
+      "secured_score": 0.0013693286749701383,
+      "home_before": 0.981980346969627,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 4.2183978532506217e-11,
+      "socket_shift_mm": 139.44490253925323,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95686340332031,
+        39.946815490722656
+      ],
+      "secured_score": 0.9987407839536837,
+      "home_before": 0.9818902429739569,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981669904239544,
+      "socket_shift_mm": 0.09644590318202972,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.485246658325195,
+        27.4827880859375
+      ],
+      "secured_score": 0.9987408558756014,
+      "home_before": 0.9819020137941208,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816773367487925,
+      "socket_shift_mm": 0.09438022971153259,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.024782180786133,
+        15.010700225830078
+      ],
+      "secured_score": 0.9987409120686539,
+      "home_before": 0.9818929189705582,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816416350546016,
+      "socket_shift_mm": 0.10429508984088898,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.545190811157227,
+        7.531444549560547
+      ],
+      "secured_score": 0.9669223191298242,
+      "home_before": 0.9819094465647056,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817063983160619,
+      "socket_shift_mm": 0.08629541844129562,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.040792465209961,
+        6.039813995361328
+      ],
+      "secured_score": 0.8000198871562869,
+      "home_before": 0.9818946806772049,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817552564700456,
+      "socket_shift_mm": 0.07267482578754425,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.040591716766357,
+        4.052585601806641
+      ],
+      "secured_score": 0.2176845512164145,
+      "home_before": 0.9819028015582629,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817663998619086,
+      "socket_shift_mm": 0.06956327706575394,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5511672496795654,
+        2.5505311489105225
+      ],
+      "secured_score": 0.036757657301915214,
+      "home_before": 0.9819236253748687,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9804389756776448,
+      "socket_shift_mm": 0.42769312858581543,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.060790739953517914,
+        0.05500605329871178
+      ],
+      "secured_score": 0.0013676056021149074,
+      "home_before": 0.9820135794808327,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 5.985523188201114e-11,
+      "socket_shift_mm": 137.69546151161194,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.94890213012695,
+        39.952537536621094
+      ],
+      "secured_score": 0.9898052117628483,
+      "home_before": 0.9819074844191189,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816184659598083,
+      "socket_shift_mm": 0.11071935296058655,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.499826431274414,
+        27.468107223510742
+      ],
+      "secured_score": 0.9898054543025077,
+      "home_before": 0.9819160362564323,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816213157796956,
+      "socket_shift_mm": 0.10992959141731262,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.02247142791748,
+        15.013118743896484
+      ],
+      "secured_score": 0.9898054303354387,
+      "home_before": 0.9819072991129568,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816724379248645,
+      "socket_shift_mm": 0.09574182331562042,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.549266338348389,
+        7.525056838989258
+      ],
+      "secured_score": 0.9666488309922681,
+      "home_before": 0.9819172930585071,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816910580034482,
+      "socket_shift_mm": 0.09056460112333298,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0419721603393555,
+        6.039639472961426
+      ],
+      "secured_score": 0.7999826558885895,
+      "home_before": 0.9819062567310821,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817627583988118,
+      "socket_shift_mm": 0.07058028131723404,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.048946380615234,
+        4.04416561126709
+      ],
+      "secured_score": 0.2184971455725831,
+      "home_before": 0.9819131552102721,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9811446717672216,
+      "socket_shift_mm": 0.24037808179855347,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5584661960601807,
+        2.5443875789642334
+      ],
+      "secured_score": 0.03646872529611894,
+      "home_before": 0.9819353055121804,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9677135888282902,
+      "socket_shift_mm": 2.9985513538122177,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.06162349507212639,
+        0.053834591060876846
+      ],
+      "secured_score": 0.0013654740529738807,
+      "home_before": 0.9820135794808327,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 9.277534296359136e-11,
+      "socket_shift_mm": 135.50420105457306,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.97782516479492,
+        39.945701599121094
+      ],
+      "secured_score": 0.9854889094387942,
+      "home_before": 0.8983703640427552,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8964461875539376,
+      "socket_shift_mm": 9.20826569199562,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.474802017211914,
+        27.48942756652832
+      ],
+      "secured_score": 0.9855667398986354,
+      "home_before": 0.8981316215435371,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8967165138571657,
+      "socket_shift_mm": 9.19368863105774,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.004446029663086,
+        14.998822212219238
+      ],
+      "secured_score": 0.9854896234064932,
+      "home_before": 0.8983875049561647,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8970469208555191,
+      "socket_shift_mm": 9.175825864076614,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.505274295806885,
+        7.522980213165283
+      ],
+      "secured_score": 0.965787928598203,
+      "home_before": 0.8982176151718371,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8973765976783603,
+      "socket_shift_mm": 9.157951921224594,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.998936176300049,
+        6.03455924987793
+      ],
+      "secured_score": 0.7911572055812652,
+      "home_before": 0.8979994393575144,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8970162968637877,
+      "socket_shift_mm": 9.17748361825943,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.007270812988281,
+        4.027419567108154
+      ],
+      "secured_score": 0.21021350976673542,
+      "home_before": 0.8982990520988424,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8956367437942288,
+      "socket_shift_mm": 9.251713752746582,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.519108295440674,
+        2.5225892066955566
+      ],
+      "secured_score": 0.03530267680859245,
+      "home_before": 0.8984820739465286,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8868519283335605,
+      "socket_shift_mm": 9.70509648323059,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.026645025238394737,
+        0.037071578204631805
+      ],
+      "secured_score": 0.0013169224303752336,
+      "home_before": 0.8983661464408459,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 3.631089873223914e-11,
+      "socket_shift_mm": 140.19452035427094,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.94773864746094,
+        39.96141815185547
+      ],
+      "secured_score": 0.9383255204901071,
+      "home_before": 0.9819276947641062,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814824770349995,
+      "socket_shift_mm": 0.14826655387878418,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.477832794189453,
+        27.491662979125977
+      ],
+      "secured_score": 0.9383297472534406,
+      "home_before": 0.9819274832176974,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815417346719921,
+      "socket_shift_mm": 0.1319386065006256,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.991836547851562,
+        15.038330078125
+      ],
+      "secured_score": 0.938330520015632,
+      "home_before": 0.9819261081067912,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815525709516106,
+      "socket_shift_mm": 0.1289471983909607,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.470342636108398,
+        7.598535537719727
+      ],
+      "secured_score": 0.9382956463847316,
+      "home_before": 0.9819301141532772,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817031164700432,
+      "socket_shift_mm": 0.08720904588699341,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.137335777282715,
+        5.933256149291992
+      ],
+      "secured_score": 0.776318816612399,
+      "home_before": 0.9819338682041965,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816823213732424,
+      "socket_shift_mm": 0.09299442172050476,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.002644062042236,
+        4.083252906799316
+      ],
+      "secured_score": 0.20919113972264447,
+      "home_before": 0.9819375686316918,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9810919745464142,
+      "socket_shift_mm": 0.25460124015808105,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.507657766342163,
+        2.584336996078491
+      ],
+      "secured_score": 0.03478639798496569,
+      "home_before": 0.9819423780751666,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9786708010741474,
+      "socket_shift_mm": 0.8694082498550415,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.023365037515759468,
+        0.08468250185251236
+      ],
+      "secured_score": 0.0013111832215305652,
+      "home_before": 0.9819279459723096,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 2.973643553616512e-11,
+      "socket_shift_mm": 141.1932408809662,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.89509963989258,
+        40.00581359863281
+      ],
+      "secured_score": 0.8280287567407163,
+      "home_before": 0.9819066505267184,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816035511070131,
+      "socket_shift_mm": 0.11485069990158081,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.426685333251953,
+        27.540590286254883
+      ],
+      "secured_score": 0.8280983043573977,
+      "home_before": 0.9819187713448874,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816417357563894,
+      "socket_shift_mm": 0.10426715016365051,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.953058242797852,
+        15.081498146057129
+      ],
+      "secured_score": 0.828040818055245,
+      "home_before": 0.9819227227808351,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816696361045849,
+      "socket_shift_mm": 0.09652040898799896,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.472431659698486,
+        7.603784561157227
+      ],
+      "secured_score": 0.8280609862448934,
+      "home_before": 0.9819416547570581,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817414221696494,
+      "socket_shift_mm": 0.07653515785932541,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.970297336578369,
+        6.111993789672852
+      ],
+      "secured_score": 0.784777824411944,
+      "home_before": 0.9819289937379838,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9818240311570413,
+      "socket_shift_mm": 0.05344115197658539,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        3.9797863960266113,
+        4.110787391662598
+      ],
+      "secured_score": 0.2041940178599801,
+      "home_before": 0.9819334882074631,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816900368760393,
+      "socket_shift_mm": 0.0908486545085907,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.4576430320739746,
+        2.6416983604431152
+      ],
+      "secured_score": 0.03261547197780368,
+      "home_before": 0.9819446700460672,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813410814829655,
+      "socket_shift_mm": 0.18702074885368347,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 103,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0,
+        0.1380053013563156
+      ],
+      "secured_score": 0.0012710162630813482,
+      "home_before": 0.9820135860607779,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 2.9849289706618265e-11,
+      "socket_shift_mm": 141.1743015050888,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.9461669921875,
+        39.93948745727539
+      ],
+      "secured_score": 0.9340897747714858,
+      "home_before": 0.9818571285544762,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812827725760951,
+      "socket_shift_mm": 0.2029184252023697,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.477819442749023,
+        27.4907283782959
+      ],
+      "secured_score": 0.9340463898236585,
+      "home_before": 0.9818636308113234,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812990637397287,
+      "socket_shift_mm": 0.19848160445690155,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.034499168395996,
+        15.011002540588379
+      ],
+      "secured_score": 0.9340453556240365,
+      "home_before": 0.9818452394359166,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812643650252113,
+      "socket_shift_mm": 0.20792707800865173,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.549431324005127,
+        7.546854019165039
+      ],
+      "secured_score": 0.9340255569254345,
+      "home_before": 0.9818733600172233,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812222807896278,
+      "socket_shift_mm": 0.21935999393463135,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.040660858154297,
+        6.0645880699157715
+      ],
+      "secured_score": 0.800200476547969,
+      "home_before": 0.9818740031447223,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9767917098255375,
+      "socket_shift_mm": 1.3011805713176727,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.038361072540283,
+        4.079219341278076
+      ],
+      "secured_score": 0.21717847755648712,
+      "home_before": 0.9818813146585712,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9294908279699172,
+      "socket_shift_mm": 7.105529308319092,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.569396734237671,
+        2.5578980445861816
+      ],
+      "secured_score": 0.03710702582931158,
+      "home_before": 0.9818997562331385,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.2319312236996893e-10,
+      "socket_shift_mm": 134.08634066581726,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.07382871955633163,
+        0.06747063249349594
+      ],
+      "secured_score": 0.0013904924924660333,
+      "home_before": 0.9820136189604687,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.407640918913103e-11,
+      "socket_shift_mm": 139.22548294067383,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        40.01249694824219,
+        39.9411735534668
+      ],
+      "secured_score": 0.9694251600179523,
+      "home_before": 0.9818538433815798,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812766409792543,
+      "socket_shift_mm": 0.20458735525608063,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.52187156677246,
+        27.488813400268555
+      ],
+      "secured_score": 0.9694325175781697,
+      "home_before": 0.9818527880203385,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812792758911556,
+      "socket_shift_mm": 0.2038702368736267,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.033113479614258,
+        15.036795616149902
+      ],
+      "secured_score": 0.9694284344396055,
+      "home_before": 0.9818437054418718,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812541507323376,
+      "socket_shift_mm": 0.2107042819261551,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.567174911499023,
+        7.537776470184326
+      ],
+      "secured_score": 0.9671912803305589,
+      "home_before": 0.9818703164606577,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9783089890149108,
+      "socket_shift_mm": 0.9553618729114532,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0678815841674805,
+        6.047511100769043
+      ],
+      "secured_score": 0.8016567594744837,
+      "home_before": 0.9818656407400155,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9301360966259788,
+      "socket_shift_mm": 7.056090980768204,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.058233261108398,
+        4.065016269683838
+      ],
+      "secured_score": 0.2217169020177796,
+      "home_before": 0.9818729621951873,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.2121231796058396e-10,
+      "socket_shift_mm": 134.1673880815506,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5711238384246826,
+        2.557803153991699
+      ],
+      "secured_score": 0.037102505494180926,
+      "home_before": 0.981890504629359,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 7.975348159661166e-11,
+      "socket_shift_mm": 136.26040518283844,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0674046128988266,
+        0.07286597788333893
+      ],
+      "secured_score": 0.0013903702683588093,
+      "home_before": 0.9820136123805352,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.568506684066165e-11,
+      "socket_shift_mm": 139.04625177383423,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        40.0190544128418,
+        39.931941986083984
+      ],
+      "secured_score": 0.88675207853321,
+      "home_before": 0.9818223358381275,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9810651773494785,
+      "socket_shift_mm": 0.261818990111351,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.52311134338379,
+        27.483579635620117
+      ],
+      "secured_score": 0.8867734386637545,
+      "home_before": 0.9818228344774474,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9810751952125607,
+      "socket_shift_mm": 0.2591218799352646,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.05337142944336,
+        15.005167007446289
+      ],
+      "secured_score": 0.8867541033440893,
+      "home_before": 0.9818223358381275,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812936280596147,
+      "socket_shift_mm": 0.19996240735054016,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.574831962585449,
+        7.522341251373291
+      ],
+      "secured_score": 0.8867229324440915,
+      "home_before": 0.9818433069810473,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9718954068479169,
+      "socket_shift_mm": 2.283424139022827,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.049803733825684,
+        6.0538716316223145
+      ],
+      "secured_score": 0.8021423593044321,
+      "home_before": 0.9818446617128331,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8266138008140004,
+      "socket_shift_mm": 12.190919369459152,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.055096626281738,
+        4.05841064453125
+      ],
+      "secured_score": 0.220996071252532,
+      "home_before": 0.981862416788087,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 8.274086971127304e-11,
+      "socket_shift_mm": 136.07653975486755,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5728037357330322,
+        2.5498275756835938
+      ],
+      "secured_score": 0.036724456948212414,
+      "home_before": 0.9818983922940409,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 6.727046697463379e-11,
+      "socket_shift_mm": 137.11149990558624,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.06579717248678207,
+        0.061143532395362854
+      ],
+      "secured_score": 0.0013788275590389532,
+      "home_before": 0.9820136123805352,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.9134751822776934e-11,
+      "socket_shift_mm": 138.6822760105133,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.959896087646484,
+        39.917110443115234
+      ],
+      "secured_score": 0.9984036561050007,
+      "home_before": 0.9818572546403874,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813287377641993,
+      "socket_shift_mm": 0.19039027392864227,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.464710235595703,
+        27.50481605529785
+      ],
+      "secured_score": 0.9984038204787764,
+      "home_before": 0.9818733865383875,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813232286129394,
+      "socket_shift_mm": 0.19189342856407166,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.026715278625488,
+        15.032448768615723
+      ],
+      "secured_score": 0.9984036748774229,
+      "home_before": 0.9818659259597049,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812880813852342,
+      "socket_shift_mm": 0.20147301256656647,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.54583215713501,
+        7.568708419799805
+      ],
+      "secured_score": 0.9675304093478236,
+      "home_before": 0.9818846347073689,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813548895824837,
+      "socket_shift_mm": 0.18324889242649078,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.049436092376709,
+        6.0769429206848145
+      ],
+      "secured_score": 0.8020645499520027,
+      "home_before": 0.9818774836008007,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981408682836159,
+      "socket_shift_mm": 0.16852840781211853,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.062917709350586,
+        4.079243183135986
+      ],
+      "secured_score": 0.22279656369898027,
+      "home_before": 0.9818883715328424,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813552508450094,
+      "socket_shift_mm": 0.18315017223358154,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5759670734405518,
+        2.5750386714935303
+      ],
+      "secured_score": 0.03793230215998017,
+      "home_before": 0.9818998025788114,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.959601933451787,
+      "socket_shift_mm": 4.161316901445389,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.08557233959436417,
+        0.08323606103658676
+      ],
+      "secured_score": 0.0014199888635723634,
+      "home_before": 0.9820136255403997,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.453420965333521e-11,
+      "socket_shift_mm": 139.17382061481476,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.932281494140625,
+        39.946205139160156
+      ],
+      "secured_score": 0.9998997995570817,
+      "home_before": 0.9818619391177359,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981326177947974,
+      "socket_shift_mm": 0.19108876585960388,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.516706466674805,
+        27.452659606933594
+      ],
+      "secured_score": 0.9998997976727895,
+      "home_before": 0.9818716692143847,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813169119490408,
+      "socket_shift_mm": 0.1936163753271103,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.008907318115234,
+        15.051536560058594
+      ],
+      "secured_score": 0.9998998027404271,
+      "home_before": 0.9818674382137925,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812926228018259,
+      "socket_shift_mm": 0.2002362161874771,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.5525102615356445,
+        7.561212062835693
+      ],
+      "secured_score": 0.9678089742038454,
+      "home_before": 0.9818935183670794,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813319251074175,
+      "socket_shift_mm": 0.18952041864395142,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0859375,
+        6.042142391204834
+      ],
+      "secured_score": 0.8005161119652311,
+      "home_before": 0.9818773178796725,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814150234186239,
+      "socket_shift_mm": 0.16679055988788605,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.084921836853027,
+        4.053234577178955
+      ],
+      "secured_score": 0.2205689480975349,
+      "home_before": 0.9818896699687866,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9807382498915278,
+      "socket_shift_mm": 0.34907832741737366,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5721051692962646,
+        2.5803372859954834
+      ],
+      "secured_score": 0.03778982172137341,
+      "home_before": 0.9819079774567991,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.822364481540717e-10,
+      "socket_shift_mm": 132.12858140468597,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.07574525475502014,
+        0.09329159557819366
+      ],
+      "secured_score": 0.0014058968117128257,
+      "home_before": 0.9820136189604687,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 5.557482252172008e-11,
+      "socket_shift_mm": 138.06645572185516,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.93638610839844,
+        39.94023513793945
+      ],
+      "secured_score": 0.9963174765404643,
+      "home_before": 0.9818644268488357,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813105931894728,
+      "socket_shift_mm": 0.19533932209014893,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.49225425720215,
+        27.47795295715332
+      ],
+      "secured_score": 0.9963173631403979,
+      "home_before": 0.9818827196223656,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.98135211513009,
+      "socket_shift_mm": 0.18400698900222778,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.040396690368652,
+        15.022149085998535
+      ],
+      "secured_score": 0.996317170412276,
+      "home_before": 0.9818816460275932,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813031035997508,
+      "socket_shift_mm": 0.19738078117370605,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.568689346313477,
+        7.546324729919434
+      ],
+      "secured_score": 0.9675510354534795,
+      "home_before": 0.9818980810899184,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813610164833505,
+      "socket_shift_mm": 0.18157437443733215,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.050177574157715,
+        6.075232028961182
+      ],
+      "secured_score": 0.8022214569865278,
+      "home_before": 0.9818857611351397,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9808059308491004,
+      "socket_shift_mm": 0.3311336040496826,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.066220283508301,
+        4.075460910797119
+      ],
+      "secured_score": 0.22355998497005514,
+      "home_before": 0.9818959488693697,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9171069217467083,
+      "socket_shift_mm": 7.981637492775917,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.57004976272583,
+        2.58134126663208
+      ],
+      "secured_score": 0.03769029694285697,
+      "home_before": 0.9819184902481106,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 9.462558514528041e-11,
+      "socket_shift_mm": 135.40546596050262,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.08819030225276947,
+        0.08020003885030746
+      ],
+      "secured_score": 0.0014142604382778035,
+      "home_before": 0.9820136123805352,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 5.770911526425948e-11,
+      "socket_shift_mm": 137.87803053855896,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.9398193359375,
+        39.94792556762695
+      ],
+      "secured_score": 0.994025884966914,
+      "home_before": 0.9818579646870919,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814317922825553,
+      "socket_shift_mm": 0.16219168901443481,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.47609519958496,
+        27.493650436401367
+      ],
+      "secured_score": 0.9940263913303441,
+      "home_before": 0.981859185638206,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815157183329963,
+      "socket_shift_mm": 0.13911351561546326,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.028987884521484,
+        15.024250030517578
+      ],
+      "secured_score": 0.9940267470993791,
+      "home_before": 0.9818563322025342,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981594144210978,
+      "socket_shift_mm": 0.11745467782020569,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.553434371948242,
+        7.548046112060547
+      ],
+      "secured_score": 0.9676230175957083,
+      "home_before": 0.9818544871887263,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815951335701321,
+      "socket_shift_mm": 0.11718086898326874,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0501275062561035,
+        6.060366630554199
+      ],
+      "secured_score": 0.8022108649288784,
+      "home_before": 0.9818564383847754,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816358404322718,
+      "socket_shift_mm": 0.10590255260467529,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.059873580932617,
+        4.061657905578613
+      ],
+      "secured_score": 0.22209453324786238,
+      "home_before": 0.9818584026462245,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814275284632789,
+      "socket_shift_mm": 0.16336143016815186,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5700454711914062,
+        2.5604140758514404
+      ],
+      "secured_score": 0.03722707618580623,
+      "home_before": 0.981857102009964,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9806162957831673,
+      "socket_shift_mm": 0.38125738501548767,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.07788825780153275,
+        0.07133345305919647
+      ],
+      "secured_score": 0.0013976625621966998,
+      "home_before": 0.9818549915992798,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 4.022199240338864e-11,
+      "socket_shift_mm": 139.68303799629211,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.944190979003906,
+        39.93598937988281
+      ],
+      "secured_score": 0.9987381273785385,
+      "home_before": 0.9818298538939754,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812859812984307,
+      "socket_shift_mm": 0.20204484462738037,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.478857040405273,
+        27.49485206604004
+      ],
+      "secured_score": 0.9987382020156741,
+      "home_before": 0.981839009699828,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812897024667622,
+      "socket_shift_mm": 0.20103156566619873,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.055012702941895,
+        15.006403923034668
+      ],
+      "secured_score": 0.9987379364118109,
+      "home_before": 0.9818315219434561,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812867132767558,
+      "socket_shift_mm": 0.20184554159641266,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.5545268058776855,
+        7.562976360321045
+      ],
+      "secured_score": 0.9678926355398749,
+      "home_before": 0.9818501393957135,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813206270840773,
+      "socket_shift_mm": 0.19260309636592865,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.062530040740967,
+        6.063119411468506
+      ],
+      "secured_score": 0.8048216149472962,
+      "home_before": 0.9818533522146599,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814474474653629,
+      "socket_shift_mm": 0.157894566655159,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.061870098114014,
+        4.076999187469482
+      ],
+      "secured_score": 0.22255478730984923,
+      "home_before": 0.9818698787838275,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814993823559892,
+      "socket_shift_mm": 0.14361366629600525,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5696797370910645,
+        2.5795562267303467
+      ],
+      "secured_score": 0.03767240671311556,
+      "home_before": 0.9818685524270705,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9800148947012598,
+      "socket_shift_mm": 0.5370974540710449,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.09815583378076553,
+        0.0731378123164177
+      ],
+      "secured_score": 0.0014010244074390554,
+      "home_before": 0.9820136189604687,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 7.712203098364512e-11,
+      "socket_shift_mm": 136.42816245555878,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.96217727661133,
+        39.92033767700195
+      ],
+      "secured_score": 0.9897450077701859,
+      "home_before": 0.9818450867062813,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813132507394227,
+      "socket_shift_mm": 0.19461475312709808,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.48713493347168,
+        27.484464645385742
+      ],
+      "secured_score": 0.9897445804782588,
+      "home_before": 0.9818553698981631,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981312103051248,
+      "socket_shift_mm": 0.19492767751216888,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.022334098815918,
+        15.038498878479004
+      ],
+      "secured_score": 0.9897444407706386,
+      "home_before": 0.981847158409513,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812766341348536,
+      "socket_shift_mm": 0.20458921790122986,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.544273376464844,
+        7.56752347946167
+      ],
+      "secured_score": 0.9674650530806587,
+      "home_before": 0.9818637502191365,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813506084395968,
+      "socket_shift_mm": 0.18441863358020782,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.038904190063477,
+        6.08921480178833
+      ],
+      "secured_score": 0.7998257391990322,
+      "home_before": 0.9818735721854717,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814543921261674,
+      "socket_shift_mm": 0.1559872180223465,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.07891845703125,
+        4.0597991943359375
+      ],
+      "secured_score": 0.22207739816742433,
+      "home_before": 0.981878862342919,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812122431507975,
+      "socket_shift_mm": 0.222083181142807,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5527892112731934,
+        2.5951950550079346
+      ],
+      "secured_score": 0.03686440631438198,
+      "home_before": 0.9818794986507093,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9675060466439649,
+      "socket_shift_mm": 3.031661733984947,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0872448980808258,
+        0.08357618004083633
+      ],
+      "secured_score": 0.0014206320481775503,
+      "home_before": 0.9820136189604687,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 6.096984028758357e-11,
+      "socket_shift_mm": 137.60320842266083,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.960201263427734,
+        39.96393966674805
+      ],
+      "secured_score": 0.9854222551412367,
+      "home_before": 0.8978620491358569,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8955556529854545,
+      "socket_shift_mm": 9.256049990653992,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.488405227661133,
+        27.47382926940918
+      ],
+      "secured_score": 0.9854239136760943,
+      "home_before": 0.897856992890744,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8959477713836794,
+      "socket_shift_mm": 9.23505425453186,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.995965003967285,
+        15.006356239318848
+      ],
+      "secured_score": 0.985389632301451,
+      "home_before": 0.8979614890642931,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8962342848893439,
+      "socket_shift_mm": 9.219668805599213,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.506680011749268,
+        7.520140171051025
+      ],
+      "secured_score": 0.9658498040438313,
+      "home_before": 0.8979484492951375,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8968202502021986,
+      "socket_shift_mm": 9.188085794448853,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.046660900115967,
+        5.9880828857421875
+      ],
+      "secured_score": 0.788756115021704,
+      "home_before": 0.8981679484187787,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8971142652622606,
+      "socket_shift_mm": 9.17217880487442,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.033160209655762,
+        4.005363941192627
+      ],
+      "secured_score": 0.20979170599398206,
+      "home_before": 0.8981503657372709,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8950342748233144,
+      "socket_shift_mm": 9.28385928273201,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.531717300415039,
+        2.5131685733795166
+      ],
+      "secured_score": 0.03503395312831031,
+      "home_before": 0.8980212073481924,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8852392980262183,
+      "socket_shift_mm": 9.784955531358719,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.024230539798736572,
+        0.0009108167141675949
+      ],
+      "secured_score": 0.0012725587857452259,
+      "home_before": 0.8978604092968822,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 6.721617706872962e-11,
+      "socket_shift_mm": 137.11553812026978,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.822486877441406,
+        40.061519622802734
+      ],
+      "secured_score": 0.9388001591095356,
+      "home_before": 0.9818182797396413,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812355372346654,
+      "socket_shift_mm": 0.21576136350631714,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.415851593017578,
+        27.54448699951172
+      ],
+      "secured_score": 0.9388201496495325,
+      "home_before": 0.9818217773461504,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813258093060817,
+      "socket_shift_mm": 0.19118934869766235,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.893967628479004,
+        15.160013198852539
+      ],
+      "secured_score": 0.9388286188288082,
+      "home_before": 0.9818207666988099,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813723382119323,
+      "socket_shift_mm": 0.1784786581993103,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.598506450653076,
+        7.498414516448975
+      ],
+      "secured_score": 0.9388367237869903,
+      "home_before": 0.9818247424799331,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814790575848196,
+      "socket_shift_mm": 0.1492071896791458,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.926266670227051,
+        6.187331199645996
+      ],
+      "secured_score": 0.7746963724761515,
+      "home_before": 0.9818247158889148,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981555363351564,
+      "socket_shift_mm": 0.12817606329917908,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        3.945063591003418,
+        4.180131435394287
+      ],
+      "secured_score": 0.1967737436681848,
+      "home_before": 0.9818254338330084,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9809482538398004,
+      "socket_shift_mm": 0.2931952476501465,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.469116687774658,
+        2.664539337158203
+      ],
+      "secured_score": 0.03310162304951525,
+      "home_before": 0.9818291161827264,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9783502318752284,
+      "socket_shift_mm": 0.9456351399421692,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0,
+        0.17919108271598816
+      ],
+      "secured_score": 0.0012710162630813482,
+      "home_before": 0.9818131584780961,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 2.23880358696249e-11,
+      "socket_shift_mm": 142.61247217655182,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.92443084716797,
+        39.953834533691406
+      ],
+      "secured_score": 0.8279148492236019,
+      "home_before": 0.981863989032448,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812951187525184,
+      "socket_shift_mm": 0.1995563507080078,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.450815200805664,
+        27.52119255065918
+      ],
+      "secured_score": 0.8279208551001374,
+      "home_before": 0.9818825804561955,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813232832344073,
+      "socket_shift_mm": 0.1918785274028778,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.022059440612793,
+        15.04340648651123
+      ],
+      "secured_score": 0.8276070984945392,
+      "home_before": 0.9818785441807995,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813041356432548,
+      "socket_shift_mm": 0.19709952175617218,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.529841423034668,
+        7.587371826171875
+      ],
+      "secured_score": 0.8274937856770823,
+      "home_before": 0.9818987167353004,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813941995975246,
+      "socket_shift_mm": 0.17249584197998047,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.996313095092773,
+        6.12744140625
+      ],
+      "secured_score": 0.7905787436507037,
+      "home_before": 0.9818916638175158,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981536509975844,
+      "socket_shift_mm": 0.13338029384613037,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.016458988189697,
+        4.1248626708984375
+      ],
+      "secured_score": 0.21225467155346,
+      "home_before": 0.9818948892892186,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814670880178192,
+      "socket_shift_mm": 0.15249848365783691,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5278117656707764,
+        2.6181201934814453
+      ],
+      "secured_score": 0.035700026907852955,
+      "home_before": 0.9819121925559848,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814572872419184,
+      "socket_shift_mm": 0.15519186854362488,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 104,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.026311255991458893,
+        0.14623458683490753
+      ],
+      "secured_score": 0.001316337267772194,
+      "home_before": 0.9820136255403997,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 2.7524371670750725e-11,
+      "socket_shift_mm": 141.5797472000122,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.942989349365234,
+        39.971797943115234
+      ],
+      "secured_score": 0.9338248585254179,
+      "home_before": 0.9819994765207272,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816382796968179,
+      "socket_shift_mm": 0.10522594675421715,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.479787826538086,
+        27.479604721069336
+      ],
+      "secured_score": 0.9338219343134593,
+      "home_before": 0.981999779428737,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816328114741351,
+      "socket_shift_mm": 0.10674260556697845,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.998295783996582,
+        15.005727767944336
+      ],
+      "secured_score": 0.9338236678163347,
+      "home_before": 0.9819949306534081,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816374520948652,
+      "socket_shift_mm": 0.10545551776885986,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.506739139556885,
+        7.52323579788208
+      ],
+      "secured_score": 0.9338299718267463,
+      "home_before": 0.9819832702359473,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816089438129653,
+      "socket_shift_mm": 0.11335732415318489,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.018644332885742,
+        6.016752243041992
+      ],
+      "secured_score": 0.7950550021502886,
+      "home_before": 0.9819987933130958,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.978630350328136,
+      "socket_shift_mm": 0.8790884166955948,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.010115623474121,
+        4.032975196838379
+      ],
+      "secured_score": 0.2108439435985754,
+      "home_before": 0.9819919614834947,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9405574493689655,
+      "socket_shift_mm": 6.192687898874283,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5188794136047363,
+        2.5293498039245605
+      ],
+      "secured_score": 0.03529228509455662,
+      "home_before": 0.9819956189447511,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 1.2127410187190435e-10,
+      "socket_shift_mm": 134.16483998298645,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.027147138491272926,
+        0.028765054419636726
+      ],
+      "secured_score": 0.0013178032222679326,
+      "home_before": 0.9820135432910916,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.49838499783084e-11,
+      "socket_shift_mm": 139.1235888004303,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.94535446166992,
+        39.96946334838867
+      ],
+      "secured_score": 0.9690379645639908,
+      "home_before": 0.981995772077829,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815607041784904,
+      "socket_shift_mm": 0.12670084834098816,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.47316551208496,
+        27.486583709716797
+      ],
+      "secured_score": 0.9690044791512198,
+      "home_before": 0.9819975585359358,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815844834394898,
+      "socket_shift_mm": 0.12012757360935211,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.998335838317871,
+        15.004590034484863
+      ],
+      "secured_score": 0.9689925828354982,
+      "home_before": 0.9819873791590503,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815885974492418,
+      "socket_shift_mm": 0.118989497423172,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.518858432769775,
+        7.509740829467773
+      ],
+      "secured_score": 0.9659841589443825,
+      "home_before": 0.9819848667953077,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9800245818102071,
+      "socket_shift_mm": 0.5346238613128662,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.010083198547363,
+        6.025371074676514
+      ],
+      "secured_score": 0.7936023055766022,
+      "home_before": 0.9819969048935719,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9391519121835301,
+      "socket_shift_mm": 6.317015737295151,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.018749237060547,
+        4.02377986907959
+      ],
+      "secured_score": 0.2127657010203795,
+      "home_before": 0.9819829934189583,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9379493904504492,
+      "socket_shift_mm": 6.421271711587906,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.528111457824707,
+        2.517970323562622
+      ],
+      "secured_score": 0.03525103959638842,
+      "home_before": 0.9819948071534246,
+      "contact": true,
+      "peg_out": false,
+      "home_after": 1.9864754285947583e-10,
+      "socket_shift_mm": 131.69744610786438,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.026739655062556267,
+        0.029578324407339096
+      ],
+      "secured_score": 0.0013170883821807533,
+      "home_before": 0.9820135383561213,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.497863193009266e-11,
+      "socket_shift_mm": 139.12416994571686,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95669174194336,
+        39.96763229370117
+      ],
+      "secured_score": 0.8851413745104002,
+      "home_before": 0.9819963895369457,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815458175651712,
+      "socket_shift_mm": 0.13081170618534088,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.476654052734375,
+        27.486421585083008
+      ],
+      "secured_score": 0.8852277088141696,
+      "home_before": 0.9820023012729,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815405467548327,
+      "socket_shift_mm": 0.13226643204689026,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.986968994140625,
+        15.01546859741211
+      ],
+      "secured_score": 0.8852279125864005,
+      "home_before": 0.9819944432353043,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816246439413492,
+      "socket_shift_mm": 0.10900711640715599,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.525908470153809,
+        7.504844665527344
+      ],
+      "secured_score": 0.8852255322812936,
+      "home_before": 0.9819867251538678,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9716630264759261,
+      "socket_shift_mm": 2.3257918655872345,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.028798580169678,
+        6.004724502563477
+      ],
+      "secured_score": 0.7924295276799744,
+      "home_before": 0.9819969542880151,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.837203647200645,
+      "socket_shift_mm": 11.812163516879082,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.007154941558838,
+        4.032757759094238
+      ],
+      "secured_score": 0.21018786102992598,
+      "home_before": 0.981988326354447,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8668099734834114,
+      "socket_shift_mm": 10.634785518050194,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.517653226852417,
+        2.528240442276001
+      ],
+      "secured_score": 0.035236663817400316,
+      "home_before": 0.9819969559344943,
+      "contact": true,
+      "peg_out": false,
+      "home_after": 1.9723234156998615e-10,
+      "socket_shift_mm": 131.73319399356842,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        -15.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.028140641748905182,
+        0.025565125048160553
+      ],
+      "secured_score": 0.0013150300935655945,
+      "home_before": 0.9820135400011116,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 5.092509747228746e-11,
+      "socket_shift_mm": 138.5033279657364,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.961463928222656,
+        39.96064758300781
+      ],
+      "secured_score": 0.998413506495762,
+      "home_before": 0.9819887875797206,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816558689081185,
+      "socket_shift_mm": 0.10034441947937012,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.475147247314453,
+        27.489948272705078
+      ],
+      "secured_score": 0.9984133288373107,
+      "home_before": 0.981993758193372,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816573899674693,
+      "socket_shift_mm": 0.099922064691782,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.012459754943848,
+        14.993684768676758
+      ],
+      "secured_score": 0.9984132929496347,
+      "home_before": 0.9819886607439262,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816409250916162,
+      "socket_shift_mm": 0.10449206456542015,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.49716329574585,
+        7.533952236175537
+      ],
+      "secured_score": 0.9654287890369198,
+      "home_before": 0.9819776045424013,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816561774902548,
+      "socket_shift_mm": 0.1002587378025055,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.003519535064697,
+        6.032157897949219
+      ],
+      "secured_score": 0.7921651381275903,
+      "home_before": 0.981991581039304,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817092932876956,
+      "socket_shift_mm": 0.08548935875296593,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.016631603240967,
+        4.0259690284729
+      ],
+      "secured_score": 0.21229315635510387,
+      "home_before": 0.9819808561853514,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815067271836049,
+      "socket_shift_mm": 0.14159083366394043,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.525818109512329,
+        2.5234103202819824
+      ],
+      "secured_score": 0.03549854699318883,
+      "home_before": 0.9819931011219033,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.7420021996304116,
+      "socket_shift_mm": 14.717994257807732,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.037113577127456665,
+        0.022498637437820435
+      ],
+      "secured_score": 0.0013096713996650355,
+      "home_before": 0.9820135432910916,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 4.525885222150805e-11,
+      "socket_shift_mm": 139.09311592578888,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.9539680480957,
+        39.96718215942383
+      ],
+      "secured_score": 0.9999063404404734,
+      "home_before": 0.9819900377713497,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815627470480563,
+      "socket_shift_mm": 0.12613646686077118,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.479522705078125,
+        27.48430824279785
+      ],
+      "secured_score": 0.9999063386572422,
+      "home_before": 0.9819895979903315,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816047484990722,
+      "socket_shift_mm": 0.1145191490650177,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.988818168640137,
+        15.016349792480469
+      ],
+      "secured_score": 0.9999063411393745,
+      "home_before": 0.9819877662795988,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981653277623449,
+      "socket_shift_mm": 0.10106386616826057,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.509057521820068,
+        7.521149635314941
+      ],
+      "secured_score": 0.9659542093721472,
+      "home_before": 0.9819814378934721,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816467013604071,
+      "socket_shift_mm": 0.10288925841450691,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.99771785736084,
+        6.043590545654297
+      ],
+      "secured_score": 0.7908886789435744,
+      "home_before": 0.9819881418610912,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.98165394350888,
+      "socket_shift_mm": 0.1008789986371994,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.016844272613525,
+        4.025599479675293
+      ],
+      "secured_score": 0.21234057834004638,
+      "home_before": 0.9819814856817051,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9804808912931231,
+      "socket_shift_mm": 0.416753813624382,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5042641162872314,
+        2.5422561168670654
+      ],
+      "secured_score": 0.03463478908138179,
+      "home_before": 0.9819955399078235,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9787543443709823,
+      "socket_shift_mm": 0.8493587374687195,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.02716771885752678,
+        0.03061709553003311
+      ],
+      "secured_score": 0.0013178393362727747,
+      "home_before": 0.9820135383561213,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 6.530420648687141e-11,
+      "socket_shift_mm": 137.2598260641098,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.956336975097656,
+        39.96226119995117
+      ],
+      "secured_score": 0.9962842315536877,
+      "home_before": 0.9819846624961833,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981398090079844,
+      "socket_shift_mm": 0.17143040895462036,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.460355758666992,
+        27.50018310546875
+      ],
+      "secured_score": 0.9962843726017517,
+      "home_before": 0.9819890148936261,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815047661376632,
+      "socket_shift_mm": 0.1421310007572174,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.992793083190918,
+        15.011322021484375
+      ],
+      "secured_score": 0.996284434145591,
+      "home_before": 0.9819893558592037,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816215846082472,
+      "socket_shift_mm": 0.10985508561134338,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.5050177574157715,
+        7.527711868286133
+      ],
+      "secured_score": 0.9657766248769224,
+      "home_before": 0.9819810819496155,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816533883264491,
+      "socket_shift_mm": 0.10103313252329826,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.006271839141846,
+        6.0297136306762695
+      ],
+      "secured_score": 0.7927686744307234,
+      "home_before": 0.9819968373876176,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9778184204364522,
+      "socket_shift_mm": 1.0696910321712494,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.019286155700684,
+        4.02079439163208
+      ],
+      "secured_score": 0.21288563497068497,
+      "home_before": 0.9819844730231886,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.874110004282989,
+      "socket_shift_mm": 10.311011224985123,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5269298553466797,
+        2.5217771530151367
+      ],
+      "secured_score": 0.035424066312327696,
+      "home_before": 0.9819973807211764,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9360297699207141,
+      "socket_shift_mm": 6.58385269343853,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.029944974929094315,
+        0.027762074023485184
+      ],
+      "secured_score": 0.001318882725091508,
+      "home_before": 0.982013546581071,
+      "contact": false,
+      "peg_out": false,
+      "home_after": 6.021633192077047e-11,
+      "socket_shift_mm": 137.66539096832275,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.96024703979492,
+        39.962711334228516
+      ],
+      "secured_score": 0.9939355715983449,
+      "home_before": 0.9819871617090321,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816647872253146,
+      "socket_shift_mm": 0.09786756709218025,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.473499298095703,
+        27.49093246459961
+      ],
+      "secured_score": 0.9939354208545136,
+      "home_before": 0.9819900608307377,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816817670335483,
+      "socket_shift_mm": 0.09314855560660362,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.994742393493652,
+        15.011749267578125
+      ],
+      "secured_score": 0.9939356893859101,
+      "home_before": 0.9819894728072902,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816618233085577,
+      "socket_shift_mm": 0.09869085624814034,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.4850616455078125,
+        7.5462799072265625
+      ],
+      "secured_score": 0.9648861856350981,
+      "home_before": 0.9819758194372736,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817486376491489,
+      "socket_shift_mm": 0.07452210411429405,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.0086541175842285,
+        6.027177810668945
+      ],
+      "secured_score": 0.7932900240942604,
+      "home_before": 0.9819884548397955,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816673852950197,
+      "socket_shift_mm": 0.09714579209685326,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.014983654022217,
+        4.029000282287598
+      ],
+      "secured_score": 0.21192595139477116,
+      "home_before": 0.9819741693381081,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817679786078504,
+      "socket_shift_mm": 0.06912229582667351,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5262417793273926,
+        2.5215837955474854
+      ],
+      "secured_score": 0.0354152582068914,
+      "home_before": 0.9819896095203053,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.980823441745994,
+      "socket_shift_mm": 0.3264807164669037,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.027670828625559807,
+        0.02933388575911522
+      ],
+      "secured_score": 0.001318722490463664,
+      "home_before": 0.9820135449360814,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 4.264827380140446e-11,
+      "socket_shift_mm": 139.39017057418823,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95301055908203,
+        39.967769622802734
+      ],
+      "secured_score": 0.9986611173686395,
+      "home_before": 0.9819906751880452,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815951133796506,
+      "socket_shift_mm": 0.11718645691871643,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.470563888549805,
+        27.495630264282227
+      ],
+      "secured_score": 0.9986610588368872,
+      "home_before": 0.9819951348382238,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816118236592204,
+      "socket_shift_mm": 0.11255964636802673,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.998537063598633,
+        15.008333206176758
+      ],
+      "secured_score": 0.9986610398644653,
+      "home_before": 0.9819896902299206,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816420076485088,
+      "socket_shift_mm": 0.10419171303510666,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.503697395324707,
+        7.529191017150879
+      ],
+      "secured_score": 0.9657183894233312,
+      "home_before": 0.9819818646874223,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816569371843495,
+      "socket_shift_mm": 0.10004779323935509,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.022665023803711,
+        6.013919353485107
+      ],
+      "secured_score": 0.7944388518823426,
+      "home_before": 0.9819922958067246,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816519776528178,
+      "socket_shift_mm": 0.10142475366592407,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.0179123878479,
+        4.025900840759277
+      ],
+      "secured_score": 0.2125788685473448,
+      "home_before": 0.9819817493386847,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817392935443441,
+      "socket_shift_mm": 0.07712887600064278,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5148022174835205,
+        2.533245325088501
+      ],
+      "secured_score": 0.03510766496990164,
+      "home_before": 0.9819964866819542,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817261608035827,
+      "socket_shift_mm": 0.08079037070274353,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.028874896466732025,
+        0.02905772440135479
+      ],
+      "secured_score": 0.0013208385006536205,
+      "home_before": 0.9820135367111309,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 5.118055979025371e-11,
+      "socket_shift_mm": 138.47830891609192,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.948612213134766,
+        39.970699310302734
+      ],
+      "secured_score": 0.9897006268555139,
+      "home_before": 0.9819805743881039,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815161373646373,
+      "socket_shift_mm": 0.13899803161621094,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.476490020751953,
+        27.486045837402344
+      ],
+      "secured_score": 0.9897002112675998,
+      "home_before": 0.9819865554711329,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815527395865636,
+      "socket_shift_mm": 0.12890063226222992,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.997908592224121,
+        15.007976531982422
+      ],
+      "secured_score": 0.9896997505702667,
+      "home_before": 0.9819845323366843,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.981651643839323,
+      "socket_shift_mm": 0.10151742026209831,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.510532855987549,
+        7.521669387817383
+      ],
+      "secured_score": 0.9660188418900804,
+      "home_before": 0.981979798187352,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816403225250621,
+      "socket_shift_mm": 0.10465923696756363,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.023708343505859,
+        6.01112699508667
+      ],
+      "secured_score": 0.7938301743732153,
+      "home_before": 0.9819999786209508,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816607687247856,
+      "socket_shift_mm": 0.0989837571978569,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.014645576477051,
+        4.027919292449951
+      ],
+      "secured_score": 0.2118506765564061,
+      "home_before": 0.981988001842574,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9814595176024299,
+      "socket_shift_mm": 0.1545790582895279,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.520085334777832,
+        2.5288467407226562
+      ],
+      "secured_score": 0.035347069596848135,
+      "home_before": 0.9819901464796393,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9619437983995799,
+      "socket_shift_mm": 3.8505401462316513,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        10.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.02934079058468342,
+        0.0282191913574934
+      ],
+      "secured_score": 0.0013196857545024754,
+      "home_before": 0.9820135449360814,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 1.1936646115984217e-10,
+      "socket_shift_mm": 134.24411416053772,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.95496368408203,
+        39.97358322143555
+      ],
+      "secured_score": 0.9856485455808415,
+      "home_before": 0.896688701810388,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8942113615771873,
+      "socket_shift_mm": 9.32750478386879,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.479408264160156,
+        27.485139846801758
+      ],
+      "secured_score": 0.9856193185849582,
+      "home_before": 0.8967363854047492,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8948979832926509,
+      "socket_shift_mm": 9.291108697652817,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.982403755187988,
+        15.018324851989746
+      ],
+      "secured_score": 0.985649313985066,
+      "home_before": 0.8966709621318778,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8947780915412608,
+      "socket_shift_mm": 9.297478944063187,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.517787456512451,
+        7.506640434265137
+      ],
+      "secured_score": 0.9658480634381674,
+      "home_before": 0.8966288454897904,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.895413400815094,
+      "socket_shift_mm": 9.263649582862854,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.011063575744629,
+        6.018768310546875
+      ],
+      "secured_score": 0.7938163347595943,
+      "home_before": 0.8966640588049114,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8953178425290049,
+      "socket_shift_mm": 9.268749505281448,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.017014503479004,
+        4.019659042358398
+      ],
+      "secured_score": 0.21237854276854995,
+      "home_before": 0.8966722046873981,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8940557806985316,
+      "socket_shift_mm": 9.335722774267197,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.516284942626953,
+        2.5259172916412354
+      ],
+      "secured_score": 0.03517469653850619,
+      "home_before": 0.8966288454897904,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.8852520891775288,
+      "socket_shift_mm": 9.784325957298279,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        -10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0,
+        0.1275263875722885
+      ],
+      "secured_score": 0.0012710162630813482,
+      "home_before": 0.8967325217576858,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 6.338402025463097e-11,
+      "socket_shift_mm": 137.409046292305,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.886802673339844,
+        40.04969024658203
+      ],
+      "secured_score": 0.936527862199372,
+      "home_before": 0.9815423286024434,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9809729188573721,
+      "socket_shift_mm": 0.28659217059612274,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.382226943969727,
+        27.588281631469727
+      ],
+      "secured_score": 0.9365432069121443,
+      "home_before": 0.9815441980111168,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9810727119867384,
+      "socket_shift_mm": 0.2597905695438385,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        14.941192626953125,
+        15.067138671875
+      ],
+      "secured_score": 0.9364450718422119,
+      "home_before": 0.9815469174327829,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9810459018717996,
+      "socket_shift_mm": 0.26700459420681,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.477655410766602,
+        7.5496039390563965
+      ],
+      "secured_score": 0.9364524389885138,
+      "home_before": 0.9815444949398,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9811214326555757,
+      "socket_shift_mm": 0.2466551959514618,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        5.9408063888549805,
+        6.093310832977295
+      ],
+      "secured_score": 0.7780620638128424,
+      "home_before": 0.9815503853057841,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9812081771654633,
+      "socket_shift_mm": 0.22318586707115173,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        3.977731943130493,
+        4.06113338470459
+      ],
+      "secured_score": 0.20374925029892638,
+      "home_before": 0.9815487391578696,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.980917282593538,
+      "socket_shift_mm": 0.3014747053384781,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.448113441467285,
+        2.5976099967956543
+      ],
+      "secured_score": 0.03221694430398081,
+      "home_before": 0.9815478688001213,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9788223214983585,
+      "socket_shift_mm": 0.8329879492521286,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.0,
+        0.10034408420324326
+      ],
+      "secured_score": 0.0012710162630813482,
+      "home_before": 0.9815507900741802,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 2.0641599540738298e-11,
+      "socket_shift_mm": 143.01855862140656,
+      "extraction_succeeded": false
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -1.0,
+      "nominal_force_N": 40.0,
+      "pinch_N": [
+        39.94612121582031,
+        39.975833892822266
+      ],
+      "secured_score": 0.826248175291765,
+      "home_before": 0.9819831252370929,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9815693056524837,
+      "socket_shift_mm": 0.12432411313056946,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": -0.5,
+      "nominal_force_N": 27.5,
+      "pinch_N": [
+        27.47850799560547,
+        27.484228134155273
+      ],
+      "secured_score": 0.826223665781731,
+      "home_before": 0.9819868190552893,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816249983951937,
+      "socket_shift_mm": 0.10890886187553406,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.0,
+      "nominal_force_N": 15.0,
+      "pinch_N": [
+        15.008301734924316,
+        14.999762535095215
+      ],
+      "secured_score": 0.8262298378558226,
+      "home_before": 0.9819863693125412,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816609799816274,
+      "socket_shift_mm": 0.09892508387565613,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.3,
+      "nominal_force_N": 7.5,
+      "pinch_N": [
+        7.517495155334473,
+        7.513823986053467
+      ],
+      "secured_score": 0.8262294159340402,
+      "home_before": 0.9819788521998121,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9816448337498511,
+      "socket_shift_mm": 0.10340753942728043,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.36,
+      "nominal_force_N": 6.0,
+      "pinch_N": [
+        6.014398574829102,
+        6.021098613739014
+      ],
+      "secured_score": 0.7945431783939575,
+      "home_before": 0.9819905006006615,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817013950262521,
+      "socket_shift_mm": 0.08768821135163307,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.44,
+      "nominal_force_N": 4.0,
+      "pinch_N": [
+        4.023001194000244,
+        4.020252704620361
+      ],
+      "secured_score": 0.21310166167316896,
+      "home_before": 0.9819801030684191,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9817017430082702,
+      "socket_shift_mm": 0.08759135380387306,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.5,
+      "nominal_force_N": 2.5,
+      "pinch_N": [
+        2.5272326469421387,
+        2.5205020904541016
+      ],
+      "secured_score": 0.0353660216776569,
+      "home_before": 0.9819917704389132,
+      "contact": true,
+      "peg_out": true,
+      "home_after": 0.9813442803993572,
+      "socket_shift_mm": 0.18614716827869415,
+      "extraction_succeeded": true
+    },
+    {
+      "seed": 105,
+      "offset_mm": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "grip_command": 0.6,
+      "nominal_force_N": 0.0,
+      "pinch_N": [
+        0.025438087061047554,
+        0.03185254707932472
+      ],
+      "secured_score": 0.0013148076602365055,
+      "home_before": 0.9820135367111309,
+      "contact": false,
+      "peg_out": true,
+      "home_after": 4.422406885140617e-11,
+      "socket_shift_mm": 139.20876383781433,
+      "extraction_succeeded": false
+    }
+  ],
+  "C_confusion": {
+    "secured_robustly_true": {
+      "n": 153,
+      "succeeded": 153
+    },
+    "secured_uncertain": {
+      "n": 62,
+      "succeeded": 58
+    },
+    "secured_robustly_false": {
+      "n": 73,
+      "succeeded": 24
+    },
+    "contact_but_robustly_false": {
+      "n": 37,
+      "succeeded": 24
+    }
+  },
+  "D_default_numerics": [
+    {
+      "seed": 0,
+      "home_before": 0.9820111710621617,
+      "home_after": 0.9569276457487682,
+      "in_socket_after": 0.0,
+      "socket_shift_mm": 4.495767876505852,
+      "socket_left_home": false
+    },
+    {
+      "seed": 1,
+      "home_before": 0.9820103681855881,
+      "home_after": 0.8961981103521958,
+      "in_socket_after": 0.0,
+      "socket_shift_mm": 9.22161340713501,
+      "socket_left_home": false
+    },
+    {
+      "seed": 2,
+      "home_before": 0.9820107301424963,
+      "home_after": 0.8691603908622358,
+      "in_socket_after": 0.0,
+      "socket_shift_mm": 10.53222268819809,
+      "socket_left_home": false
+    }
+  ],
+  "summary": {
+    "A_restored": "10/10",
+    "A_divergent_steps": 0,
+    "B_socket_left_home": "10/10",
+    "D_socket_left_home_at_default": "0/3"
+  },
+  "minutes": 23.1
+}

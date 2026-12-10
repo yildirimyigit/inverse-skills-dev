@@ -1,0 +1,363 @@
+{
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209
+  ],
+  "operator": {
+    "schema_version": "signed_literals_v1",
+    "skill_name": "insert",
+    "preconditions": [
+      {
+        "key": "gripper_open(left)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open(right)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(peg,src)",
+        "weight": 0.9975260186342035,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(socket,home)",
+        "weight": 0.9820135531610281,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_socket(peg)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "secured(socket,left)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(peg,right)",
+        "weight": 0.992031633401488,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(socket,left)",
+        "weight": 0.9999971142964765,
+        "polarity": "negative"
+      }
+    ],
+    "effects": [
+      {
+        "key": "in_region(peg,src)",
+        "weight": 0.9975260186342035,
+        "polarity": "negative"
+      },
+      {
+        "key": "in_socket(peg)",
+        "weight": 0.9453032497735272,
+        "polarity": "positive"
+      }
+    ],
+    "add_effects": [
+      {
+        "key": "in_socket(peg)",
+        "weight": 0.9453032497735272,
+        "polarity": "positive"
+      }
+    ],
+    "delete_effects": [
+      {
+        "key": "in_region(peg,src)",
+        "weight": 0.9975260186342035,
+        "polarity": "positive"
+      }
+    ],
+    "restoration_goal": [
+      {
+        "key": "gripper_open(left)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open(right)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(peg,src)",
+        "weight": 0.9975260186342035,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(socket,home)",
+        "weight": 0.9820135531610281,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_socket(peg)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "secured(socket,left)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(peg,right)",
+        "weight": 0.992031633401488,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(socket,left)",
+        "weight": 0.9999971142964765,
+        "polarity": "negative"
+      }
+    ],
+    "inverse_target_terms": [
+      {
+        "key": "gripper_open(left)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "gripper_open(right)",
+        "weight": 0.9933071431318867,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(peg,src)",
+        "weight": 0.9975260186342035,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_region(socket,home)",
+        "weight": 0.9820135531610281,
+        "polarity": "positive"
+      },
+      {
+        "key": "in_socket(peg)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "secured(socket,left)",
+        "weight": 1.0,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(peg,right)",
+        "weight": 0.992031633401488,
+        "polarity": "negative"
+      },
+      {
+        "key": "tcp_near(socket,left)",
+        "weight": 0.9999971142964765,
+        "polarity": "negative"
+      }
+    ],
+    "metadata": {
+      "num_rollouts": 10,
+      "extractor": "first_last_score_min_max_signed_v1",
+      "true_threshold": 0.8,
+      "false_threshold": 0.2
+    }
+  },
+  "signed": {
+    "preconditions": [
+      "gripper_open(left)",
+      "gripper_open(right)",
+      "in_region(peg,src)",
+      "in_region(socket,home)",
+      "not in_socket(peg)",
+      "not secured(socket,left)",
+      "not tcp_near(peg,right)",
+      "not tcp_near(socket,left)"
+    ],
+    "effects": [
+      "not in_region(peg,src)",
+      "in_socket(peg)"
+    ],
+    "restoration_goal": [
+      "gripper_open(left)",
+      "gripper_open(right)",
+      "in_region(peg,src)",
+      "in_region(socket,home)",
+      "not in_socket(peg)",
+      "not secured(socket,left)",
+      "not tcp_near(peg,right)",
+      "not tcp_near(socket,left)"
+    ]
+  },
+  "scores": {
+    "gripper_open(left)": {
+      "start_min": 0.9933071431318867,
+      "start_max": 0.9933071431318867,
+      "end_min": 0.9933071431318867,
+      "end_max": 0.9933071431318867,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "gripper_open(left)",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "gripper_open(right)": {
+      "start_min": 0.9933071431318867,
+      "start_max": 0.9933071431318867,
+      "end_min": 0.9932802681428137,
+      "end_max": 0.993284965946357,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "gripper_open(right)",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "in_region(peg,src)": {
+      "start_min": 0.9975260186342035,
+      "start_max": 0.9975270510710337,
+      "end_min": 0.0,
+      "end_max": 0.0,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "in_region(peg,src)",
+        "polarity": "positive"
+      },
+      "effect": {
+        "atom": "in_region(peg,src)",
+        "polarity": "negative"
+      },
+      "changed_by_the_skill": true
+    },
+    "in_region(socket,home)": {
+      "start_min": 0.9820135531610281,
+      "start_max": 0.9820137373988664,
+      "end_min": 0.9810023158655737,
+      "end_max": 0.9818586415286503,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 10,
+        "false_at_start": 0,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "in_region(socket,home)",
+        "polarity": "positive"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "in_socket(peg)": {
+      "start_min": 0.0,
+      "start_max": 0.0,
+      "end_min": 0.9453032497735272,
+      "end_max": 0.9816216679259329,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 10,
+        "false_at_end": 0
+      },
+      "precondition": {
+        "atom": "in_socket(peg)",
+        "polarity": "negative"
+      },
+      "effect": {
+        "atom": "in_socket(peg)",
+        "polarity": "positive"
+      },
+      "changed_by_the_skill": true
+    },
+    "secured(socket,left)": {
+      "start_min": 0.0,
+      "start_max": 0.0,
+      "end_min": 0.0,
+      "end_max": 0.0,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "secured(socket,left)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "tcp_near(peg,right)": {
+      "start_min": 4.07894505721762e-06,
+      "start_max": 0.007968366598512022,
+      "end_min": 8.538166118565726e-09,
+      "end_max": 1.2176400221441952e-08,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "tcp_near(peg,right)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    },
+    "tcp_near(socket,left)": {
+      "start_min": 5.151768456279626e-10,
+      "start_max": 2.8857035234697292e-06,
+      "end_min": 5.180113560321331e-10,
+      "end_max": 2.8906879392942564e-06,
+      "support": {
+        "demonstrations": 10,
+        "true_at_start": 0,
+        "false_at_start": 10,
+        "true_at_end": 0,
+        "false_at_end": 10
+      },
+      "precondition": {
+        "atom": "tcp_near(socket,left)",
+        "polarity": "negative"
+      },
+      "effect": null,
+      "changed_by_the_skill": false
+    }
+  },
+  "designed_effects_extracted": true
+}
