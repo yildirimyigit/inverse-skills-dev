@@ -1,0 +1,143 @@
+{
+  "hole": "HOLE[secured(socket,left)]",
+  "target": {
+    "atom": "secured(socket,left)",
+    "polarity": "positive"
+  },
+  "achieve": "secured(socket,left)",
+  "object": "socket",
+  "start": [
+    "tcp_near(socket,left)"
+  ],
+  "start_absent": [],
+  "preserve": [
+    "in_region(socket,home)",
+    "in_socket(peg)"
+  ],
+  "preserve_absent": [],
+  "fences": [
+    {
+      "atom": "in_region(socket,home)",
+      "polarity": "positive"
+    },
+    {
+      "atom": "in_socket(peg)",
+      "polarity": "positive"
+    }
+  ],
+  "handoff_state": [
+    "gripper_open(left)",
+    "gripper_open(right)",
+    "in_region(socket,home)",
+    "in_socket(peg)",
+    "tcp_near(socket,left)"
+  ],
+  "handoff_conditions": {
+    "hold": [
+      "gripper_open(left)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "absent": [
+      "secured(socket,left)"
+    ]
+  },
+  "prefix": [
+    {
+      "name": "approach(socket,left)",
+      "pre": [
+        "gripper_open(left)"
+      ],
+      "pre_absent": [
+        "secured(socket,left)"
+      ],
+      "add": [
+        "tcp_near(socket,left)"
+      ],
+      "delete": [],
+      "hole_for": null
+    }
+  ],
+  "suffix": [
+    {
+      "name": "extract(peg,right)",
+      "pre": [
+        "in_socket(peg)",
+        "secured(socket,left)"
+      ],
+      "pre_absent": [
+        "holding(peg,right)"
+      ],
+      "add": [
+        "holding(peg,right)",
+        "tcp_near(peg,right)"
+      ],
+      "delete": [
+        "gripper_open(right)",
+        "in_socket(peg)"
+      ],
+      "hole_for": null
+    },
+    {
+      "name": "place(peg,src,right)",
+      "pre": [
+        "holding(peg,right)"
+      ],
+      "pre_absent": [],
+      "add": [
+        "gripper_open(right)",
+        "in_region(peg,src)"
+      ],
+      "delete": [
+        "holding(peg,right)"
+      ],
+      "hole_for": null
+    },
+    {
+      "name": "retreat(right)",
+      "pre": [
+        "gripper_open(right)"
+      ],
+      "pre_absent": [
+        "holding(peg,right)"
+      ],
+      "add": [],
+      "delete": [
+        "tcp_near(peg,right)"
+      ],
+      "hole_for": null
+    },
+    {
+      "name": "release(socket,left)",
+      "pre": [
+        "secured(socket,left)"
+      ],
+      "pre_absent": [],
+      "add": [
+        "gripper_open(left)"
+      ],
+      "delete": [
+        "secured(socket,left)",
+        "tcp_near(socket,left)"
+      ],
+      "hole_for": null
+    }
+  ],
+  "plan": [
+    "approach(socket,left)",
+    "HOLE[secured(socket,left)]",
+    "extract(peg,right)",
+    "place(peg,src,right)",
+    "retreat(right)",
+    "release(socket,left)"
+  ],
+  "hole_index": 1,
+  "cost": [
+    1,
+    0,
+    2,
+    1,
+    6
+  ]
+}

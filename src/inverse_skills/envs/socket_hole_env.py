@@ -11,6 +11,10 @@ testing, every reset runs the handoff afresh, exactly as the executive will.
 
 A handoff is valid when every prefix step met its model and the spec's handoff conditions robustly
 hold; an invalid one is re-rolled at seed + 10,000 k, at most 5 tries, as in Stow.
+
+`fence_reward=False` is the P4 ablation's "target only" condition (artifacts/p4_ablations_20261211,
+PLAN.md §B): the same `hole_reward` called with no fences, so the reward is the target's term alone.
+Nothing else changes: the fences are still evaluated and reported in `info` at every step.
 """
 
 from __future__ import annotations
@@ -44,8 +48,9 @@ class SocketHoleEnv(gym.Env):
     metadata = {"render_modes": []}
 
     def __init__(self, spec: dict, max_steps: int = MAX_STEPS, seed_pool: tuple[int, ...] = tuple(range(32)),
-                 exact_handoff: bool = False, render_mode: str | None = None):
+                 exact_handoff: bool = False, render_mode: str | None = None, fence_reward: bool = True):
         super().__init__()
+        self.fence_reward = fence_reward
         self._env = make_scene(render_mode)
         self.registry = spr.registry()
         self.spec = spec
@@ -106,6 +111,11 @@ class SocketHoleEnv(gym.Env):
     def _observation(self, obs) -> np.ndarray:
         return skill_io.observe(obs, self._achieve, self.target.positive)
 
+    def reward(self, scores: dict[str, float]) -> float:
+        """`hole_reward`, with the spec's fences, or with none in the "target only" ablation."""
+        fences = self.fences if self.fence_reward else frozenset()
+        return hole_reward(self.target, fences, scores)
+
     # -- gym API ------------------------------------------------------------------------------------------
 
     def reset(self, seed=None, options=None):
@@ -133,7 +143,7 @@ class SocketHoleEnv(gym.Env):
         truncated = self._steps >= self.max_steps
         info = {"scores": scores, "postcondition": satisfied, "first_satisfied_step": self._first_satisfied,
                 "fences_held": not robustly_unmet(self.fences, scores)}
-        return self._observation(self._obs), hole_reward(self.target, self.fences, scores), False, truncated, info
+        return self._observation(self._obs), self.reward(scores), False, truncated, info
 
     def close(self):
         self._env.close()

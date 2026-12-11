@@ -229,7 +229,9 @@ Derived by the planner (`artifacts/socket/hole_spec.json`).
 1. The physics and numerics (§3.1–3.2): approved 2026-12-10.
 2. The predicate thresholds (§3.5): approved.
 3. The learning problem, training protocol and evaluation (§3.6–3.7): approved.
-4. The layout (§3.4): **pending** your FR3 arrangement.
+4. The layout (§3.4): **kept as "facing"** (your decision, 2026-12-11: the simulation proceeds
+   independently of any real-robot transfer). The feasibility recheck after the reset fix passed, and
+   the protocol is frozen in `socketpeg_20261211/PROTOCOL.md`.
 
 ### 3.9 The reset: to fix when the protocol is frozen (found 2026-12-10)
 

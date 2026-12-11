@@ -143,3 +143,9 @@ artifacts/p4_ablations_20261211/logs/
 
 # The real-robot plan (2026-12-11): a plan only, nothing implemented.
 !artifacts/real_robot_20261211/
+
+# SocketPeg, the bimanual experiment (2026-12-11): the protocol, the scripts, the records and the
+# report. Checkpoints and console logs stay local; their checksums are in each run's summary.json.
+!artifacts/socketpeg_20261211/
+artifacts/socketpeg_20261211/**/*.zip
+artifacts/socketpeg_20261211/logs/
