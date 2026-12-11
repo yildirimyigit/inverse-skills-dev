@@ -253,6 +253,19 @@ on the one before it. Drawer met the same problem in October and fixed it with `
 - The committed Stage 0–2 records stay as they are.
 - No approved value changes.
 
+**Status (2026-12-11): the fix is applied, approved by you.** `socket_primitives.reset` now passes
+`reconfigure`. Regression test: `tests/test_socket_reset.py`.
+- The test runs scene 3 on a fresh environment, then again after a different episode (scene 7,
+  insertion and an unsecured extraction). It compares the full simulator state right after the
+  reset and after the same insertion.
+- **On the old reset it fails.** The state right after the reset was identical, but after the
+  insertion it differed by up to 9 mm.
+- **On the fixed reset** both states are bitwise identical.
+- **Still to do, after the layout is confirmed:** rerun Stage 0's confirming checks and Stage 2.
+- **Training is not affected.** It restores cached handoffs from saved simulator states without a
+  reset. Those episodes may still depend on the episode before, but deterministically, given the
+  training seed.
+
 ## 4. Decisions taken (2026-12-10)
 
 - **Chosen hole:** §3 approved; 4 seeds once the layout is confirmed (and revalidated, if it

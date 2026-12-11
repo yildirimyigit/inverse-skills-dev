@@ -158,7 +158,10 @@ def set_gripper(env, obs, arm: str, command: float, steps: int = 15):
 
 
 def reset(env, seed: int, options: dict | None = None):
-    obs, _ = env.reset(seed=seed, options=options or {})
+    # A plain reset keeps the contact solver's caches, so the same seed played out differently
+    # depending on the episode before it (BIMANUAL_DRAFT §3.9). Rebuilding the scene makes every
+    # episode a function of its seed alone, as motion.reset does for Drawer.
+    obs, _ = env.reset(seed=seed, options={"reconfigure": True, **(options or {})})
     return hold(env, obs, 10)                   # let the peg settle in its rack or socket
 
 
