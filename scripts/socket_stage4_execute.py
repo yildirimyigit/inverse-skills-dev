@@ -340,6 +340,10 @@ def main() -> None:
     ap.add_argument("run", type=Path, nargs="?", help="a training run's folder (policy and curve modes)")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--conditions", default="full,positive_only,relearned", help="policy mode only")
+    ap.add_argument("--checkpoint", default="sac_hole_best",
+                    help="policy mode: which of the run's checkpoints (the second attempt names the selected ckpt_<n>)")
+    ap.add_argument("--curve-interactions", type=lambda s: [int(x) for x in s.split(",")], default=None,
+                    help="curve mode: only these checkpoints (default: every kept checkpoint)")
     ap.add_argument("--seeds", type=lambda s: [int(x) for x in s.split(",")], default=None)
     ap.add_argument("--spec", type=Path, default=Path("artifacts/socket/hole_spec.json"))
     ap.add_argument("--operator", type=Path, default=Path("artifacts/socket/stage1_operator.json"))
@@ -373,8 +377,8 @@ def main() -> None:
                     "fences": [str(f) for f in sorted(fences)]}
 
     if args.mode == "policy":
-        model, digest = checked_model(args.run, "sac_hole_best")
-        record["inputs"].update(run=str(args.run), checkpoint_sha256=digest)
+        model, digest = checked_model(args.run, args.checkpoint)
+        record["inputs"].update(run=str(args.run), checkpoint=args.checkpoint, checkpoint_sha256=digest)
         seeds = args.seeds or list(TEST_SEEDS)
         wanted = args.conditions.split(",")
         conditions = {}
@@ -410,6 +414,8 @@ def main() -> None:
         seeds = args.seeds or list(VALIDATION_SEEDS)
         summary = json.loads((args.run / "summary.json").read_text())
         names = sorted((n for n in summary["checkpoints"] if n.startswith("ckpt_")), key=lambda n: int(n.split("_")[1]))
+        if args.curve_interactions is not None:
+            names = [n for n in names if int(n.split("_")[1]) in args.curve_interactions]
         record["inputs"]["run"] = str(args.run)
         record["curve"] = []
         for name in names:

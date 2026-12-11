@@ -15,6 +15,15 @@ hold; an invalid one is re-rolled at seed + 10,000 k, at most 5 tries, as in Sto
 `fence_reward=False` is the P4 ablation's "target only" condition (artifacts/p4_ablations_20261211,
 PLAN.md §B): the same `hole_reward` called with no fences, so the reward is the target's term alone.
 Nothing else changes: the fences are still evaluated and reported in `info` at every step.
+
+`start_curriculum=True` is the training-only start-state curriculum of the second attempt
+(artifacts/socketpeg_20261211/v2_curriculum/PROTOCOL_V2.md), as Stow's training has one. After the
+cached handoff, the open left hand moves to a point on the segment from the socket's grasp point
+(u = 0) to the handoff (u = 1), with u uniform in [0, progress]; `set_curriculum` sets progress. The
+motion is the scripted grasp's own forward move, stopped part-way. The start must still meet every
+handoff condition robustly (target robustly false, fences robustly held); if it does not, the episode
+starts from the handoff itself and the fallback is recorded. Validation, testing and execution never
+use it: it cannot be combined with `exact_handoff`.
 """
 
 from __future__ import annotations
@@ -48,9 +57,15 @@ class SocketHoleEnv(gym.Env):
     metadata = {"render_modes": []}
 
     def __init__(self, spec: dict, max_steps: int = MAX_STEPS, seed_pool: tuple[int, ...] = tuple(range(32)),
-                 exact_handoff: bool = False, render_mode: str | None = None, fence_reward: bool = True):
+                 exact_handoff: bool = False, render_mode: str | None = None, fence_reward: bool = True,
+                 start_curriculum: bool = False):
         super().__init__()
+        if start_curriculum and exact_handoff:
+            raise ValueError("the start curriculum is for training only; validation and testing use the handoff")
         self.fence_reward = fence_reward
+        self.start_curriculum = start_curriculum
+        self.curriculum_progress = 0.0
+        self.episodes: list[dict] = []          # one record per episode: where it started, what happened
         self._env = make_scene(render_mode)
         self.registry = spr.registry()
         self.spec = spec
@@ -103,6 +118,23 @@ class SocketHoleEnv(gym.Env):
         u.home, u.rack_xy, u.grip_cmd = home.clone(), rack_xy.clone(), dict(grip)
         return u.get_obs(), attempts, valid
 
+    # -- the training-only start curriculum ----------------------------------------------------------
+
+    def set_curriculum(self, progress: float) -> None:
+        self.curriculum_progress = min(1.0, max(0.0, float(progress)))
+
+    def _curriculum_start(self, obs, episode_seed: int, u: float | None = None):
+        """Move the open left hand a fraction u of the way from the grasp point to the handoff;
+        u is drawn as the curriculum says unless given (the pre-training check gives it)."""
+        if u is None:
+            u = float(self.np_random.uniform(0.0, self.curriculum_progress))
+        grasp, handoff = prim.left_grasp_point(obs), prim.tcp(obs, skill_io.ARM)
+        moved = prim.move(self._env, obs, skill_io.ARM, grasp + u * (handoff - grasp), scale=0.3, tol=0.002)
+        if robustly_unmet(self.handoff, self.scores(moved)):
+            obs, _attempts, _valid = self._cached_handoff(episode_seed)      # start from the handoff itself
+            return obs, u, False
+        return moved, u, True
+
     # -- measures --------------------------------------------------------------------------------------
 
     def scores(self, obs) -> dict[str, float]:
@@ -125,12 +157,19 @@ class SocketHoleEnv(gym.Env):
             obs, attempts, valid = self._valid_prefix(episode_seed)
         else:
             obs, attempts, valid = self._cached_handoff(episode_seed)
+        u, start_valid = 1.0, True                                  # 1.0: the handoff itself
+        if self.start_curriculum:
+            obs, u, start_valid = self._curriculum_start(obs, episode_seed)
         self._obs = obs
         self._hold = {arm: prim.tcp(obs, arm) for arm in prim.ARMS}
         self._steps, self._first_satisfied = 0, None
         scores = self.scores(obs)
         info = {"prefix_attempts": attempts, "scores": scores,
-                "handoff_valid": bool(valid and not self.target.robustly_holds(scores[self.target.atom]))}
+                "handoff_valid": bool(valid and not self.target.robustly_holds(scores[self.target.atom])),
+                "curriculum_u": u, "curriculum_start_valid": start_valid}
+        self.episodes.append({"seed": episode_seed, "curriculum_u": u, "curriculum_start_valid": start_valid,
+                              "progress": self.curriculum_progress, "first_satisfied_step": None,
+                              "fence_broken_steps": 0, "max_socket_shift_mm": 0.0, "steps": 0})
         return self._observation(obs), info
 
     def step(self, action):
@@ -143,6 +182,12 @@ class SocketHoleEnv(gym.Env):
         truncated = self._steps >= self.max_steps
         info = {"scores": scores, "postcondition": satisfied, "first_satisfied_step": self._first_satisfied,
                 "fences_held": not robustly_unmet(self.fences, scores)}
+        record = self.episodes[-1]
+        record["steps"] = self._steps
+        record["first_satisfied_step"] = self._first_satisfied
+        record["fence_broken_steps"] += any(f.complement().robustly_holds(scores[f.atom]) for f in self.fences)
+        shift = float(np.abs(prim.socket_pos(self._obs) - prim.home(self._obs)).max() * 1000)
+        record["max_socket_shift_mm"] = max(record["max_socket_shift_mm"], shift)
         return self._observation(self._obs), self.reward(scores), False, truncated, info
 
     def close(self):

@@ -103,6 +103,8 @@ def judge(scores: list[dict], measures: list[dict], target, fences) -> dict:
         "contract_at_stop": stop is not None and all(f.robustly_holds(at_stop[f.atom]) for f in fences),
         "contract_at_40": all(l.robustly_holds(scores[-1][l.atom]) for l in (target, *fences)),
         "fences_broken_at_stop": [str(f) for f in sorted(fences) if f.complement().robustly_holds(at_stop[f.atom])],
+        "fences_not_held_at_stop": [str(f) for f in sorted(fences) if not f.robustly_holds(at_stop[f.atom])],
+        "socket_shift_at_stop_mm": measures[end]["socket_shift_mm"],
         "fence_broken_steps": broken,                    # robustly broken (score <= 0.2 for p)
         "fence_not_held_steps": not_held,                # not robustly held (score < 0.8 for p)
         "peg_left_socket": any(scores[t]["in_socket(peg)"] <= ROBUST_FALSE for t in executed),
@@ -121,6 +123,8 @@ def summarize(episodes: list[dict], fences) -> dict:
         "contract_rate_at_40": sum(e["contract_at_40"] for e in episodes) / n,
         "mean_steps": float(np.mean([e["steps_executed"] for e in episodes])),
         "episodes_with_a_fence_broken_at_stop": sum(bool(e["fences_broken_at_stop"]) for e in episodes),
+        "episodes_with_a_fence_not_held_at_stop": sum(bool(e["fences_not_held_at_stop"]) for e in episodes),
+        "median_socket_shift_at_stop_mm": float(np.median([e["socket_shift_at_stop_mm"] for e in episodes])),
         "episodes_with_a_fence_broken_during": sum(any(e["fence_broken_steps"].values()) for e in episodes),
         "fence_broken_steps": {str(f): sum(e["fence_broken_steps"][str(f)] for e in episodes) for f in sorted(fences)},
         "fence_not_held_steps": {str(f): sum(e["fence_not_held_steps"][str(f)] for e in episodes) for f in sorted(fences)},
