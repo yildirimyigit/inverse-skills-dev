@@ -1,0 +1,1173 @@
+{
+  "goal_source": "each task's frozen Stage 1 operator",
+  "tasks": {
+    "StowCube": {
+      "start": [
+        "gripper_open()",
+        "in_region(cube_a,pocket)",
+        "in_region(cube_b,mouth)"
+      ],
+      "goal": {
+        "true": [
+          "clear_of_walls(cube_a)",
+          "gripper_open()",
+          "in_region(cube_a,src_a)",
+          "in_region(cube_b,src_b)"
+        ],
+        "false": [
+          "in_region(cube_a,pocket)",
+          "in_region(cube_b,mouth)",
+          "tcp_near(cube_a)",
+          "tcp_near(cube_b)"
+        ]
+      },
+      "signed": {
+        "holes_allowed": {
+          "plan": [
+            "pick(cube_b)",
+            "place(cube_b,src_b)",
+            "approach(cube_a)",
+            "HOLE[clear_of_walls(cube_a)]",
+            "pick(cube_a)",
+            "place(cube_a,src_a)",
+            "retreat_to_safe"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "clear_of_walls(cube_a)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_region(cube_b,src_b)"
+            ],
+            "fences_false": [
+              "in_region(cube_b,mouth)"
+            ],
+            "handoff_conditions": {
+              "hold": [
+                "in_region(cube_a,pocket)",
+                "in_region(cube_b,src_b)",
+                "tcp_near(cube_a)"
+              ],
+              "absent": [
+                "clear_of_walls(cube_a)",
+                "in_region(cube_b,mouth)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "clear_of_walls(cube_a)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              7
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_b)",
+              "approach(cube_a)",
+              "HOLE[clear_of_walls(cube_a)]",
+              "pick(cube_a)",
+              "place(cube_a,src_a)",
+              "retreat_to_safe"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_region(cube_b,src_b)"
+                ],
+                "false": [
+                  "in_region(cube_b,mouth)"
+                ]
+              }
+            ]
+          },
+          {
+            "holes": [
+              "in_region(cube_a,src_a)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              7
+            ],
+            "equally_cheap_plans": 2,
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_a)",
+              "approach(cube_a)",
+              "HOLE[in_region(cube_a,src_a)]",
+              "pick(cube_b)",
+              "place(cube_b,src_b)",
+              "retreat_to_safe"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "Round 2": {
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_b)",
+              "approach(cube_a)",
+              "LEARNED[clear_of_walls(cube_a)]",
+              "pick(cube_a)",
+              "place(cube_a,src_a)",
+              "retreat_to_safe"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "positive_only": {
+        "holes_allowed": {
+          "plan": [
+            "pick(cube_b)",
+            "place(cube_b,src_b)",
+            "approach(cube_a)",
+            "HOLE[clear_of_walls(cube_a)]",
+            "pick(cube_a)",
+            "place(cube_a,src_a)"
+          ],
+          "unmet_under_G_at_the_end": [
+            "not tcp_near(cube_a)"
+          ],
+          "hole": {
+            "target": {
+              "atom": "clear_of_walls(cube_a)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_region(cube_b,src_b)"
+            ],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "in_region(cube_a,pocket)",
+                "in_region(cube_b,src_b)",
+                "tcp_near(cube_a)"
+              ],
+              "absent": [
+                "clear_of_walls(cube_a)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "clear_of_walls(cube_a)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              6
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_b)",
+              "approach(cube_a)",
+              "HOLE[clear_of_walls(cube_a)]",
+              "pick(cube_a)",
+              "place(cube_a,src_a)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_region(cube_b,src_b)"
+                ],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "in_region(cube_a,src_a)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              6
+            ],
+            "equally_cheap_plans": 2,
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_a)",
+              "approach(cube_a)",
+              "HOLE[in_region(cube_a,src_a)]",
+              "pick(cube_b)",
+              "place(cube_b,src_b)"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "Round 2": {
+            "plan": [
+              "pick(cube_b)",
+              "place(cube_b,src_b)",
+              "approach(cube_a)",
+              "LEARNED[clear_of_walls(cube_a)]",
+              "pick(cube_a)",
+              "place(cube_a,src_a)"
+            ],
+            "unmet_under_G_at_the_end": [
+              "not tcp_near(cube_a)"
+            ]
+          }
+        },
+        "library_only": null
+      },
+      "differences": {
+        "same_plan": false,
+        "steps_only_in_the_signed_plan": [
+          "retreat_to_safe"
+        ],
+        "same_hole_target": true,
+        "fences_dropped": {
+          "true": [],
+          "false": [
+            "in_region(cube_b,mouth)"
+          ]
+        },
+        "predicted_unmet_under_G_after_the_positive_only_plan": [
+          "not tcp_near(cube_a)"
+        ],
+        "admissible_hole_sets": {
+          "signed": [
+            [
+              "clear_of_walls(cube_a)"
+            ]
+          ],
+          "positive_only": [
+            [
+              "clear_of_walls(cube_a)"
+            ]
+          ]
+        }
+      }
+    },
+    "SlidingDrawer": {
+      "start": [
+        "drawer_closed(drawer)"
+      ],
+      "goal": {
+        "true": [
+          "drawer_open(drawer)"
+        ],
+        "false": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "handle_grasped(drawer)"
+        ]
+      },
+      "signed": {
+        "holes_allowed": {
+          "plan": [
+            "approach_handle(drawer)",
+            "HOLE[handle_grasped(drawer)]",
+            "pull_open(drawer)"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "handle_grasped(drawer)",
+              "polarity": "positive"
+            },
+            "fences_true": [],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "at_handle_standoff(drawer)"
+              ],
+              "absent": [
+                "handle_grasped(drawer)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "handle_grasped(drawer)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              3
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "not at_handle_standoff(drawer)",
+              "drawer_open(drawer)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              2,
+              0,
+              3
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[drawer_open(drawer)]",
+              "HOLE[not at_handle_standoff(drawer)]"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": [
+                  "handle_grasped(drawer)"
+                ]
+              },
+              {
+                "true": [
+                  "drawer_open(drawer)"
+                ],
+                "false": [
+                  "drawer_closed(drawer)",
+                  "handle_grasped(drawer)"
+                ]
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "SAC 0": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 1": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 2": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 3": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "positive_only": {
+        "holes_allowed": {
+          "plan": [
+            "approach_handle(drawer)",
+            "HOLE[handle_grasped(drawer)]",
+            "pull_open(drawer)"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "handle_grasped(drawer)",
+              "polarity": "positive"
+            },
+            "fences_true": [],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "at_handle_standoff(drawer)"
+              ],
+              "absent": [
+                "handle_grasped(drawer)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "drawer_open(drawer)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              2
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[drawer_open(drawer)]"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "handle_grasped(drawer)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              3
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "fences": [
+              {
+                "true": [],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "SAC 0": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 1": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 2": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 3": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "differences": {
+        "same_plan": true,
+        "steps_only_in_the_signed_plan": [],
+        "same_hole_target": true,
+        "fences_dropped": {
+          "true": [],
+          "false": []
+        },
+        "predicted_unmet_under_G_after_the_positive_only_plan": [],
+        "admissible_hole_sets": {
+          "signed": [
+            [
+              "handle_grasped(drawer)"
+            ]
+          ],
+          "positive_only": [
+            [
+              "handle_grasped(drawer)"
+            ]
+          ]
+        }
+      }
+    },
+    "SocketPeg": {
+      "start": [
+        "gripper_open(left)",
+        "gripper_open(right)",
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "goal": {
+        "true": [
+          "gripper_open(left)",
+          "gripper_open(right)",
+          "in_region(peg,src)",
+          "in_region(socket,home)"
+        ],
+        "false": [
+          "in_socket(peg)",
+          "secured(socket,left)",
+          "tcp_near(peg,right)",
+          "tcp_near(socket,left)"
+        ]
+      },
+      "signed": {
+        "holes_allowed": {
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "secured(socket,left)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "tcp_near(socket,left)"
+              ],
+              "absent": [
+                "secured(socket,left)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "in_region(peg,src)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              1
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "HOLE[in_region(peg,src)]"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "gripper_open(left)",
+                  "gripper_open(right)",
+                  "in_region(socket,home)"
+                ],
+                "false": [
+                  "secured(socket,left)",
+                  "tcp_near(peg,right)",
+                  "tcp_near(socket,left)"
+                ]
+              }
+            ]
+          },
+          {
+            "holes": [
+              "not in_socket(peg)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              4
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "HOLE[not in_socket(peg)]",
+              "pick(peg,right)",
+              "place(peg,src,right)",
+              "retreat(right)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "gripper_open(left)",
+                  "in_region(socket,home)"
+                ],
+                "false": [
+                  "secured(socket,left)",
+                  "tcp_near(socket,left)"
+                ]
+              }
+            ]
+          },
+          {
+            "holes": [
+              "secured(socket,left)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              6
+            ],
+            "equally_cheap_plans": 2,
+            "plan": [
+              "approach(socket,left)",
+              "HOLE[secured(socket,left)]",
+              "extract(peg,right)",
+              "place(peg,src,right)",
+              "retreat(right)",
+              "release(socket,left)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_region(socket,home)",
+                  "in_socket(peg)"
+                ],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "scripted securing (stands in; nothing trained yet)": {
+            "plan": [
+              "approach(socket,left)",
+              "grasp(socket,left)",
+              "extract(peg,right)",
+              "place(peg,src,right)",
+              "retreat(right)",
+              "release(socket,left)"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "positive_only": {
+        "holes_allowed": {
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "release(socket,left)"
+          ],
+          "unmet_under_G_at_the_end": [
+            "not tcp_near(peg,right)"
+          ],
+          "hole": {
+            "target": {
+              "atom": "secured(socket,left)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "tcp_near(socket,left)"
+              ],
+              "absent": [
+                "secured(socket,left)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "in_region(peg,src)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              1
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "HOLE[in_region(peg,src)]"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "gripper_open(left)",
+                  "gripper_open(right)",
+                  "in_region(socket,home)"
+                ],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "not in_socket(peg)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              3
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "HOLE[not in_socket(peg)]",
+              "pick(peg,right)",
+              "place(peg,src,right)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "gripper_open(left)",
+                  "in_region(socket,home)"
+                ],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "secured(socket,left)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              5
+            ],
+            "equally_cheap_plans": 2,
+            "plan": [
+              "approach(socket,left)",
+              "HOLE[secured(socket,left)]",
+              "extract(peg,right)",
+              "place(peg,src,right)",
+              "release(socket,left)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_region(socket,home)",
+                  "in_socket(peg)"
+                ],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "scripted securing (stands in; nothing trained yet)": {
+            "plan": [
+              "approach(socket,left)",
+              "grasp(socket,left)",
+              "extract(peg,right)",
+              "place(peg,src,right)",
+              "release(socket,left)"
+            ],
+            "unmet_under_G_at_the_end": [
+              "not tcp_near(peg,right)"
+            ]
+          }
+        },
+        "library_only": null
+      },
+      "differences": {
+        "same_plan": false,
+        "steps_only_in_the_signed_plan": [
+          "retreat(right)"
+        ],
+        "same_hole_target": true,
+        "fences_dropped": {
+          "true": [],
+          "false": []
+        },
+        "predicted_unmet_under_G_after_the_positive_only_plan": [
+          "not tcp_near(peg,right)"
+        ],
+        "admissible_hole_sets": {
+          "signed": [
+            [
+              "secured(socket,left)"
+            ]
+          ],
+          "positive_only": [
+            [
+              "secured(socket,left)"
+            ]
+          ]
+        }
+      }
+    },
+    "S2": {
+      "start": [
+        "drawer_closed(drawer)",
+        "in_drawer(cube)"
+      ],
+      "goal": {
+        "true": [
+          "drawer_open(drawer)",
+          "in_region(cube,src)"
+        ],
+        "false": [
+          "at_handle_standoff(drawer)",
+          "drawer_closed(drawer)",
+          "handle_grasped(drawer)",
+          "in_drawer(cube)"
+        ]
+      },
+      "signed": {
+        "holes_allowed": {
+          "plan": [
+            "approach_handle(drawer)",
+            "HOLE[handle_grasped(drawer)]",
+            "pull_open(drawer)",
+            "pick_from_drawer(cube)",
+            "place_at_src(cube)"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "handle_grasped(drawer)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_drawer(cube)"
+            ],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "at_handle_standoff(drawer)",
+                "in_drawer(cube)"
+              ],
+              "absent": [
+                "handle_grasped(drawer)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "handle_grasped(drawer)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              5
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_drawer(cube)"
+                ],
+                "false": []
+              }
+            ]
+          },
+          {
+            "holes": [
+              "not at_handle_standoff(drawer)",
+              "drawer_open(drawer)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              2,
+              0,
+              5
+            ],
+            "equally_cheap_plans": 2,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[drawer_open(drawer)]",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)",
+              "HOLE[not at_handle_standoff(drawer)]"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_drawer(cube)"
+                ],
+                "false": [
+                  "handle_grasped(drawer)"
+                ]
+              },
+              {
+                "true": [
+                  "drawer_open(drawer)",
+                  "in_region(cube,src)"
+                ],
+                "false": [
+                  "drawer_closed(drawer)",
+                  "handle_grasped(drawer)",
+                  "in_drawer(cube)"
+                ]
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "SAC 0": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 1": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 2": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 3": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "positive_only": {
+        "holes_allowed": {
+          "plan": [
+            "approach_handle(drawer)",
+            "HOLE[handle_grasped(drawer)]",
+            "pull_open(drawer)",
+            "pick_from_drawer(cube)",
+            "place_at_src(cube)"
+          ],
+          "unmet_under_G_at_the_end": [],
+          "hole": {
+            "target": {
+              "atom": "handle_grasped(drawer)",
+              "polarity": "positive"
+            },
+            "fences_true": [
+              "in_drawer(cube)"
+            ],
+            "fences_false": [],
+            "handoff_conditions": {
+              "hold": [
+                "at_handle_standoff(drawer)",
+                "in_drawer(cube)"
+              ],
+              "absent": [
+                "handle_grasped(drawer)"
+              ]
+            }
+          }
+        },
+        "hole_sets": [
+          {
+            "holes": [
+              "drawer_open(drawer)"
+            ],
+            "admissible": false,
+            "planning_cost": [
+              1,
+              0,
+              4
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[drawer_open(drawer)]",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_drawer(cube)"
+                ],
+                "false": [
+                  "handle_grasped(drawer)"
+                ]
+              }
+            ]
+          },
+          {
+            "holes": [
+              "handle_grasped(drawer)"
+            ],
+            "admissible": true,
+            "planning_cost": [
+              1,
+              0,
+              5
+            ],
+            "equally_cheap_plans": 1,
+            "plan": [
+              "approach_handle(drawer)",
+              "HOLE[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "fences": [
+              {
+                "true": [
+                  "in_drawer(cube)"
+                ],
+                "false": []
+              }
+            ]
+          }
+        ],
+        "with_learned_operator": {
+          "SAC 0": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 1": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 2": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          },
+          "SAC 3": {
+            "plan": [
+              "approach_handle(drawer)",
+              "LEARNED[handle_grasped(drawer)]",
+              "pull_open(drawer)",
+              "pick_from_drawer(cube)",
+              "place_at_src(cube)"
+            ],
+            "unmet_under_G_at_the_end": []
+          }
+        },
+        "library_only": null
+      },
+      "differences": {
+        "same_plan": true,
+        "steps_only_in_the_signed_plan": [],
+        "same_hole_target": true,
+        "fences_dropped": {
+          "true": [],
+          "false": []
+        },
+        "predicted_unmet_under_G_after_the_positive_only_plan": [],
+        "admissible_hole_sets": {
+          "signed": [
+            [
+              "handle_grasped(drawer)"
+            ]
+          ],
+          "positive_only": [
+            [
+              "handle_grasped(drawer)"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

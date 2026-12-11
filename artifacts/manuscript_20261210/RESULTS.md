@@ -1,9 +1,10 @@
 # Experimental results for the RA-L manuscript: consolidated (2026-12-10)
 
 **Two pieces are pending:**
-- the bimanual training, waiting for the FR3 layout. Before it, the environment's reset must rebuild
-  the scene, and Stage 0 and Stage 2 must be rerun (BIMANUAL_DRAFT §3.9);
-- the minimum P4 ablations recommended in §6.
+- the bimanual training, waiting for the FR3 layout. The reset fix is applied (2026-12-11, with a
+  regression test). Stage 0 and Stage 2 are rerun once the layout is confirmed (BIMANUAL_DRAFT §3.9);
+- the P4 fence-term ablation, which trains with the bimanual seeds. The signed-literal ablation is
+  done (§6).
 
 **The rest is final:** every number below is from a committed report, cited by file. Counts are
 judged robustly (true at 0.8 or more, false at 0.2 or less) unless marked Boolean.
@@ -119,16 +120,31 @@ The symbolic level cannot detect the second kind.
 | Robust versus Boolean judging | both are recorded beside every result | e.g. Stow refused seeds 2 and 3: robust 31 and 37, Boolean 33 and 38 | every report |
 | Extraction rule, planner mode | mean + relaxed against min_max + exact | the same forward operators, holes, plans and full-inverse results. Extracting the learned Stow operator needed the handoff check added afterwards | `default_mode_validation/` (both reports) |
 
-**Recommended, the minimum still needed:**
-1. **Signed literals: symbolic only, about an hour, no simulation.**
-   - Plan each task with the goal's negative literals removed, and show what the plan then leaves
-     undone. Expected in SocketPeg: no release(socket,left), so the left hand stays clamped on the
-     socket.
-   - Re-judge the recorded final states under the positive-only goal, to count successes that hide an
-     unmet negative literal.
-   - This is the evidence for using signed goals.
-2. **Fence terms in the reward: one training ablation, only if the paper claims that fences
-   matter.**
+**Recommended, the minimum still needed** (both approved on 2026-12-11; protocol in
+`p4_ablations_20261211/PLAN.md`):
+1. **Signed literals. Done 2026-12-11** (`p4_ablations_20261211/REPORT.md`).
+   - **Plans:** the negative literals change the plan in 2 of 4 tasks, adding the hand's final retreat:
+     - Stow: retreat_to_safe;
+     - SocketPeg: retreat(right).
+
+     Drawer and S2 plan the same either way.
+   - **Measured:** Stow's positive-only plan meets its own goal 48/50 and the complete goal **0/50**,
+     with the hand left at cube A in all 48, as the planner predicted.
+   - **Success criteria:**
+     - across the 4,065 recorded episodes of the signed plans, positive-only judging hides nothing;
+     - it hides all 48 above, and 96 of 196 in the superseded Nov 11 evaluation of the direct Drawer
+       baseline (the handle still grasped).
+   - **Capability selection:** under positive-only goals, Drawer and S2 have a cheaper hole,
+     HOLE[drawer_open], which only the preference refuses.
+   - **Plainly:** only the robot's hand was ever left wrong. The object negatives are implied by
+     positive literals.
+   - **Correction:** I expected SocketPeg's positive-only plan to skip release(socket,left). It does
+     not: gripper_open(left) is a positive goal literal. It skips retreat(right). Its physical run
+     waits for the protocol freeze.
+2. **Fence terms in the reward: approved 2026-12-11. It runs with the main SocketPeg seeds after the
+   freeze.** The approved scope: 4 SAC seeds without fence terms, everything else identical,
+   measured at the stop, during execution, and for complete restoration. The original
+   recommendation follows.
    - Train the SocketPeg securing hole with the target term alone: 4 SAC seeds, the approved protocol,
      run alongside the main 4 seeds, about 1 h of extra compute.
    - Measure:
@@ -170,6 +186,7 @@ The source folders, all committed:
 - `round2_20261112/`
 - `round3_20261210/`
 - `p3_reuse_20261210/`
+- `p4_ablations_20261211/`
 - `feasibility_20261209/`
 - `socket/`
 - `default_mode_validation/`
