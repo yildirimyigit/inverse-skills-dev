@@ -120,3 +120,67 @@ Every approved step continues, so the frozen record is complete whatever you dec
 4. **Reporting:**
    - the frozen protocol's results above stay as they are and are reported as the first attempt;
    - the curriculum is stated as part of the training protocol, as it is for Stow.
+
+## 5. Addendum (2026-12-11): the first attempt completed and archived
+
+Every approved run and evaluation of the frozen protocol ran to the end. You approved option B the
+same day; the second attempt is `v2_curriculum/`.
+
+**Records:**
+- `T_training/` (8 runs);
+- `E_stage4/stage4_*.json`;
+- `E_curves/curve_with_fences_seed*.json`;
+- `results.json` (`summarize.py`).
+
+**Stage 3, test scenes 1000–1049** (C_exec: target and fences robustly at the stop):
+
+| Run | Selected | Validation C_exec | Test C_exec | Fence broken at the stop | Largest socket shift |
+|---|---|---|---|---|---|
+| with fences, seeds 0–3 | 2,500, all four | 0 | 0/50, all four | 0 | 0.9 mm |
+| target only, seed 0 | 30,000 | 1.00 | **50/50** | 0 | 9.8 mm |
+| target only, seed 1 | 17,500 | 0.15 | 8/50 | 37 | 106 mm |
+| target only, seed 2 | 30,000 | 0.50 | 24/50 | 0 | 21 mm |
+| target only, seed 3 | 25,000 | 0.70 | 38/50 | 11 | 97 mm |
+
+**Stage 4 "full", the complete goal, robust (Boolean):**
+
+| Runs | Complete goal |
+|---|---|
+| with fences | 0/50 for all four, in every condition: the selected policies never touch the socket |
+| target only | **50/50** (50), 0/50 (1), 9/50 (46), 36/50 (37) |
+| scripted reference | 50/50 |
+
+**The fence-free result, stated plainly because it does not favour the method:**
+- under the first protocol, removing the fence terms let 3 of 4 seeds learn a usable securing skill,
+  and one restores 50/50;
+- with the fence terms, none did.
+
+**Why, as far as the records show:**
+- the fence penalty punishes the contact that discovering the grip requires (pushing the socket);
+- the fence-free policies discovered it by pushing hard: during training, validation shifts of
+  70–124 mm.
+
+**But fence-free learning was unstable:** validation C_exec jumped between checkpoints (seed 0: 0.3,
+0, 1.0; seed 3: 0.7, 0, 0). Two of its four selected policies break the home fence robustly, in 37
+and 11 of 50 test scenes.
+
+**Does secured predict extraction? Flagged, as §3.7 requires.** Of the learned grips the executive
+accepted, these were robustly secured with the socket still robustly home when securing ended:
+
+| Fence-free seed | Such grips | Extraction succeeded (peg out, socket robustly home) |
+|---|---|---|
+| 0 | 50 | 50 |
+| 3 | 38 | 38 |
+| 2 | 24 | 9 |
+| 1 | 8 | 1 |
+
+- **Seed 2's 15 failures are displacement at the fence's edge,** not a failed grip:
+  - securing pushed the socket about 12 mm (the robust limit is 13.1 mm);
+  - after extraction the home score is 0.75–0.80;
+  - the peg is out in every one.
+- **Seed 1's 7 failures are real mispredictions:**
+  - the grip ended just robustly secured (0.80–0.92);
+  - extraction then pulled the socket away with the peg still inside it (home 0.00, peg in socket
+    0.91–0.97).
+  - Stage 0's scripted grips never did this (153/153). So for learned grips at the threshold,
+    `secured` can over-predict. The second attempt records the same check.

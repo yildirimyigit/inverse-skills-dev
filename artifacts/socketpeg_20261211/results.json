@@ -1,0 +1,1892 @@
+{
+  "runs": {
+    "target_only_seed0": {
+      "stage3": {
+        "selected_at": 30000,
+        "validation_c_exec": 1.0,
+        "first_validation_at_90": 30000,
+        "passed": true,
+        "reproduces": true,
+        "test_c_exec": 1.0,
+        "test_target_reached": 1.0,
+        "test_mean_steps": 6.0,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 9.836729615926743,
+        "test_median_peak_pinch_n": 23.6757230758667,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 10,
+            "fence_broken_steps": 106
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.05,
+            "fence_broken_during": 16,
+            "fence_broken_steps": 269
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 515
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.1,
+            "fence_broken_during": 18,
+            "fence_broken_steps": 343
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.3,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 31
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 1.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 50,
+          "complete_goal_met_boolean": 50,
+          "positive_goal_met": 50,
+          "concealed": 0,
+          "unmet_literals": [],
+          "forward_rerolls": 0,
+          "diverging_steps": 0,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 50,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 0,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 300,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 9.836729615926743,
+            "median_peak_pinch_n": 23.6757230758667
+          },
+          "after_first_extraction": {
+            "extractions": 50,
+            "succeeded": 50
+          }
+        }
+      }
+    },
+    "target_only_seed1": {
+      "stage3": {
+        "selected_at": 17500,
+        "validation_c_exec": 0.15,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.16,
+        "test_target_reached": 0.96,
+        "test_mean_steps": 17.96,
+        "test_fence_broken_at_stop": 37,
+        "test_fence_broken_during": 37,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 242,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 337,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 106.24615475535393,
+        "test_median_peak_pinch_n": 38.492353439331055,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 650
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 654
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.15,
+            "fence_broken_during": 15,
+            "fence_broken_steps": 114
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 111
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 1,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not secured(socket,left)",
+            "not tcp_near(peg,right)",
+            "not tcp_near(socket,left)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 158,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 48,
+            "attempts_ending_uncertain": 3,
+            "episodes_retried": 12,
+            "episodes_with_a_fence_broken_at_end": 37,
+            "episodes_with_a_fence_broken_during": 37,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 402,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 497,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 1058,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 106.24615475535393,
+            "median_peak_pinch_n": 38.492353439331055
+          },
+          "after_first_extraction": {
+            "extractions": 38,
+            "succeeded": 1
+          },
+          "extraction_failed_after_accepted_securing": [
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1012,
+            1013,
+            1016,
+            1017,
+            1018,
+            1019,
+            1021,
+            1022,
+            1024,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1037,
+            1038,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1046
+          ]
+        }
+      }
+    },
+    "target_only_seed2": {
+      "stage3": {
+        "selected_at": 30000,
+        "validation_c_exec": 0.5,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.48,
+        "test_target_reached": 1.0,
+        "test_mean_steps": 5.08,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 28,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 21.34416066110134,
+        "test_median_peak_pinch_n": 12.385986328125,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 230
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 640
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 674
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 253
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 354
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.45,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.5,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 9,
+          "complete_goal_met_boolean": 46,
+          "positive_goal_met": 9,
+          "concealed": 0,
+          "unmet_literals": [
+            "in_region(socket,home)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 20,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 50,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 0,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 28,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 254,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 21.34416066110134,
+            "median_peak_pinch_n": 12.385986328125
+          },
+          "after_first_extraction": {
+            "extractions": 50,
+            "succeeded": 9
+          },
+          "extraction_failed_after_accepted_securing": [
+            1000,
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1007,
+            1008,
+            1009,
+            1011,
+            1012,
+            1014,
+            1016,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1025,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1047,
+            1048,
+            1049
+          ]
+        }
+      }
+    },
+    "target_only_seed3": {
+      "stage3": {
+        "selected_at": 25000,
+        "validation_c_exec": 0.7,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.76,
+        "test_target_reached": 0.9,
+        "test_mean_steps": 9.66,
+        "test_fence_broken_at_stop": 11,
+        "test_fence_broken_during": 11,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 273,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 289,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 97.42448106408119,
+        "test_median_peak_pinch_n": 11.591707229614258,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 357
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 420
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 18,
+            "fence_broken_steps": 587
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.7,
+            "fence_broken_during": 6,
+            "fence_broken_steps": 114
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 3,
+            "fence_broken_steps": 79
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 388
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 36,
+          "complete_goal_met_boolean": 37,
+          "positive_goal_met": 36,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not secured(socket,left)",
+            "not tcp_near(socket,left)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 53,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 49,
+            "attempts_ending_uncertain": 4,
+            "episodes_retried": 5,
+            "episodes_with_a_fence_broken_at_end": 11,
+            "episodes_with_a_fence_broken_during": 11,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 413,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 429,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 623,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 102.27445885539055,
+            "median_peak_pinch_n": 11.591707229614258
+          },
+          "after_first_extraction": {
+            "extractions": 49,
+            "succeeded": 38
+          },
+          "extraction_failed_after_accepted_securing": [
+            1005,
+            1006,
+            1008,
+            1010,
+            1013,
+            1015,
+            1033,
+            1037,
+            1038,
+            1044,
+            1045
+          ]
+        }
+      }
+    },
+    "with_fences_seed0": {
+      "stage3": {
+        "selected_at": 2500,
+        "validation_c_exec": 0.0,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.0,
+        "test_target_reached": 0.0,
+        "test_mean_steps": 40.0,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 0.9250529110431671,
+        "test_median_peak_pinch_n": 0.0,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "positive_only": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "relearned": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 0,
+          "plans": [
+            "no plan"
+          ]
+        },
+        "learned_operator": {
+          "effects_contain_the_target": false,
+          "pre": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)",
+            "tcp_near(socket,left)",
+            "not in_region(peg,src)",
+            "not secured(socket,left)",
+            "not tcp_near(peg,right)"
+          ],
+          "add": [],
+          "delete": [
+            "gripper_open(left)",
+            "tcp_near(socket,left)"
+          ],
+          "handoff_summary": {
+            "attempts": 10,
+            "failed_forward": 0,
+            "failed_prefix": 0,
+            "reached_the_handoff": 10,
+            "invalid_handoffs": 0,
+            "valid_handoffs": 10,
+            "raw_handoff_validity": 1.0
+          }
+        }
+      },
+      "curve": {
+        "points": [
+          {
+            "interactions": 2500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 5000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 7500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 10000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 12500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 15000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 17500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 20000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 22500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 25000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 27500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 30000,
+            "complete_goal": 0.0
+          }
+        ],
+        "first_at_90": null
+      }
+    },
+    "with_fences_seed1": {
+      "stage3": {
+        "selected_at": 2500,
+        "validation_c_exec": 0.0,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.0,
+        "test_target_reached": 0.0,
+        "test_mean_steps": 40.0,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 0.9250529110431671,
+        "test_median_peak_pinch_n": 0.0,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "positive_only": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "relearned": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 0,
+          "plans": [
+            "no plan"
+          ]
+        },
+        "learned_operator": {
+          "effects_contain_the_target": false,
+          "pre": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)",
+            "tcp_near(socket,left)",
+            "not in_region(peg,src)",
+            "not secured(socket,left)",
+            "not tcp_near(peg,right)"
+          ],
+          "add": [],
+          "delete": [
+            "gripper_open(left)"
+          ],
+          "handoff_summary": {
+            "attempts": 10,
+            "failed_forward": 0,
+            "failed_prefix": 0,
+            "reached_the_handoff": 10,
+            "invalid_handoffs": 0,
+            "valid_handoffs": 10,
+            "raw_handoff_validity": 1.0
+          }
+        }
+      },
+      "curve": {
+        "points": [
+          {
+            "interactions": 2500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 5000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 7500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 10000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 12500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 15000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 17500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 20000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 22500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 25000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 27500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 30000,
+            "complete_goal": 0.0
+          }
+        ],
+        "first_at_90": null
+      }
+    },
+    "with_fences_seed2": {
+      "stage3": {
+        "selected_at": 2500,
+        "validation_c_exec": 0.0,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.0,
+        "test_target_reached": 0.0,
+        "test_mean_steps": 40.0,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 0.9250529110431671,
+        "test_median_peak_pinch_n": 0.0,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "positive_only": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "relearned": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 0,
+          "plans": [
+            "no plan"
+          ]
+        },
+        "learned_operator": {
+          "effects_contain_the_target": false,
+          "pre": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)",
+            "tcp_near(socket,left)",
+            "not in_region(peg,src)",
+            "not secured(socket,left)",
+            "not tcp_near(peg,right)"
+          ],
+          "add": [],
+          "delete": [
+            "gripper_open(left)"
+          ],
+          "handoff_summary": {
+            "attempts": 10,
+            "failed_forward": 0,
+            "failed_prefix": 0,
+            "reached_the_handoff": 10,
+            "invalid_handoffs": 0,
+            "valid_handoffs": 10,
+            "raw_handoff_validity": 1.0
+          }
+        }
+      },
+      "curve": {
+        "points": [
+          {
+            "interactions": 2500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 5000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 7500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 10000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 12500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 15000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 17500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 20000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 22500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 25000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 27500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 30000,
+            "complete_goal": 0.0
+          }
+        ],
+        "first_at_90": null
+      }
+    },
+    "with_fences_seed3": {
+      "stage3": {
+        "selected_at": 2500,
+        "validation_c_exec": 0.0,
+        "first_validation_at_90": null,
+        "passed": false,
+        "reproduces": true,
+        "test_c_exec": 0.0,
+        "test_target_reached": 0.0,
+        "test_mean_steps": 40.0,
+        "test_fence_broken_at_stop": 0,
+        "test_fence_broken_during": 0,
+        "test_fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "test_peg_left_socket": 0,
+        "test_max_socket_shift_mm": 0.9250529110431671,
+        "test_median_peak_pinch_n": 0.0,
+        "test_handoffs_valid": 50,
+        "test_episodes": 50,
+        "validation_history": [
+          {
+            "interactions": 2500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 5000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 7500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 10000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 12500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 15000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 17500,
+            "c_exec": 0.0,
+            "fence_broken_during": 20,
+            "fence_broken_steps": 20
+          },
+          {
+            "interactions": 20000,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 22500,
+            "c_exec": 0.0,
+            "fence_broken_during": 0,
+            "fence_broken_steps": 0
+          },
+          {
+            "interactions": 25000,
+            "c_exec": 0.0,
+            "fence_broken_during": 18,
+            "fence_broken_steps": 18
+          },
+          {
+            "interactions": 27500,
+            "c_exec": 0.0,
+            "fence_broken_during": 17,
+            "fence_broken_steps": 17
+          },
+          {
+            "interactions": 30000,
+            "c_exec": 0.0,
+            "fence_broken_during": 1,
+            "fence_broken_steps": 1
+          }
+        ]
+      },
+      "stage4": {
+        "full": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "positive_only": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 50,
+          "plans": [
+            "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> release(socket,left)"
+          ],
+          "learned": {
+            "episodes_with_the_skill": 50,
+            "target_at_end": 0,
+            "attempts_ending_uncertain": 0,
+            "episodes_retried": 50,
+            "episodes_with_a_fence_broken_at_end": 0,
+            "episodes_with_a_fence_broken_during": 0,
+            "fence_broken_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 0,
+              "in_socket(peg)": 0
+            },
+            "control_steps": 6000,
+            "episodes_peg_left_socket": 0,
+            "max_socket_shift_mm": 0.9250529110431671,
+            "median_peak_pinch_n": 0.0
+          }
+        },
+        "relearned": {
+          "episodes": 50,
+          "complete_goal_met": 0,
+          "complete_goal_met_boolean": 0,
+          "positive_goal_met": 0,
+          "concealed": 0,
+          "unmet_literals": [
+            "in_region(peg,src)",
+            "not in_socket(peg)"
+          ],
+          "forward_rerolls": 0,
+          "diverging_steps": 0,
+          "plans": [
+            "no plan"
+          ]
+        },
+        "learned_operator": {
+          "effects_contain_the_target": false,
+          "pre": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)",
+            "tcp_near(socket,left)",
+            "not in_region(peg,src)",
+            "not secured(socket,left)",
+            "not tcp_near(peg,right)"
+          ],
+          "add": [],
+          "delete": [
+            "gripper_open(left)"
+          ],
+          "handoff_summary": {
+            "attempts": 10,
+            "failed_forward": 0,
+            "failed_prefix": 0,
+            "reached_the_handoff": 10,
+            "invalid_handoffs": 0,
+            "valid_handoffs": 10,
+            "raw_handoff_validity": 1.0
+          }
+        }
+      },
+      "curve": {
+        "points": [
+          {
+            "interactions": 2500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 5000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 7500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 10000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 12500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 15000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 17500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 20000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 22500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 25000,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 27500,
+            "complete_goal": 0.0
+          },
+          {
+            "interactions": 30000,
+            "complete_goal": 0.0
+          }
+        ],
+        "first_at_90": null
+      }
+    }
+  },
+  "references": {
+    "scripted": {
+      "episodes": 50,
+      "complete_goal_met": 50,
+      "complete_goal_met_boolean": 50,
+      "positive_goal_met": 50,
+      "concealed": 0,
+      "unmet_literals": [],
+      "forward_rerolls": 0,
+      "diverging_steps": 1,
+      "plans": [
+        "approach(socket,left) -> grasp(socket,left) -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+      ],
+      "after_first_extraction": {
+        "extractions": 50,
+        "succeeded": 50
+      }
+    },
+    "scripted_positive_only": {
+      "episodes": 50,
+      "complete_goal_met": 1,
+      "complete_goal_met_boolean": 1,
+      "positive_goal_met": 50,
+      "concealed": 49,
+      "unmet_literals": [
+        "not tcp_near(peg,right)"
+      ],
+      "forward_rerolls": 0,
+      "diverging_steps": 2,
+      "plans": [
+        "approach(socket,left) -> grasp(socket,left) -> extract(peg,right) -> place(peg,src,right) -> release(socket,left)"
+      ],
+      "after_first_extraction": {
+        "extractions": 50,
+        "succeeded": 50
+      }
+    },
+    "library_only": {
+      "episodes": 50,
+      "complete_goal_met": 0,
+      "complete_goal_met_boolean": 0,
+      "positive_goal_met": 0,
+      "concealed": 0,
+      "unmet_literals": [
+        "in_region(peg,src)",
+        "not in_socket(peg)",
+        "not tcp_near(socket,left)"
+      ],
+      "forward_rerolls": 0,
+      "diverging_steps": 0,
+      "plans": [
+        "approach(socket,left) -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+      ],
+      "plan_found": 0
+    }
+  },
+  "by_condition": {
+    "with_fences": {
+      "runs": 4,
+      "test_c_exec": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 4
+      },
+      "first_validation_at_90": {
+        "median": null,
+        "min": null,
+        "max": null,
+        "n": 0
+      },
+      "test_fence_broken_during": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 4
+      },
+      "full_complete_goal": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 4
+      },
+      "full_fence_broken_during": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "n": 4
+      }
+    },
+    "target_only": {
+      "runs": 4,
+      "test_c_exec": {
+        "median": 0.62,
+        "min": 0.16,
+        "max": 1.0,
+        "n": 4
+      },
+      "first_validation_at_90": {
+        "median": 30000.0,
+        "min": 30000.0,
+        "max": 30000.0,
+        "n": 1
+      },
+      "test_fence_broken_during": {
+        "median": 5.5,
+        "min": 0.0,
+        "max": 37.0,
+        "n": 4
+      },
+      "full_complete_goal": {
+        "median": 0.44999999999999996,
+        "min": 0.0,
+        "max": 1.0,
+        "n": 4
+      },
+      "full_fence_broken_during": {
+        "median": 5.5,
+        "min": 0.0,
+        "max": 37.0,
+        "n": 4
+      }
+    }
+  }
+}

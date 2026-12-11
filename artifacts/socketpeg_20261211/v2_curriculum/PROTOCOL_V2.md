@@ -169,4 +169,14 @@ at the stop.
 
 ## 8. The first attempt, completed
 
-See §8a, written when its runs finished.
+**Completed** before any v2 run started. Its full record is in `../STAGE3_FINDING.md` §5.
+- **With fences:** 0/4 learned. Every selected policy is the do-nothing checkpoint at 2,500, and every
+  Stage 4 condition is 0/50.
+- **Target only:** 3/4 learned a securing skill. Test C_exec 50, 8, 24 and 38 of 50; Stage 4 "full"
+  50, 0, 9 and 36 of 50 (Boolean 50, 1, 46, 37).
+- **Fence-free learning was unstable** across checkpoints and often displaced the socket.
+- **Flagged:** for one fence-free seed, 7 learned grips just above the robust threshold were judged
+  secured, yet extraction pulled the socket away.
+
+**None of this changes v2:** the protocol above was frozen and committed (1d3705b) before these
+results were in.
