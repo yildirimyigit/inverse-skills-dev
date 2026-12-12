@@ -1,0 +1,1543 @@
+{
+  "run": "artifacts/socketpeg_20261211/v2_curriculum/T_training/with_fences_seed2_1797032368",
+  "budget": 60000,
+  "main_runs_at_90_by_60000": {
+    "0": false,
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "selected": {
+    "checkpoint": "ckpt_30000",
+    "timesteps": 30000,
+    "contract_rate_at_stop": 1.0,
+    "reached_rate": 1.0
+  },
+  "checkpoint_sha256": "2fc19e254e2e23bcff16a6505894d58ebdc5f621976f4f300e8c925545909ef9",
+  "reproduces_its_validation_record": true,
+  "test_seeds": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019,
+    4020,
+    4021,
+    4022,
+    4023,
+    4024,
+    4025,
+    4026,
+    4027,
+    4028,
+    4029,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4035,
+    4036,
+    4037,
+    4038,
+    4039,
+    4040,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045,
+    4046,
+    4047,
+    4048,
+    4049
+  ],
+  "test": {
+    "contract_rate_at_stop": 1.0,
+    "reached_rate": 1.0,
+    "contract_rate_at_40": 1.0,
+    "mean_steps": 4.0,
+    "episodes_with_a_fence_broken_at_stop": 0,
+    "episodes_with_a_fence_not_held_at_stop": 0,
+    "median_socket_shift_at_stop_mm": 9.920401964336634,
+    "episodes_with_a_fence_broken_during": 0,
+    "fence_broken_steps": {
+      "in_region(socket,home)": 0,
+      "in_socket(peg)": 0
+    },
+    "fence_not_held_steps": {
+      "in_region(socket,home)": 0,
+      "in_socket(peg)": 0
+    },
+    "episodes_peg_left_socket": 0,
+    "max_socket_shift_mm": 11.85133308172226,
+    "handoffs_valid": 50,
+    "episodes": [
+      {
+        "seed": 4000,
+        "scene": 4000,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.423365980386734,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.423365980386734,
+        "peak_pinch_n": 12.710551261901855,
+        "target_score_at_stop": 0.9488386571199172,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9488386571199172,
+          "in_region(socket,home)": 0.8716164047334339,
+          "in_socket(peg)": 0.9753855941801326
+        }
+      },
+      {
+        "seed": 4001,
+        "scene": 4001,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.488170802593231,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.488170802593231,
+        "peak_pinch_n": 14.555580139160156,
+        "target_score_at_stop": 0.9687517658669854,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9687517658669854,
+          "in_region(socket,home)": 0.9090727873405423,
+          "in_socket(peg)": 0.9657771248540572
+        }
+      },
+      {
+        "seed": 4002,
+        "scene": 4002,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.258644491434097,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.258644491434097,
+        "peak_pinch_n": 13.508560180664062,
+        "target_score_at_stop": 0.9773985192676842,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9773985192676842,
+          "in_region(socket,home)": 0.9127967073754091,
+          "in_socket(peg)": 0.9707747227084256
+        }
+      },
+      {
+        "seed": 4003,
+        "scene": 4003,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.79046693444252,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.79046693444252,
+        "peak_pinch_n": 12.84127426147461,
+        "target_score_at_stop": 0.9809352060110712,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9809352060110712,
+          "in_region(socket,home)": 0.9039501261729701,
+          "in_socket(peg)": 0.9593091390252538
+        }
+      },
+      {
+        "seed": 4004,
+        "scene": 4004,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.080581694841385,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.080581694841385,
+        "peak_pinch_n": 11.067819595336914,
+        "target_score_at_stop": 0.9690843482338038,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9690843482338038,
+          "in_region(socket,home)": 0.8561757572170317,
+          "in_socket(peg)": 0.9689712584810639
+        }
+      },
+      {
+        "seed": 4005,
+        "scene": 4005,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.89656150341034,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.89656150341034,
+        "peak_pinch_n": 13.052821159362793,
+        "target_score_at_stop": 0.9501244227964027,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9501244227964027,
+          "in_region(socket,home)": 0.8829520999789324,
+          "in_socket(peg)": 0.9491959939301118
+        }
+      },
+      {
+        "seed": 4006,
+        "scene": 4006,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.152067825198174,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.152067825198174,
+        "peak_pinch_n": 13.050557136535645,
+        "target_score_at_stop": 0.9756149588543621,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9756149588543621,
+          "in_region(socket,home)": 0.8974849224543278,
+          "in_socket(peg)": 0.9530613892801307
+        }
+      },
+      {
+        "seed": 4007,
+        "scene": 4007,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.573139414191246,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.573139414191246,
+        "peak_pinch_n": 13.254279136657715,
+        "target_score_at_stop": 0.9480530546136865,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9480530546136865,
+          "in_region(socket,home)": 0.8682269612377025,
+          "in_socket(peg)": 0.9472093292793846
+        }
+      },
+      {
+        "seed": 4008,
+        "scene": 4008,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 7.576987147331238,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 7.576987147331238,
+        "peak_pinch_n": 15.013916015625,
+        "target_score_at_stop": 0.9702775527008596,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9702775527008596,
+          "in_region(socket,home)": 0.9230553288726814,
+          "in_socket(peg)": 0.9578811421943078
+        }
+      },
+      {
+        "seed": 4009,
+        "scene": 4009,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.467026382684708,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.467026382684708,
+        "peak_pinch_n": 12.703409194946289,
+        "target_score_at_stop": 0.9595119186399452,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9595119186399452,
+          "in_region(socket,home)": 0.8706360991875033,
+          "in_socket(peg)": 0.9463840505063936
+        }
+      },
+      {
+        "seed": 4010,
+        "scene": 4010,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.027831256389618,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.027831256389618,
+        "peak_pinch_n": 12.660741806030273,
+        "target_score_at_stop": 0.979446204448766,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.979446204448766,
+          "in_region(socket,home)": 0.8997485448806798,
+          "in_socket(peg)": 0.9573432675360347
+        }
+      },
+      {
+        "seed": 4011,
+        "scene": 4011,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.408723890781403,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.408723890781403,
+        "peak_pinch_n": 10.648750305175781,
+        "target_score_at_stop": 0.9667670058674382,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9667670058674382,
+          "in_region(socket,home)": 0.8479039613677741,
+          "in_socket(peg)": 0.9649960383278009
+        }
+      },
+      {
+        "seed": 4012,
+        "scene": 4012,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.187651634216309,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.187651634216309,
+        "peak_pinch_n": 14.12956714630127,
+        "target_score_at_stop": 0.9779731814976688,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9779731814976688,
+          "in_region(socket,home)": 0.9139202933843786,
+          "in_socket(peg)": 0.9596277628324923
+        }
+      },
+      {
+        "seed": 4013,
+        "scene": 4013,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.448762983083725,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.448762983083725,
+        "peak_pinch_n": 12.329124450683594,
+        "target_score_at_stop": 0.9795153884731482,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9795153884731482,
+          "in_region(socket,home)": 0.8918951897299666,
+          "in_socket(peg)": 0.9839137545521371
+        }
+      },
+      {
+        "seed": 4014,
+        "scene": 4014,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.863378316164017,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.863378316164017,
+        "peak_pinch_n": 13.005149841308594,
+        "target_score_at_stop": 0.9762190836998832,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9762190836998832,
+          "in_region(socket,home)": 0.9026765508584713,
+          "in_socket(peg)": 0.9534881270062974
+        }
+      },
+      {
+        "seed": 4015,
+        "scene": 4015,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.995622724294662,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.995622724294662,
+        "peak_pinch_n": 11.38625717163086,
+        "target_score_at_stop": 0.9682020651199443,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9682020651199443,
+          "in_region(socket,home)": 0.8582554702660905,
+          "in_socket(peg)": 0.948326022284776
+        }
+      },
+      {
+        "seed": 4016,
+        "scene": 4016,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.726368054747581,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.726368054747581,
+        "peak_pinch_n": 11.521629333496094,
+        "target_score_at_stop": 0.9670817066251306,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9670817066251306,
+          "in_region(socket,home)": 0.8646810807656063,
+          "in_socket(peg)": 0.9471291121148115
+        }
+      },
+      {
+        "seed": 4017,
+        "scene": 4017,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.855368942022324,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.855368942022324,
+        "peak_pinch_n": 13.317331314086914,
+        "target_score_at_stop": 0.9790076856590384,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9790076856590384,
+          "in_region(socket,home)": 0.9028171873718658,
+          "in_socket(peg)": 0.9532204907735431
+        }
+      },
+      {
+        "seed": 4018,
+        "scene": 4018,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.038756765425205,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.038756765425205,
+        "peak_pinch_n": 12.926972389221191,
+        "target_score_at_stop": 0.9562507547715613,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9562507547715613,
+          "in_region(socket,home)": 0.8799808304007297,
+          "in_socket(peg)": 0.9498783052930501
+        }
+      },
+      {
+        "seed": 4019,
+        "scene": 4019,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.573981631547213,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.573981631547213,
+        "peak_pinch_n": 11.852022171020508,
+        "target_score_at_stop": 0.9462980704775552,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9462980704775552,
+          "in_region(socket,home)": 0.889456714375769,
+          "in_socket(peg)": 0.949103420030931
+        }
+      },
+      {
+        "seed": 4020,
+        "scene": 4020,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.075369849801064,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.075369849801064,
+        "peak_pinch_n": 11.47579574584961,
+        "target_score_at_stop": 0.9689253704569026,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9689253704569026,
+          "in_region(socket,home)": 0.8792053009693299,
+          "in_socket(peg)": 0.9454727211252598
+        }
+      },
+      {
+        "seed": 4021,
+        "scene": 4021,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.449357330799103,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.449357330799103,
+        "peak_pinch_n": 12.253316879272461,
+        "target_score_at_stop": 0.961034778987166,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.961034778987166,
+          "in_region(socket,home)": 0.8710335872726804,
+          "in_socket(peg)": 0.9720017068434592
+        }
+      },
+      {
+        "seed": 4022,
+        "scene": 4022,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.010542511940002,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.010542511940002,
+        "peak_pinch_n": 11.100021362304688,
+        "target_score_at_stop": 0.9699287882249523,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9699287882249523,
+          "in_region(socket,home)": 0.8578920746197727,
+          "in_socket(peg)": 0.9697637907573902
+        }
+      },
+      {
+        "seed": 4023,
+        "scene": 4023,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.665403842926025,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.665403842926025,
+        "peak_pinch_n": 11.57475757598877,
+        "target_score_at_stop": 0.9553527781726898,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9553527781726898,
+          "in_region(socket,home)": 0.841164642365976,
+          "in_socket(peg)": 0.953253296242573
+        }
+      },
+      {
+        "seed": 4024,
+        "scene": 4024,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.037245228886604,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.037245228886604,
+        "peak_pinch_n": 12.676473617553711,
+        "target_score_at_stop": 0.9593417724658297,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9593417724658297,
+          "in_region(socket,home)": 0.8800127547891685,
+          "in_socket(peg)": 0.9694568826815709
+        }
+      },
+      {
+        "seed": 4025,
+        "scene": 4025,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.315889656543732,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.315889656543732,
+        "peak_pinch_n": 13.323578834533691,
+        "target_score_at_stop": 0.9409792460621036,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9409792460621036,
+          "in_region(socket,home)": 0.8502829591202443,
+          "in_socket(peg)": 0.9378494648445127
+        }
+      },
+      {
+        "seed": 4026,
+        "scene": 14026,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.866411797702312,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.866411797702312,
+        "peak_pinch_n": 12.942442893981934,
+        "target_score_at_stop": 0.9616423045278248,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9616423045278248,
+          "in_region(socket,home)": 0.8835738428621928,
+          "in_socket(peg)": 0.9760803618246515
+        }
+      },
+      {
+        "seed": 4027,
+        "scene": 4027,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.377001017332077,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.377001017332077,
+        "peak_pinch_n": 12.8516263961792,
+        "target_score_at_stop": 0.9509001993940881,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9509001993940881,
+          "in_region(socket,home)": 0.8726504933016082,
+          "in_socket(peg)": 0.9494924095669336
+        }
+      },
+      {
+        "seed": 4028,
+        "scene": 4028,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.788988158106804,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.788988158106804,
+        "peak_pinch_n": 7.876192569732666,
+        "target_score_at_stop": 0.9185890103318686,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9185890103318686,
+          "in_region(socket,home)": 0.8851573371036403,
+          "in_socket(peg)": 0.948993680033926
+        }
+      },
+      {
+        "seed": 4029,
+        "scene": 4029,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.044443421065807,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.044443421065807,
+        "peak_pinch_n": 9.070297241210938,
+        "target_score_at_stop": 0.9503911819353794,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9503911819353794,
+          "in_region(socket,home)": 0.8798606597438786,
+          "in_socket(peg)": 0.9475185966237036
+        }
+      },
+      {
+        "seed": 4030,
+        "scene": 4030,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.63104921579361,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.63104921579361,
+        "peak_pinch_n": 11.383124351501465,
+        "target_score_at_stop": 0.9647903842855508,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9647903842855508,
+          "in_region(socket,home)": 0.8420804934823718,
+          "in_socket(peg)": 0.9648258307405748
+        }
+      },
+      {
+        "seed": 4031,
+        "scene": 4031,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.901192970573902,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.901192970573902,
+        "peak_pinch_n": 12.802169799804688,
+        "target_score_at_stop": 0.9606984417728149,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9606984417728149,
+          "in_region(socket,home)": 0.8828563357299899,
+          "in_socket(peg)": 0.9443156726146404
+        }
+      },
+      {
+        "seed": 4032,
+        "scene": 4032,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.05136051774025,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.05136051774025,
+        "peak_pinch_n": 11.199131965637207,
+        "target_score_at_stop": 0.9681202723877569,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9681202723877569,
+          "in_region(socket,home)": 0.8568939125904447,
+          "in_socket(peg)": 0.9498209865918155
+        }
+      },
+      {
+        "seed": 4033,
+        "scene": 4033,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.213743567466736,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.213743567466736,
+        "peak_pinch_n": 14.776025772094727,
+        "target_score_at_stop": 0.9708620152729712,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9708620152729712,
+          "in_region(socket,home)": 0.9135088752270195,
+          "in_socket(peg)": 0.9716301250692703
+        }
+      },
+      {
+        "seed": 4034,
+        "scene": 4034,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.703982785344124,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.703982785344124,
+        "peak_pinch_n": 11.602913856506348,
+        "target_score_at_stop": 0.9698733912436422,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9698733912436422,
+          "in_region(socket,home)": 0.8652040758187893,
+          "in_socket(peg)": 0.9465205856380614
+        }
+      },
+      {
+        "seed": 4035,
+        "scene": 4035,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.621492121368647,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.621492121368647,
+        "peak_pinch_n": 12.931044578552246,
+        "target_score_at_stop": 0.9623293561605681,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9623293561605681,
+          "in_region(socket,home)": 0.888518971947888,
+          "in_socket(peg)": 0.9513008909297745
+        }
+      },
+      {
+        "seed": 4036,
+        "scene": 4036,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.85133308172226,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.85133308172226,
+        "peak_pinch_n": 11.35349178314209,
+        "target_score_at_stop": 0.9522138204745547,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9522138204745547,
+          "in_region(socket,home)": 0.8361331117369152,
+          "in_socket(peg)": 0.9646434130504943
+        }
+      },
+      {
+        "seed": 4037,
+        "scene": 4037,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.219087660312653,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.219087660312653,
+        "peak_pinch_n": 12.757676124572754,
+        "target_score_at_stop": 0.9770196708981442,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9770196708981442,
+          "in_region(socket,home)": 0.8962450935069253,
+          "in_socket(peg)": 0.9520487887194775
+        }
+      },
+      {
+        "seed": 4038,
+        "scene": 4038,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.790045442059636,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.790045442059636,
+        "peak_pinch_n": 7.271981716156006,
+        "target_score_at_stop": 0.9216478014125179,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9216478014125179,
+          "in_region(socket,home)": 0.8851358399611782,
+          "in_socket(peg)": 0.9511092032494488
+        }
+      },
+      {
+        "seed": 4039,
+        "scene": 4039,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.902825579047203,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.902825579047203,
+        "peak_pinch_n": 13.684557914733887,
+        "target_score_at_stop": 0.9578581349762381,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9578581349762381,
+          "in_region(socket,home)": 0.8828225622995075,
+          "in_socket(peg)": 0.9879000536793634
+        }
+      },
+      {
+        "seed": 4040,
+        "scene": 4040,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 7.6628923416137695,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 7.6628923416137695,
+        "peak_pinch_n": 15.086359024047852,
+        "target_score_at_stop": 0.9683392046144719,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9683392046144719,
+          "in_region(socket,home)": 0.9218261554792193,
+          "in_socket(peg)": 0.9608359794255718
+        }
+      },
+      {
+        "seed": 4041,
+        "scene": 4041,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.09484550356865,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.09484550356865,
+        "peak_pinch_n": 12.873457908630371,
+        "target_score_at_stop": 0.9780764248749786,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9780764248749786,
+          "in_region(socket,home)": 0.8985330992238906,
+          "in_socket(peg)": 0.956935446705204
+        }
+      },
+      {
+        "seed": 4042,
+        "scene": 4042,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.33792069554329,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.33792069554329,
+        "peak_pinch_n": 12.178681373596191,
+        "target_score_at_stop": 0.9778486987818695,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9778486987818695,
+          "in_region(socket,home)": 0.8940141360465017,
+          "in_socket(peg)": 0.9501942831940171
+        }
+      },
+      {
+        "seed": 4043,
+        "scene": 4043,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.874631185084581,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.874631185084581,
+        "peak_pinch_n": 11.663525581359863,
+        "target_score_at_stop": 0.9583334788260283,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9583334788260283,
+          "in_region(socket,home)": 0.8834046287066903,
+          "in_socket(peg)": 0.9515086425099804
+        }
+      },
+      {
+        "seed": 4044,
+        "scene": 4044,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 9.937978349626064,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 9.937978349626064,
+        "peak_pinch_n": 12.600997924804688,
+        "target_score_at_stop": 0.9676021810198565,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9676021810198565,
+          "in_region(socket,home)": 0.8820933136348605,
+          "in_socket(peg)": 0.9460044366456206
+        }
+      },
+      {
+        "seed": 4045,
+        "scene": 4045,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 11.35697215795517,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 11.35697215795517,
+        "peak_pinch_n": 11.626053810119629,
+        "target_score_at_stop": 0.9588590240309365,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9588590240309365,
+          "in_region(socket,home)": 0.8492339702523094,
+          "in_socket(peg)": 0.944352352822815
+        }
+      },
+      {
+        "seed": 4046,
+        "scene": 4046,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.316031810361892,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.316031810361892,
+        "peak_pinch_n": 11.350252151489258,
+        "target_score_at_stop": 0.9741708908261233,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9741708908261233,
+          "in_region(socket,home)": 0.8739994680146146,
+          "in_socket(peg)": 0.9479248464694243
+        }
+      },
+      {
+        "seed": 4047,
+        "scene": 4047,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.073825716972351,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.073825716972351,
+        "peak_pinch_n": 13.573229789733887,
+        "target_score_at_stop": 0.9512094423009898,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9512094423009898,
+          "in_region(socket,home)": 0.8792380955412157,
+          "in_socket(peg)": 0.9466959526748675
+        }
+      },
+      {
+        "seed": 4048,
+        "scene": 4048,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 10.25444082915783,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 10.25444082915783,
+        "peak_pinch_n": 12.925697326660156,
+        "target_score_at_stop": 0.9621484994786031,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9621484994786031,
+          "in_region(socket,home)": 0.8753497640725587,
+          "in_socket(peg)": 0.947686265690866
+        }
+      },
+      {
+        "seed": 4049,
+        "scene": 4049,
+        "handoff_valid": true,
+        "stop_step": 4,
+        "steps_executed": 4,
+        "contract_at_stop": true,
+        "contract_at_40": true,
+        "fences_broken_at_stop": [],
+        "fences_not_held_at_stop": [],
+        "socket_shift_at_stop_mm": 8.036382496356964,
+        "fence_broken_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "fence_not_held_steps": {
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0
+        },
+        "peg_left_socket": false,
+        "max_socket_shift_mm": 8.036382496356964,
+        "peak_pinch_n": 13.603200912475586,
+        "target_score_at_stop": 0.9782810057000897,
+        "scores_at_stop": {
+          "secured(socket,left)": 0.9782810057000897,
+          "in_region(socket,home)": 0.9162707484610142,
+          "in_socket(peg)": 0.9717368030201945
+        }
+      }
+    ]
+  }
+}

@@ -13,6 +13,7 @@ Run: python artifacts/socketpeg_20261211/v2_curriculum/summarize_v2.py
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -82,7 +83,9 @@ def stage4(record: dict | None) -> dict | None:
 
 
 def main() -> None:
-    out = HERE / "results_v2.json"
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=HERE / "results_v2.json")
+    out = ap.parse_args().out
     if out.exists():
         raise SystemExit(f"{out} exists; results are never overwritten")
     runs = {}

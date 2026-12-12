@@ -1,0 +1,5887 @@
+{
+  "mode": "policy",
+  "inputs": {
+    "spec": "artifacts/socket/hole_spec.json",
+    "spec_sha256": "53a5f84f419726b0cbb3620fa1a7a781120713f1d43bece3356849790808c472",
+    "operator": "artifacts/socket/stage1_operator.json",
+    "plan": "artifacts/socket/stage2_plan.json",
+    "run": "artifacts/socketpeg_20261211/v2_curriculum/T_training/target_only_seed2_1797032376",
+    "checkpoint": "ckpt_5000",
+    "checkpoint_sha256": "7fd7ce5b722ea2b7757036c97c1fb26cace1f668c0adc2f509f59118a9891688"
+  },
+  "start": [
+    "gripper_open(left)",
+    "gripper_open(right)",
+    "in_region(socket,home)",
+    "in_socket(peg)"
+  ],
+  "goal": [
+    "gripper_open(left)",
+    "gripper_open(right)",
+    "in_region(peg,src)",
+    "in_region(socket,home)",
+    "not in_socket(peg)",
+    "not secured(socket,left)",
+    "not tcp_near(peg,right)",
+    "not tcp_near(socket,left)"
+  ],
+  "target": "secured(socket,left)",
+  "fences": [
+    "in_region(socket,home)",
+    "in_socket(peg)"
+  ],
+  "conditions": {
+    "full": {
+      "summary": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 0,
+        "concealed": 0,
+        "unmet_literals": [
+          "gripper_open(left)",
+          "in_region(peg,src)",
+          "in_region(socket,home)",
+          "not in_socket(peg)",
+          "not tcp_near(socket,left)"
+        ],
+        "forward_rerolls": 1,
+        "diverging_steps": 50,
+        "plans": [
+          "approach(socket,left) -> HOLE[secured(socket,left)] -> extract(peg,right) -> place(peg,src,right) -> retreat(right) -> release(socket,left)"
+        ],
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 0,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 50,
+          "episodes_with_a_fence_broken_at_end": 50,
+          "episodes_with_a_fence_broken_during": 50,
+          "fence_broken_steps": {
+            "in_region(socket,home)": 5772,
+            "in_socket(peg)": 375
+          },
+          "fence_not_held_steps": {
+            "in_region(socket,home)": 5850,
+            "in_socket(peg)": 1353
+          },
+          "control_steps": 6000,
+          "episodes_peg_left_socket": 24,
+          "max_socket_shift_mm": 460.6604240834713,
+          "median_peak_pinch_n": 35.32515525817871
+        }
+      },
+      "rows": [
+        {
+          "seed": 4000,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.04",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.8251860198799355,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 2.220446049250313e-15,
+            "secured(socket,left)": 0.03821362807401102,
+            "tcp_near(socket,left)": 0.9999162172744261,
+            "tcp_near(peg,right)": 1.1102230246251565e-16,
+            "gripper_open(left)": 0.0001862213288041925,
+            "gripper_open(right)": 0.993285214416507
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.047939811207026395,
+              0.04519670513010582,
+              0.03821362807401102
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 188.68836015462875,
+            "peak_pinch_n": 34.69464111328125
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4001,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9657892464476446,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.971913735689725e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 1.0351552948151266e-11,
+            "gripper_open(left)": 0.9924709905062566,
+            "gripper_open(right)": 0.9932848665557399
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 94.4182239472866,
+            "peak_pinch_n": 15.576364517211914
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4002,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.8507046870608868,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 4.650880425227655e-08,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 6.106226635438361e-16,
+            "gripper_open(right)": 0.9932851895699029
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.02354542507398172,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 14
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 267.6737681031227,
+            "peak_pinch_n": 35.03495407104492
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4003,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9589792854958461,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 6.444711986297591e-10,
+            "secured(socket,left)": 4.721304492583123e-06,
+            "tcp_near(socket,left)": 0.9923721309635191,
+            "tcp_near(peg,right)": 5.10702591327572e-15,
+            "gripper_open(left)": 7.226410721483667e-07,
+            "gripper_open(right)": 0.9932859597721679
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              4.721307409583098e-06,
+              4.7213056594275216e-06,
+              4.721304492583123e-06
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 125.81297010183334,
+            "peak_pinch_n": 0.9155269265174866
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4004,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.056560338969906365,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0006048819216656898,
+            "tcp_near(socket,left)": 0.9993215790135808,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001768726672415344,
+            "gripper_open(right)": 0.9932834003744055
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04431509850597298,
+              0.025334187560529298,
+              0.0006048819216656898
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 9
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 37
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 276.9691050052643,
+            "peak_pinch_n": 37.247623443603516
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4005,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.045566944130717324,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0006086112039996872,
+            "tcp_near(socket,left)": 0.9993236605823917,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001698825096088652,
+            "gripper_open(right)": 0.993283325814318
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04273088833491878,
+              0.03129247092978782,
+              0.0006086112039996872
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 11
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 38
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 217.2076255083084,
+            "peak_pinch_n": 36.075374603271484
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4006,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.10760940963981663,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.000760067893653682,
+            "tcp_near(socket,left)": 0.9993947894686304,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00012943333375842192,
+            "gripper_open(right)": 0.9932836737543597
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.024298624839663496,
+              0.015835422693371903,
+              0.000760067893653682
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 6
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 35
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 246.58432975411415,
+            "peak_pinch_n": 36.041744232177734
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4007,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9173220201830634,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 2.3261451320699678e-08,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 7.507272581364077e-12,
+            "gripper_open(left)": 0.9932731281983567,
+            "gripper_open(right)": 0.993284344731028
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 107.88236372172832,
+            "peak_pinch_n": 24.51285743713379
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4008,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.7926698141116302,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.9858251094706565,
+            "gripper_open(right)": 0.9932859100843473
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0002370562634011475,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 71
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 241.99862778186798,
+            "peak_pinch_n": 34.4492301940918
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4009,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.1265659383209875,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 4.440892098500626e-16,
+            "secured(socket,left)": 0.003960051634003647,
+            "tcp_near(socket,left)": 0.9997351904564242,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00017680778877060543,
+            "gripper_open(right)": 0.9932837731625119
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04398461678600729,
+              0.03667029928672261,
+              0.003960051634003647
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 5
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 34
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 197.3487325012684,
+            "peak_pinch_n": 35.36252975463867
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4010,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.01",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.5356665728334046,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.007545566394963843,
+            "tcp_near(socket,left)": 0.9998084920153845,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00012338820760188218,
+            "gripper_open(right)": 0.9932850653355128
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.027030232818936906,
+              0.007762140649193228,
+              0.007545566394963843
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 48
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 407.5789861381054,
+            "peak_pinch_n": 35.502906799316406
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4011,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9568730199005647,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 4.844640142942502e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 4.0599912320971043e-11,
+            "gripper_open(left)": 0.9932771344604174,
+            "gripper_open(right)": 0.9932854131860521
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 92.70113706588745,
+            "peak_pinch_n": 23.158042907714844
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4012,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.0502180662704379,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0007746573872500218,
+            "tcp_near(socket,left)": 0.9994005166087907,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00012418888966980735,
+            "gripper_open(right)": 0.9932865063140909
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.017486454931140094,
+              0.0018753767244429898,
+              0.0007746573872500218
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 17
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 66
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 412.70455718040466,
+            "peak_pinch_n": 36.59689712524414
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4013,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "tcp_near(socket,left)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.012516922390055085,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 4.03633904078049e-10,
+            "tcp_near(socket,left)": 0.5460549822095164,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 6.106226635438361e-16,
+            "gripper_open(right)": 0.9932830524202971
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.02750783980234689,
+              0.0005212788921375444,
+              4.03633904078049e-10
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 32
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 60
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 460.6604240834713,
+            "peak_pinch_n": 35.643192291259766
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4014,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9689669394524552,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.2377611821434709e-05,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 2.6744088055252746e-09,
+            "tcp_near(peg,right)": 4.960809540932587e-12,
+            "gripper_open(left)": 8.913636689311666e-07,
+            "gripper_open(right)": 0.9932840465273954
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 76.4980441890657,
+            "peak_pinch_n": 1.695066213607788
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4015,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.04",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.6611273002828308,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.6653345369377348e-16,
+            "secured(socket,left)": 0.03599454462341156,
+            "tcp_near(socket,left)": 0.9999135739693867,
+            "tcp_near(peg,right)": 5.551115123125783e-17,
+            "gripper_open(left)": 0.00017787056671286772,
+            "gripper_open(right)": 0.9932844441293164
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.049411563293610405,
+              0.045409394808352155,
+              0.03599454462341156
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 19
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 202.17279344797134,
+            "peak_pinch_n": 35.81281661987305
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4016,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.03",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.6898407311623768,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.1102230246251565e-16,
+            "secured(socket,left)": 0.034369416224578064,
+            "tcp_near(socket,left)": 0.9999114799435886,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001749604122162074,
+            "gripper_open(right)": 0.9932840216764991
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04769397096600392,
+              0.04377721703496468,
+              0.034369416224578064
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 17
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 203.20546813309193,
+            "peak_pinch_n": 35.18918228149414
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4017,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.029116906468110826,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0004713405148522587,
+            "tcp_near(socket,left)": 0.9992314766893211,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001307513493251644,
+            "gripper_open(right)": 0.9932855125686332
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.02631700317585889,
+              0.004223331208896175,
+              0.0004713405148522587
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 22
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 65
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 408.4593430161476,
+            "peak_pinch_n": 36.71196365356445
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4018,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9521294869432466,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 2.6160770272287692e-08,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 8.505918192014406e-12,
+            "gripper_open(left)": 0.9932673012043234,
+            "gripper_open(right)": 0.9932828287260589
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 107.29503910988569,
+            "peak_pinch_n": 23.941144943237305
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4019,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.1210017292839467,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.001250850419363736,
+            "tcp_near(socket,left)": 0.9995282832379955,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00013442096222815447,
+            "gripper_open(right)": 0.9932811383526445
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.02964431762478681,
+              0.020777349305328097,
+              0.001250850419363736
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 6
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 36
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 254.43310476839542,
+            "peak_pinch_n": 36.59925842285156
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4020,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.061620220821348215,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.00054536693837276,
+            "tcp_near(socket,left)": 0.999285524345497,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001393804609906013,
+            "gripper_open(right)": 0.993280591376675
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.03155516312255369,
+              0.020889178918811535,
+              0.00054536693837276
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 11
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 36
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 242.61083267629147,
+            "peak_pinch_n": 35.36793899536133
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4021,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9622033815667208,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.0216945262617756e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 4.0475511831061795e-11,
+            "gripper_open(left)": 0.9932754924285054,
+            "gripper_open(right)": 0.9932836737543597
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 95.35995498299599,
+            "peak_pinch_n": 22.850643157958984
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4022,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9665271527604555,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.463440464424039e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 3.557160122014125e-11,
+            "gripper_open(left)": 0.9932752187177948,
+            "gripper_open(right)": 0.9932841707805073
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 94.37918290495872,
+            "peak_pinch_n": 22.851110458374023
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4023,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.05",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.6526336043127893,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 2.220446049250313e-16,
+            "secured(socket,left)": 0.04774002033387026,
+            "tcp_near(socket,left)": 0.9999254127197097,
+            "tcp_near(peg,right)": 1.1102230246251565e-16,
+            "gripper_open(left)": 0.00019964572673586423,
+            "gripper_open(right)": 0.9932859846159414
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.062471646277701354,
+              0.058283874336469366,
+              0.04774002033387026
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 20
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 200.15502721071243,
+            "peak_pinch_n": 34.990440368652344
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4024,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9713934754393916,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.0425561836633364e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 3.92504917456904e-11,
+            "gripper_open(left)": 0.9932732775425773,
+            "gripper_open(right)": 0.9932832761071363
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 95.0270015746355,
+            "peak_pinch_n": 22.825759887695312
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4025,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.03",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.4389847400938461,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.486033518460772e-13,
+            "secured(socket,left)": 0.02901920726041579,
+            "tcp_near(socket,left)": 0.9999033990736295,
+            "tcp_near(peg,right)": 2.220446049250313e-16,
+            "gripper_open(left)": 0.00022645158067530202,
+            "gripper_open(right)": 0.9932867547276294
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.06395401180655369,
+              0.06098156834544344,
+              0.02901920726041579
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 23
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 167.77203977108002,
+            "peak_pinch_n": 33.379486083984375
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4026,
+          "forward_rerolls": 1,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.28777910939628487,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.885780586188048e-16,
+            "secured(socket,left)": 0.003115685689754344,
+            "tcp_near(socket,left)": 0.9997013403616055,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00016656861593272732,
+            "gripper_open(right)": 0.993282580168227
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04141377415295677,
+              0.03219350013950972,
+              0.003115685689754344
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 20
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 197.09867145866156,
+            "peak_pinch_n": 34.32416915893555
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4027,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.10300105579304236,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0032508844164041983,
+            "tcp_near(socket,left)": 0.9997076346684654,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00017557078033986206,
+            "gripper_open(right)": 0.9932833755211343
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04620998425065859,
+              0.037883849552066196,
+              0.0032508844164041983
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 7
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 37
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 215.92524275183678,
+            "peak_pinch_n": 36.13424301147461
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4028,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.1408543527848028,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0010291873707583554,
+            "tcp_near(socket,left)": 0.9994799274267843,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00013298618604506984,
+            "gripper_open(right)": 0.9932817350032651
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.027585355542941115,
+              0.01709100610132913,
+              0.0010291873707583554
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 4
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 34
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 239.19188976287842,
+            "peak_pinch_n": 35.3856086730957
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4029,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.0022425782584437615,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 4.44539127730792e-09,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.9904762555272297,
+            "gripper_open(right)": 0.9932812129368502
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 95
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 97
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 121.84003926813602,
+            "peak_pinch_n": 15.565704345703125
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4030,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.05",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.7579551292255327,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.4432899320127035e-15,
+            "secured(socket,left)": 0.04550333652421501,
+            "tcp_near(socket,left)": 0.9999235120421941,
+            "tcp_near(peg,right)": 2.220446049250313e-16,
+            "gripper_open(left)": 0.0001940924583850312,
+            "gripper_open(right)": 0.9932861833628414
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0567309702432261,
+              0.05340817556535882,
+              0.04550333652421501
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 7
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 190.77788293361664,
+            "peak_pinch_n": 34.87017822265625
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4031,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.04406047790139189,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0006110898747841431,
+            "tcp_near(socket,left)": 0.9993250335521087,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001583717784945926,
+            "gripper_open(right)": 0.9932822570293884
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.03814031125313794,
+              0.02725890835216438,
+              0.0006110898747841431
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 11
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 37
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 224.36277195811272,
+            "peak_pinch_n": 36.137657165527344
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4032,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.04",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.6994547053404001,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.885780586188048e-16,
+            "secured(socket,left)": 0.03601898537835252,
+            "tcp_near(socket,left)": 0.9999136043892418,
+            "tcp_near(peg,right)": 5.551115123125783e-17,
+            "gripper_open(left)": 0.0001829781881874104,
+            "gripper_open(right)": 0.9932847174670747
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0495267212213385,
+              0.04593787052167991,
+              0.03601898537835252
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 15
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 197.2087137401104,
+            "peak_pinch_n": 36.075721740722656
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4033,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.02983622489042842,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.00025503502884716145,
+            "tcp_near(socket,left)": 0.9989553964632136,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00012638663836406216,
+            "gripper_open(right)": 0.9932859597721679
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.02309894239717264,
+              0.006323460058234809,
+              0.00025503502884716145
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 17
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 43
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 406.2873125076294,
+            "peak_pinch_n": 35.38184356689453
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4034,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.14859962235837243,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 3.3306690738754696e-16,
+            "secured(socket,left)": 0.0035848394771312297,
+            "tcp_near(socket,left)": 0.9997216282923735,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00016612592001102877,
+            "gripper_open(right)": 0.993283325814318
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04080000902472164,
+              0.03378327283442134,
+              0.0035848394771312297
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 3
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 32
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 197.76569865643978,
+            "peak_pinch_n": 35.28778076171875
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4035,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9623571585921586,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 8.189024008342649e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 1.6586454432143682e-11,
+            "gripper_open(left)": 0.9931868588860739,
+            "gripper_open(right)": 0.9932815112654497
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 90.09061940014362,
+            "peak_pinch_n": 15.945556640625
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4036,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.05",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "in_socket(peg)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.7374003110705807,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 6.106226635438361e-16,
+            "secured(socket,left)": 0.0497859193839848,
+            "tcp_near(socket,left)": 0.9999270397225697,
+            "tcp_near(peg,right)": 1.6653345369377348e-16,
+            "gripper_open(left)": 0.0001972296670052498,
+            "gripper_open(right)": 0.9932862578914223
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.06146084598735485,
+              0.057973395931334326,
+              0.0497859193839848
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 10
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 194.93000954389572,
+            "peak_pinch_n": 36.47658920288086
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4037,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [
+                "tcp_near(socket,left)"
+              ],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9701392680327032,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 2.4474949844588423e-10,
+            "secured(socket,left)": 2.7379308820130177e-09,
+            "tcp_near(socket,left)": 0.7580408426619019,
+            "tcp_near(peg,right)": 3.3861802251067274e-15,
+            "gripper_open(left)": 2.8085510690611937e-05,
+            "gripper_open(right)": 0.9932838228660401
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              2.7498673338399726e-09,
+              2.7379324918364034e-09,
+              2.7379308820130177e-09
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 130.6539447978139,
+            "peak_pinch_n": 0.7317135334014893
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4038,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.047981431984089995,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0002997184697379196,
+            "tcp_near(socket,left)": 0.999036348187605,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00013760132799539582,
+            "gripper_open(right)": 0.9932809891817662
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.03123723518734911,
+              0.02008238674513868,
+              0.0002997184697379196
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 12
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 37
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 248.81648551672697,
+            "peak_pinch_n": 35.8806266784668
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4039,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9863777045205604,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 5.174889697867613e-07,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 4.8081316705861354e-11,
+            "gripper_open(left)": 0.9932741486515657,
+            "gripper_open(right)": 0.993283748310611
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 92.37140044569969,
+            "peak_pinch_n": 22.935279846191406
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4040,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.09604553351268053,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0007069383085736014,
+            "tcp_near(socket,left)": 0.9993724566198092,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001296277717142691,
+            "gripper_open(right)": 0.9932855125686332
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.024435935596638814,
+              0.00529624975340659,
+              0.0007069383085736014
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 8
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 49
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 406.3607230782509,
+            "peak_pinch_n": 35.76719284057617
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4041,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.026965743734012393,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.00040779098151083604,
+            "tcp_near(socket,left)": 0.9991737825715266,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00013259370899931788,
+            "gripper_open(right)": 0.9932847174670747
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.027016816348138184,
+              0.004273931414234544,
+              0.00040779098151083604
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 22
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 63
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 417.55007952451706,
+            "peak_pinch_n": 35.60053634643555
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4042,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.02419417003520119,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.00036197396553061534,
+            "tcp_near(socket,left)": 0.9991230750944786,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.000134042224198494,
+            "gripper_open(right)": 0.9932832512534084
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.027526556124048918,
+              0.00244002878589733,
+              0.00036197396553061534
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 25
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 65
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 419.5968396961689,
+            "peak_pinch_n": 35.516876220703125
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4043,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.06600059690929977,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0006146046203419075,
+            "tcp_near(socket,left)": 0.9993269661698325,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00013653937504004565,
+            "gripper_open(right)": 0.9932813869634656
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.029148261442255907,
+              0.020123848522401233,
+              0.0006146046203419075
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 10
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 38
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 243.00433322787285,
+            "peak_pinch_n": 35.65845489501953
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4044,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.05204123538661459,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0005701556254300022,
+            "tcp_near(socket,left)": 0.9993012262700043,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.000150094718974203,
+            "gripper_open(right)": 0.99328111349106
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.03415021522180062,
+              0.02423498210420283,
+              0.0005701556254300022
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 10
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 36
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 224.23199377954006,
+            "peak_pinch_n": 35.63188552856445
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4045,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.05",
+              "divergence": [
+                "in_region(socket,home)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.8124929764785463,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 1.0663692151524629e-13,
+            "secured(socket,left)": 0.05131977395872245,
+            "tcp_near(socket,left)": 0.99992819625916,
+            "tcp_near(peg,right)": 3.774758283725532e-15,
+            "gripper_open(left)": 0.0002058096133407128,
+            "gripper_open(right)": 0.9932864566302876
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.05816446598500358,
+              0.056196701576517016,
+              0.05131977395872245
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 169.3470999598503,
+            "peak_pinch_n": 33.72602462768555
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4046,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.07248618583563016,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.000749834592867038,
+            "tcp_near(socket,left)": 0.999390673074779,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.0001429803288701681,
+            "gripper_open(right)": 0.9932810389057578
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.03287645962763641,
+              0.02342424798946896,
+              0.000749834592867038
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 9
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 34
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 242.58074443787336,
+            "peak_pinch_n": 36.41305923461914
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4047,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.06762750310625298,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.001713168978233981,
+            "tcp_near(socket,left)": 0.9995969924242986,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00018045838911556755,
+            "gripper_open(right)": 0.9932833755211343
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.047209143185311,
+              0.03657336303687575,
+              0.001713168978233981
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 9
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 39
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 212.76837773621082,
+            "peak_pinch_n": 35.18877029418945
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4048,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "in_region(socket,home)",
+                "in_socket(peg)",
+                "secured(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)",
+                "in_socket(peg)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "gripper_open(left)",
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not tcp_near(socket,left)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.029876108444029603,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.00045112366807598114,
+            "tcp_near(socket,left)": 0.9992144503917875,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.00017371756136969063,
+            "gripper_open(right)": 0.9932831766916768
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not tcp_near(socket,left)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "gripper_open(left)",
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              0.04015751807091994,
+              0.0295992792842642,
+              0.00045112366807598114
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 115,
+              "in_socket(peg)": 14
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 41
+            },
+            "peg_left_socket": true,
+            "max_socket_shift_mm": 218.54275278747082,
+            "peak_pinch_n": 35.83830642700195
+          },
+          "after_first_extraction": null
+        },
+        {
+          "seed": 4049,
+          "forward_rerolls": 0,
+          "measured_state": [
+            "gripper_open(left)",
+            "gripper_open(right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "plan": [
+            "approach(socket,left)",
+            "HOLE[secured(socket,left)]",
+            "extract(peg,right)",
+            "place(peg,src,right)",
+            "retreat(right)",
+            "release(socket,left)"
+          ],
+          "steps": [
+            {
+              "action": "approach(socket,left)",
+              "attempts": 1,
+              "ok": true,
+              "detail": "",
+              "divergence": [],
+              "uncertain": [],
+              "fences_broken": []
+            },
+            {
+              "action": "HOLE[secured(socket,left)]",
+              "attempts": 3,
+              "ok": false,
+              "detail": "secured(socket,left) 0.00",
+              "divergence": [
+                "gripper_open(left)",
+                "in_region(socket,home)",
+                "secured(socket,left)",
+                "tcp_near(socket,left)"
+              ],
+              "uncertain": [],
+              "fences_broken": [
+                "in_region(socket,home)"
+              ]
+            }
+          ],
+          "goal_met": false,
+          "goal_met_boolean": false,
+          "goal_unmet": [
+            "in_region(peg,src)",
+            "in_region(socket,home)",
+            "not in_socket(peg)"
+          ],
+          "final_scores": {
+            "in_socket(peg)": 0.9785064547597855,
+            "in_region(peg,src)": 0.0,
+            "in_region(socket,home)": 0.0,
+            "secured(socket,left)": 0.0,
+            "tcp_near(socket,left)": 0.0,
+            "tcp_near(peg,right)": 0.0,
+            "gripper_open(left)": 0.9829875544890043,
+            "gripper_open(right)": 0.9932861088334386
+          },
+          "model_stopped": "",
+          "ok": false,
+          "complete_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)",
+              "not in_socket(peg)"
+            ]
+          },
+          "positive_goal": {
+            "met": false,
+            "met_boolean": false,
+            "unmet": [
+              "in_region(peg,src)",
+              "in_region(socket,home)"
+            ]
+          },
+          "concealed": false,
+          "learned_execution": {
+            "attempts": 3,
+            "control_steps": 120,
+            "target_at_each_attempt_end": [
+              1.1209176919990682e-09,
+              0.0,
+              0.0
+            ],
+            "attempts_ending_uncertain": 0,
+            "target_at_end": false,
+            "fences_broken_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fences_not_held_at_end": [
+              "in_region(socket,home)"
+            ],
+            "fence_broken_steps": {
+              "in_region(socket,home)": 116,
+              "in_socket(peg)": 0
+            },
+            "fence_not_held_steps": {
+              "in_region(socket,home)": 117,
+              "in_socket(peg)": 0
+            },
+            "peg_left_socket": false,
+            "max_socket_shift_mm": 224.50657933950424,
+            "peak_pinch_n": 34.80476760864258
+          },
+          "after_first_extraction": null
+        }
+      ]
+    }
+  },
+  "seeds": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019,
+    4020,
+    4021,
+    4022,
+    4023,
+    4024,
+    4025,
+    4026,
+    4027,
+    4028,
+    4029,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4035,
+    4036,
+    4037,
+    4038,
+    4039,
+    4040,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045,
+    4046,
+    4047,
+    4048,
+    4049
+  ],
+  "minutes": 5.6
+}
