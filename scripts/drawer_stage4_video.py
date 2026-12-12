@@ -146,10 +146,11 @@ def main() -> None:
 
     before = env.steps
     obs, report = ex.execute_plan(env, obs, list(result.steps), domain, goal, LIBRARY,
-                                  {spec["achieve"]: policy}, on_action=show)
+                                  {hp.spec_target(spec): policy}, on_action=show)
     env.still()
     failed = next((s for s in report.steps if not s.ok), None)
-    env.hold("goal met, measured: drawer open, not closed" if report.ok
+    env.hold(f"goal met, measured: {', '.join(map(short, sorted(goal[0])))} and not "
+             f"{', '.join(map(short, sorted(goal[1])))}" if report.ok
              else f"NOT restored: {failed.action}: {failed.detail}" if failed else "NOT restored: goal not met")
     env.close()
 

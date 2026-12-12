@@ -158,6 +158,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("condition", choices=("full", "scripted", "unsecured"))
     ap.add_argument("--run", type=Path, help="a training run's folder (condition full)")
+    ap.add_argument("--checkpoint", default="sac_hole_best", help="the run's selected checkpoint (condition full)")
     ap.add_argument("--seed", type=int, default=1000)
     ap.add_argument("--fps", type=int, default=20)
     ap.add_argument("--operator", type=Path, default=Path("artifacts/socket/stage1_operator.json"))
@@ -195,7 +196,7 @@ def main() -> None:
         if args.condition == "full":
             spec = load_spec(args.spec)
             sac_seed = json.loads((args.run / "config.json").read_text())["seed"]
-            policy = SAC.load(args.run / "sac_hole_best", device="cpu")
+            policy = SAC.load(args.run / args.checkpoint, device="cuda")   # as socket_stage4_execute.py
             domain, learned, skill = sdm.domain(), {spec_target(spec): policy}, f"learned SAC policy (seed {sac_seed})"
             result = hp.plan(domain, state, *goal)
         else:
@@ -215,11 +216,13 @@ def main() -> None:
             record = json.loads(args.evaluation.read_text())["conditions"][args.condition]["rows"]
             row = next((r for r in record if r["seed"] == args.seed), None)
             if row is not None:
-                same = (row["complete_goal"]["met"] == bool(report.goal_met) and row["plan"] == list(result.actions)
+                # The video films the first forward attempt; a re-rolled scene would not be the evaluated one.
+                same = (row["forward_rerolls"] == 0
+                        and row["complete_goal"]["met"] == bool(report.goal_met) and row["plan"] == list(result.actions)
                         and [(s["action"], s["ok"], s["attempts"]) for s in row["steps"]]
                         == [(s.action, s.ok, s.attempts) for s in report.steps])
                 report_line += (f"\nevaluation record: complete goal {'met' if row['complete_goal']['met'] else 'NOT met'};"
-                                f" the same plan, steps, outcomes and attempts: {same}")
+                                f" no forward re-roll, and the same plan, steps, outcomes and attempts: {same}")
     env.close()
     print(report_line)
     args.out_dir.mkdir(parents=True, exist_ok=True)
