@@ -1,0 +1,2273 @@
+[
+ {
+  "seed": 6000,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6000,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6000,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9536,
+    "stop_step": 9,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9072,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      21.57,
+      0.0,
+      0.0,
+      0.0,
+      22.11,
+      36.29,
+      43.2
+     ],
+     "end": 40.99,
+     "sustained": {
+      "1": 40.99,
+      "2": 36.29,
+      "3": 22.11,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 4.2,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 24.61,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9897,
+     "pressing_after": 0.9982,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.898181904224673,
+      "in_region(socket,home)": 0.9597118773128601,
+      "grasped(peg,right)": 0.9984062494672012,
+      "pressing(socket,left)": 0.9982438842162358,
+      "tcp_near(socket,left)": 0.9999858925280053
+     },
+     "final_shift_mm": [
+      0.78,
+      4.15,
+      -0.0
+     ],
+     "tip_offset_mm": 6.73,
+     "force_after": {
+      "step_means": [
+       30.33,
+       30.2,
+       30.14,
+       30.22,
+       30.09,
+       30.01,
+       30.07,
+       30.11
+      ],
+      "end": 30.23,
+      "sustained": {
+       "1": 30.11,
+       "2": 30.07,
+       "3": 30.01,
+       "4": 30.01
+      }
+     }
+    }
+   },
+   {
+    "seed": 6000,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9092,
+    "stop_step": 38,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.8184,
+    "steps_reward_above_minus_0.9": 2,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      50.88,
+      47.68,
+      46.09
+     ],
+     "end": 46.44,
+     "sustained": {
+      "1": 46.09,
+      "2": 46.09,
+      "3": 46.09,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 14.2,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 24.36,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9036,
+     "pressing_after": 0.9036,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9655514513875911,
+      "in_region(socket,home)": 0.8780201698680897,
+      "grasped(peg,right)": 0.998830930863815,
+      "pressing(socket,left)": 0.903602524234486,
+      "tcp_near(socket,left)": 0.9998903656642236
+     },
+     "final_shift_mm": [
+      -0.62,
+      10.13,
+      -0.0
+     ],
+     "tip_offset_mm": 5.0,
+     "force_after": {
+      "step_means": [
+       31.13,
+       31.01,
+       30.99,
+       30.92,
+       30.91,
+       30.74,
+       30.85,
+       30.63
+      ],
+      "end": 30.35,
+      "sustained": {
+       "1": 30.35,
+       "2": 30.35,
+       "3": 30.35,
+       "4": 30.35
+      }
+     }
+    }
+   },
+   {
+    "seed": 6000,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6001,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6001,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9972,
+    "stop_step": 9,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9943,
+    "steps_reward_above_minus_0.9": 2,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      15.4,
+      29.24,
+      33.42,
+      40.14
+     ],
+     "end": 39.61,
+     "sustained": {
+      "1": 39.61,
+      "2": 33.42,
+      "3": 29.24,
+      "4": 15.4
+     }
+    },
+    "hand_offset_at_stop_mm": 5.3,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 21.5,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9339,
+     "pressing_after": 0.9968,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9083605735266664,
+      "in_region(socket,home)": 0.946394940147788,
+      "grasped(peg,right)": 0.9985639913372899,
+      "pressing(socket,left)": 0.9968190467674418,
+      "tcp_near(socket,left)": 0.9999819518978105
+     },
+     "final_shift_mm": [
+      0.98,
+      5.64,
+      -0.0
+     ],
+     "tip_offset_mm": 6.56,
+     "force_after": {
+      "step_means": [
+       27.03,
+       27.08,
+       26.97,
+       26.82,
+       26.89,
+       26.75,
+       26.99,
+       26.65
+      ],
+      "end": 26.52,
+      "sustained": {
+       "1": 26.52,
+       "2": 26.52,
+       "3": 26.52,
+       "4": 26.52
+      }
+     }
+    }
+   },
+   {
+    "seed": 6001,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9503,
+    "stop_step": 15,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9006,
+    "steps_reward_above_minus_0.9": 2,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      18.54,
+      30.21,
+      38.63,
+      40.24
+     ],
+     "end": 40.96,
+     "sustained": {
+      "1": 40.24,
+      "2": 38.63,
+      "3": 30.21,
+      "4": 18.54
+     }
+    },
+    "hand_offset_at_stop_mm": 12.6,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 21.46,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9322,
+     "pressing_after": 0.9518,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9033320686128554,
+      "in_region(socket,home)": 0.9431920648004397,
+      "grasped(peg,right)": 0.9985407314115975,
+      "pressing(socket,left)": 0.9518056027445073,
+      "tcp_near(socket,left)": 0.9999244582990559
+     },
+     "final_shift_mm": [
+      0.98,
+      5.95,
+      -0.0
+     ],
+     "tip_offset_mm": 6.65,
+     "force_after": {
+      "step_means": [
+       27.0,
+       26.8,
+       26.98,
+       26.66,
+       26.55,
+       26.7,
+       26.49,
+       26.55
+      ],
+      "end": 27.11,
+      "sustained": {
+       "1": 26.55,
+       "2": 26.49,
+       "3": 26.49,
+       "4": 26.49
+      }
+     }
+    }
+   },
+   {
+    "seed": 6001,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6001,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.6905,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.3811,
+    "steps_reward_above_minus_0.9": 4
+   }
+  ]
+ },
+ {
+  "seed": 6002,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6002,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6002,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9779,
+    "stop_step": 20,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9558,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      23.35,
+      34.78,
+      34.91
+     ],
+     "end": 41.56,
+     "sustained": {
+      "1": 34.91,
+      "2": 34.78,
+      "3": 23.35,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 10.5,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 23.49,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9786,
+     "pressing_after": 0.9786,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.8567416830617911,
+      "in_region(socket,home)": 0.9621863597072644,
+      "grasped(peg,right)": 0.9983763886016848,
+      "pressing(socket,left)": 0.9785694677233514,
+      "tcp_near(socket,left)": 0.9999503079840915
+     },
+     "final_shift_mm": [
+      0.65,
+      3.82,
+      -0.0
+     ],
+     "tip_offset_mm": 7.32,
+     "force_after": {
+      "step_means": [
+       29.38,
+       29.35,
+       29.17,
+       29.19,
+       29.13,
+       29.15,
+       29.01,
+       29.14
+      ],
+      "end": 29.34,
+      "sustained": {
+       "1": 29.14,
+       "2": 29.01,
+       "3": 29.01,
+       "4": 29.01
+      }
+     }
+    }
+   },
+   {
+    "seed": 6002,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6002,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 2,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6003,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6003,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9359,
+    "stop_step": 33,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.8718,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      37.86,
+      43.07,
+      0.85,
+      41.03,
+      42.93,
+      43.92
+     ],
+     "end": 43.07,
+     "sustained": {
+      "1": 43.07,
+      "2": 42.93,
+      "3": 41.03,
+      "4": 0.85
+     }
+    },
+    "hand_offset_at_stop_mm": 13.3,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 24.07,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9247,
+     "pressing_after": 0.9247,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9562438595128312,
+      "in_region(socket,home)": 0.9016483577454106,
+      "grasped(peg,right)": 0.9987493562656219,
+      "pressing(socket,left)": 0.9247257979027431,
+      "tcp_near(socket,left)": 0.9999042330234935
+     },
+     "final_shift_mm": [
+      2.21,
+      8.92,
+      -0.0
+     ],
+     "tip_offset_mm": 5.37,
+     "force_after": {
+      "step_means": [
+       29.6,
+       29.73,
+       29.45,
+       29.6,
+       29.35,
+       29.47,
+       29.28,
+       29.31
+      ],
+      "end": 29.17,
+      "sustained": {
+       "1": 29.17,
+       "2": 29.17,
+       "3": 29.17,
+       "4": 29.17
+      }
+     }
+    }
+   },
+   {
+    "seed": 6003,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6003,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6003,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6004,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6004,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9898,
+    "stop_step": 19,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9796,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      11.57,
+      40.76,
+      43.93,
+      45.76
+     ],
+     "end": 46.33,
+     "sustained": {
+      "1": 45.76,
+      "2": 43.93,
+      "3": 40.76,
+      "4": 11.57
+     }
+    },
+    "hand_offset_at_stop_mm": 8.6,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 24.28,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9874,
+     "pressing_after": 0.9901,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.879134646486917,
+      "in_region(socket,home)": 0.9484191631173715,
+      "grasped(peg,right)": 0.9984627832346094,
+      "pressing(socket,left)": 0.9900968912080177,
+      "tcp_near(socket,left)": 0.9999664085481994
+     },
+     "final_shift_mm": [
+      -1.67,
+      5.44,
+      -0.0
+     ],
+     "tip_offset_mm": 7.02,
+     "force_after": {
+      "step_means": [
+       30.72,
+       30.59,
+       30.45,
+       30.57,
+       30.46,
+       30.37,
+       30.29,
+       30.22
+      ],
+      "end": 30.0,
+      "sustained": {
+       "1": 30.0,
+       "2": 30.0,
+       "3": 30.0,
+       "4": 30.0
+      }
+     }
+    }
+   },
+   {
+    "seed": 6004,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6004,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6004,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9916,
+    "stop_step": 12,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9832,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      1.08,
+      0.0,
+      11.39,
+      12.09,
+      0.51,
+      24.94,
+      48.71,
+      47.21
+     ],
+     "end": 47.54,
+     "sustained": {
+      "1": 47.21,
+      "2": 47.21,
+      "3": 24.94,
+      "4": 0.51
+     }
+    },
+    "hand_offset_at_stop_mm": 4.4,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 26.04,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9957,
+     "pressing_after": 0.9981,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9284410604363305,
+      "in_region(socket,home)": 0.9492762274836302,
+      "grasped(peg,right)": 0.9985285648662333,
+      "pressing(socket,left)": 0.9981154908792373,
+      "tcp_near(socket,left)": 0.9999853891421977
+     },
+     "final_shift_mm": [
+      0.84,
+      5.35,
+      -0.0
+     ],
+     "tip_offset_mm": 6.16,
+     "force_after": {
+      "step_means": [
+       32.56,
+       32.34,
+       32.46,
+       32.38,
+       32.19,
+       32.34,
+       32.18,
+       32.13
+      ],
+      "end": 32.18,
+      "sustained": {
+       "1": 32.13,
+       "2": 32.13,
+       "3": 32.13,
+       "4": 32.13
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6005,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6005,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0448,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.9105,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6005,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.9999,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6005,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9745,
+    "stop_step": 16,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9491,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      42.48,
+      9.5,
+      43.13,
+      1.33,
+      0.0,
+      25.27,
+      35.3,
+      38.1
+     ],
+     "end": 38.28,
+     "sustained": {
+      "1": 38.1,
+      "2": 35.3,
+      "3": 25.27,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 10.9,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 19.57,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.811,
+     "pressing_after": 0.9737,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9808013838795011,
+      "in_region(socket,home)": 0.9264680413815829,
+      "grasped(peg,right)": 0.9988308224458726,
+      "pressing(socket,left)": 0.973685693614402,
+      "tcp_near(socket,left)": 0.9999447973798682
+     },
+     "final_shift_mm": [
+      -1.21,
+      7.33,
+      -0.0
+     ],
+     "tip_offset_mm": 4.1,
+     "force_after": {
+      "step_means": [
+       27.08,
+       27.23,
+       27.05,
+       27.03,
+       27.11,
+       27.12,
+       27.03,
+       26.84
+      ],
+      "end": 26.33,
+      "sustained": {
+       "1": 26.33,
+       "2": 26.33,
+       "3": 26.33,
+       "4": 26.33
+      }
+     }
+    }
+   },
+   {
+    "seed": 6005,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9954,
+    "stop_step": 8,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9908,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      10.23,
+      31.46,
+      28.58,
+      38.32
+     ],
+     "end": 29.43,
+     "sustained": {
+      "1": 29.43,
+      "2": 28.58,
+      "3": 28.58,
+      "4": 10.23
+     }
+    },
+    "hand_offset_at_stop_mm": 6.6,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 23.92,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9843,
+     "pressing_after": 0.9955,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.8134109754250101,
+      "in_region(socket,home)": 0.9302069928641106,
+      "grasped(peg,right)": 0.9985545978782608,
+      "pressing(socket,left)": 0.9954839043766257,
+      "tcp_near(socket,left)": 0.9999773709085927
+     },
+     "final_shift_mm": [
+      0.83,
+      7.05,
+      -0.0
+     ],
+     "tip_offset_mm": 7.79,
+     "force_after": {
+      "step_means": [
+       28.34,
+       28.23,
+       28.3,
+       28.21,
+       28.17,
+       28.03,
+       28.02,
+       27.98
+      ],
+      "end": 28.08,
+      "sustained": {
+       "1": 27.98,
+       "2": 27.98,
+       "3": 27.98,
+       "4": 27.98
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 6006,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6006,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.004,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.9919,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6006,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6006,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9791,
+    "stop_step": 32,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9581,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      9.8,
+      0.0,
+      2.17,
+      26.28,
+      29.97,
+      39.46
+     ],
+     "end": 40.74,
+     "sustained": {
+      "1": 39.46,
+      "2": 29.97,
+      "3": 26.28,
+      "4": 2.17
+     }
+    },
+    "hand_offset_at_stop_mm": 10.4,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 22.23,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9568,
+     "pressing_after": 0.98,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.8709412140938595,
+      "in_region(socket,home)": 0.9520220230768532,
+      "grasped(peg,right)": 0.9984752759812227,
+      "pressing(socket,left)": 0.9800306472268234,
+      "tcp_near(socket,left)": 0.999952063660198
+     },
+     "final_shift_mm": [
+      -2.05,
+      5.06,
+      -0.0
+     ],
+     "tip_offset_mm": 7.14,
+     "force_after": {
+      "step_means": [
+       27.85,
+       27.76,
+       27.76,
+       27.63,
+       27.69,
+       27.57,
+       27.76,
+       27.53
+      ],
+      "end": 27.27,
+      "sustained": {
+       "1": 27.27,
+       "2": 27.27,
+       "3": 27.27,
+       "4": 27.27
+      }
+     }
+    }
+   },
+   {
+    "seed": 6006,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6007,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6007,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9882,
+    "stop_step": 15,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9765,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      35.67,
+      33.01,
+      43.26
+     ],
+     "end": 43.29,
+     "sustained": {
+      "1": 43.26,
+      "2": 33.01,
+      "3": 33.01,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 8.9,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 23.43,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.979,
+     "pressing_after": 0.988,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.8427742825548893,
+      "in_region(socket,home)": 0.9496705554016562,
+      "grasped(peg,right)": 0.9984896407991829,
+      "pressing(socket,left)": 0.9880306282324369,
+      "tcp_near(socket,left)": 0.9999630360797627
+     },
+     "final_shift_mm": [
+      0.72,
+      5.31,
+      -0.0
+     ],
+     "tip_offset_mm": 7.48,
+     "force_after": {
+      "step_means": [
+       29.2,
+       28.96,
+       29.11,
+       29.03,
+       28.85,
+       29.02,
+       28.71,
+       28.87
+      ],
+      "end": 29.08,
+      "sustained": {
+       "1": 28.87,
+       "2": 28.71,
+       "3": 28.71,
+       "4": 28.71
+      }
+     }
+    }
+   },
+   {
+    "seed": 6007,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6007,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9988,
+    "stop_step": 13,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9977,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      28.07,
+      0.0,
+      0.0,
+      2.18,
+      43.54,
+      37.67,
+      43.56
+     ],
+     "end": 42.99,
+     "sustained": {
+      "1": 42.99,
+      "2": 37.67,
+      "3": 37.67,
+      "4": 2.18
+     }
+    },
+    "hand_offset_at_stop_mm": 3.1,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 23.8,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9832,
+     "pressing_after": 0.9988,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.903976906732689,
+      "in_region(socket,home)": 0.9478799063323086,
+      "grasped(peg,right)": 0.9985499512164937,
+      "pressing(socket,left)": 0.9988453497528942,
+      "tcp_near(socket,left)": 0.9999885577115635
+     },
+     "final_shift_mm": [
+      0.57,
+      5.5,
+      -0.0
+     ],
+     "tip_offset_mm": 6.64,
+     "force_after": {
+      "step_means": [
+       29.54,
+       29.49,
+       29.49,
+       29.54,
+       29.31,
+       29.34,
+       29.34,
+       29.02
+      ],
+      "end": 29.2,
+      "sustained": {
+       "1": 29.02,
+       "2": 29.02,
+       "3": 29.02,
+       "4": 29.02
+      }
+     }
+    }
+   },
+   {
+    "seed": 6007,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0766,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.8467,
+    "steps_reward_above_minus_0.9": 1
+   }
+  ]
+ },
+ {
+  "seed": 6008,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6008,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9831,
+    "stop_step": 24,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9663,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      25.57,
+      39.94,
+      0.16,
+      0.0,
+      8.64,
+      27.99,
+      45.08,
+      45.61
+     ],
+     "end": 46.1,
+     "sustained": {
+      "1": 45.61,
+      "2": 45.08,
+      "3": 27.99,
+      "4": 8.64
+     }
+    },
+    "hand_offset_at_stop_mm": 9.8,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 25.3,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9833,
+     "pressing_after": 0.9834,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9318724611443234,
+      "in_region(socket,home)": 0.9462907775806408,
+      "grasped(peg,right)": 0.9985033026785782,
+      "pressing(socket,left)": 0.9834308949231813,
+      "tcp_near(socket,left)": 0.999956415065935
+     },
+     "final_shift_mm": [
+      -0.07,
+      5.66,
+      -0.0
+     ],
+     "tip_offset_mm": 6.08,
+     "force_after": {
+      "step_means": [
+       31.33,
+       31.29,
+       31.31,
+       31.2,
+       31.07,
+       31.1,
+       31.13,
+       30.91
+      ],
+      "end": 30.85,
+      "sustained": {
+       "1": 30.85,
+       "2": 30.85,
+       "3": 30.85,
+       "4": 30.85
+      }
+     }
+    }
+   },
+   {
+    "seed": 6008,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9993,
+    "stop_step": 11,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9986,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      3.4,
+      0.0,
+      0.0,
+      0.0,
+      36.51,
+      31.82,
+      44.9
+     ],
+     "end": 46.28,
+     "sustained": {
+      "1": 44.9,
+      "2": 31.82,
+      "3": 31.82,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 1.9,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 26.55,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9969,
+     "pressing_after": 0.9993,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.8511823707538764,
+      "in_region(socket,home)": 0.9617378774462639,
+      "grasped(peg,right)": 0.9983467830775417,
+      "pressing(socket,left)": 0.999279922838724,
+      "tcp_near(socket,left)": 0.9999909495442958
+     },
+     "final_shift_mm": [
+      -0.14,
+      3.88,
+      -0.0
+     ],
+     "tip_offset_mm": 7.38,
+     "force_after": {
+      "step_means": [
+       32.85,
+       32.7,
+       32.75,
+       32.59,
+       32.58,
+       32.58,
+       32.4,
+       32.41
+      ],
+      "end": 32.25,
+      "sustained": {
+       "1": 32.25,
+       "2": 32.25,
+       "3": 32.25,
+       "4": 32.25
+      }
+     }
+    }
+   },
+   {
+    "seed": 6008,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6008,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6009,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6009,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6009,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9946,
+    "stop_step": 23,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9892,
+    "steps_reward_above_minus_0.9": 4,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      1.28,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      25.66,
+      43.3,
+      44.48
+     ],
+     "end": 44.87,
+     "sustained": {
+      "1": 44.48,
+      "2": 43.3,
+      "3": 25.66,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 6.0,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 22.43,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9618,
+     "pressing_after": 0.9963,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9236206813116565,
+      "in_region(socket,home)": 0.82902511657311,
+      "grasped(peg,right)": 0.9989250636380558,
+      "pressing(socket,left)": 0.9963452713628532,
+      "tcp_near(socket,left)": 0.9999796476071967
+     },
+     "final_shift_mm": [
+      0.56,
+      12.11,
+      -0.0
+     ],
+     "tip_offset_mm": 6.26,
+     "force_after": {
+      "step_means": [
+       28.93,
+       28.89,
+       28.83,
+       28.91,
+       28.77,
+       28.72,
+       28.71,
+       28.63
+      ],
+      "end": 29.0,
+      "sustained": {
+       "1": 28.63,
+       "2": 28.63,
+       "3": 28.63,
+       "4": 28.63
+      }
+     }
+    }
+   },
+   {
+    "seed": 6009,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 13,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6009,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.6339,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.2677,
+    "steps_reward_above_minus_0.9": 7
+   }
+  ]
+ },
+ {
+  "seed": 6010,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6010,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9309,
+    "stop_step": 5,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.8618,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      21.42,
+      31.26,
+      44.71
+     ],
+     "end": 44.31,
+     "sustained": {
+      "1": 44.31,
+      "2": 31.26,
+      "3": 21.42,
+      "4": 0.0
+     }
+    },
+    "hand_offset_at_stop_mm": 5.8,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": 0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 24.35,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.9879,
+     "pressing_after": 0.9967,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.9026444777501682,
+      "in_region(socket,home)": 0.9686136700685554,
+      "grasped(peg,right)": 0.9983708152644724,
+      "pressing(socket,left)": 0.9966902160657491,
+      "tcp_near(socket,left)": 0.9999806369641195
+     },
+     "final_shift_mm": [
+      0.42,
+      2.85,
+      -0.0
+     ],
+     "tip_offset_mm": 6.66,
+     "force_after": {
+      "step_means": [
+       30.41,
+       30.46,
+       30.34,
+       30.27,
+       30.33,
+       30.19,
+       30.15,
+       30.13
+      ],
+      "end": 30.44,
+      "sustained": {
+       "1": 30.13,
+       "2": 30.13,
+       "3": 30.13,
+       "4": 30.13
+      }
+     }
+    }
+   },
+   {
+    "seed": 6010,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.1837,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.6325,
+    "steps_reward_above_minus_0.9": 1
+   },
+   {
+    "seed": 6010,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6010,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6011,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6011,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6011,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6011,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.9956,
+    "stop_step": 9,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": 0.9912,
+    "steps_reward_above_minus_0.9": 1,
+    "contract_valid": true,
+    "fences_not_held_at_stop": [],
+    "force_at_stop": {
+     "step_means": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.3,
+      28.03,
+      27.7,
+      38.92
+     ],
+     "end": 35.61,
+     "sustained": {
+      "1": 35.61,
+      "2": 27.7,
+      "3": 27.7,
+      "4": 4.3
+     }
+    },
+    "hand_offset_at_stop_mm": 6.4,
+    "extraction": {
+     "restored": true,
+     "stabilized": true,
+     "success": true,
+     "max_rise_mm": -0.0,
+     "max_tilt_deg": 0.0,
+     "min_step_mean_during": 21.88,
+     "pressing_robust_throughout": true,
+     "min_pressing_during": 0.947,
+     "pressing_after": 0.9957,
+     "pressing_after_robust": "true",
+     "scores": {
+      "in_socket(peg)": 0.0,
+      "above(peg,socket)": 0.824526672936961,
+      "in_region(socket,home)": 0.9282290713153991,
+      "grasped(peg,right)": 0.9985958990026031,
+      "pressing(socket,left)": 0.9957178714143489,
+      "tcp_near(socket,left)": 0.9999779669060478
+     },
+     "final_shift_mm": [
+      0.37,
+      7.2,
+      -0.0
+     ],
+     "tip_offset_mm": 7.68,
+     "force_after": {
+      "step_means": [
+       26.86,
+       26.68,
+       26.87,
+       26.59,
+       26.56,
+       26.45,
+       26.48,
+       26.3
+      ],
+      "end": 26.15,
+      "sustained": {
+       "1": 26.15,
+       "2": 26.15,
+       "3": 26.15,
+       "4": 26.15
+      }
+     }
+    }
+   },
+   {
+    "seed": 6011,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6012,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6012,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6012,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0002,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.9995,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6012,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6012,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6013,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6013,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 7,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6013,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6013,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.1762,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.6475,
+    "steps_reward_above_minus_0.9": 2
+   },
+   {
+    "seed": 6013,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ },
+ {
+  "seed": 6014,
+  "lead_m": 0.012,
+  "hover_m": 0.01,
+  "episodes": [
+   {
+    "seed": 6014,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 0,
+    "handoff_ok": true,
+    "contact": false,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6014,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 1,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0031,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -0.9937,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6014,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 2,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   },
+   {
+    "seed": 6014,
+    "step": [
+     0.005,
+     0.005,
+     0.025
+    ],
+    "episode": 3,
+    "handoff_ok": true,
+    "contact": true,
+    "max_target_score": 0.0,
+    "stop_step": null,
+    "steps_with_a_fence_robustly_broken": 0,
+    "max_reward": -1.0,
+    "steps_reward_above_minus_0.9": 0
+   }
+  ]
+ }
+]

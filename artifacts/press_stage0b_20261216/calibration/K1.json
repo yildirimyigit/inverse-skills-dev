@@ -1,0 +1,4052 @@
+[
+ {
+  "seed": 6000,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 6.939371466341271e-08,
+    "above(peg,socket)": 0.996591891425803,
+    "in_region(socket,home)": 0.9819806699689417,
+    "grasped(peg,right)": 0.9994221042095346,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.48
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.01,
+     0.26,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.07,
+     -1.59,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.08,
+     -1.62,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.4,
+     4.6,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     40.6,
+     40.42,
+     40.16,
+     40.28,
+     40.24,
+     40.06,
+     39.92,
+     39.69
+    ],
+    "end": 38.96,
+    "sustained": {
+     "1": 38.96,
+     "2": 38.96,
+     "3": 38.96,
+     "4": 38.96
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.37,
+     5.81,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 24.06,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0565,
+    "pressing_after": 0.3533,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9875482548857277,
+     "in_region(socket,home)": 0.944649150167998,
+     "grasped(peg,right)": 0.9986739083687433,
+     "pressing(socket,left)": 0.3533124952819584,
+     "tcp_near(socket,left)": 0.9999931964790862
+    },
+    "final_shift_mm": [
+     0.37,
+     5.81,
+     -0.0
+    ],
+    "tip_offset_mm": 3.44,
+    "force_after": {
+     "step_means": [
+      31.34,
+      31.09,
+      31.1,
+      31.07,
+      31.07,
+      30.88,
+      30.9,
+      30.92
+     ],
+     "end": 31.1,
+     "sustained": {
+      "1": 30.92,
+      "2": 30.9,
+      "3": 30.88,
+      "4": 30.88
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.37,
+     5.31,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9910856178586294,
+     "in_region(socket,home)": 0.9496511081911224,
+     "grasped(peg,right)": 0.9986738521221281,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6001,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 4.874459580417323e-08,
+    "above(peg,socket)": 0.9884352335538256,
+    "in_region(socket,home)": 0.9819804392557254,
+    "grasped(peg,right)": 0.999427042048339,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.33
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     -0.01,
+     0.35,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.12,
+     -1.44,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.13,
+     -1.45,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     1.1,
+     4.05,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     37.19,
+     37.22,
+     37.05,
+     36.78,
+     36.89,
+     36.66,
+     36.65,
+     36.41
+    ],
+    "end": 36.1,
+    "sustained": {
+     "1": 36.1,
+     "2": 36.1,
+     "3": 36.1,
+     "4": 36.1
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     1.0,
+     5.25,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.34,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0332,
+    "pressing_after": 0.1556,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9844592999286548,
+     "in_region(socket,home)": 0.9502560981520212,
+     "grasped(peg,right)": 0.9986481239979375,
+     "pressing(socket,left)": 0.1556334426861794,
+     "tcp_near(socket,left)": 0.9999927182879906
+    },
+    "final_shift_mm": [
+     1.0,
+     5.25,
+     -0.0
+    ],
+    "tip_offset_mm": 3.78,
+    "force_after": {
+     "step_means": [
+      27.84,
+      27.81,
+      27.81,
+      27.8,
+      27.65,
+      27.57,
+      27.52,
+      27.54
+     ],
+     "end": 27.78,
+     "sustained": {
+      "1": 27.54,
+      "2": 27.52,
+      "3": 27.52,
+      "4": 27.52
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     1.0,
+     4.91,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9875865730146672,
+     "in_region(socket,home)": 0.9533527271452931,
+     "grasped(peg,right)": 0.9986480348247389,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6002,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.4808651698783315e-06,
+    "above(peg,socket)": 0.9955573562051743,
+    "in_region(socket,home)": 0.9819881369192793,
+    "grasped(peg,right)": 0.9994246759876425,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.88
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     -0.02,
+     0.36,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.08,
+     -1.55,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.09,
+     -1.58,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.77,
+     4.46,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.28,
+     39.1,
+     38.63,
+     38.88,
+     38.56,
+     38.63,
+     38.62,
+     38.55
+    ],
+    "end": 38.48,
+    "sustained": {
+     "1": 38.48,
+     "2": 38.48,
+     "3": 38.48,
+     "4": 38.48
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.66,
+     5.72,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 21.76,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0228,
+    "pressing_after": 0.24,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9864755734848121,
+     "in_region(socket,home)": 0.9456063477650839,
+     "grasped(peg,right)": 0.9988035308080123,
+     "pressing(socket,left)": 0.23995292639322696,
+     "tcp_near(socket,left)": 0.9999932352265317
+    },
+    "final_shift_mm": [
+     0.66,
+     5.72,
+     -0.0
+    ],
+    "tip_offset_mm": 3.57,
+    "force_after": {
+     "step_means": [
+      29.41,
+      29.32,
+      29.34,
+      29.23,
+      29.38,
+      29.18,
+      29.25,
+      29.27
+     ],
+     "end": 29.44,
+     "sustained": {
+      "1": 29.27,
+      "2": 29.25,
+      "3": 29.18,
+      "4": 29.18
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.65,
+     5.31,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.989718207909891,
+     "in_region(socket,home)": 0.9496581256790826,
+     "grasped(peg,right)": 0.9988034809759687,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6003,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 5.252561935398248e-08,
+    "above(peg,socket)": 0.9942608245226809,
+    "in_region(socket,home)": 0.9819808874958897,
+    "grasped(peg,right)": 0.9994250439451514,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.27
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.02,
+     0.31,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.15,
+     -1.47,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.16,
+     -1.49,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     1.21,
+     4.71,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.36,
+     39.2,
+     39.24,
+     39.18,
+     38.43,
+     38.95,
+     38.6,
+     38.47
+    ],
+    "end": 38.74,
+    "sustained": {
+     "1": 38.47,
+     "2": 38.47,
+     "3": 38.47,
+     "4": 38.43
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     1.1,
+     5.9,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.49,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0474,
+    "pressing_after": 0.2763,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9873811805384345,
+     "in_region(socket,home)": 0.9437401120417179,
+     "grasped(peg,right)": 0.9986875900736139,
+     "pressing(socket,left)": 0.27629531701763876,
+     "tcp_near(socket,left)": 0.9999932887752094
+    },
+    "final_shift_mm": [
+     1.1,
+     5.9,
+     -0.0
+    ],
+    "tip_offset_mm": 3.46,
+    "force_after": {
+     "step_means": [
+      30.24,
+      30.03,
+      30.06,
+      30.1,
+      29.96,
+      29.98,
+      29.78,
+      29.77
+     ],
+     "end": 29.77,
+     "sustained": {
+      "1": 29.77,
+      "2": 29.77,
+      "3": 29.77,
+      "4": 29.77
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     1.09,
+     5.53,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9901599717391134,
+     "in_region(socket,home)": 0.947543762995174,
+     "grasped(peg,right)": 0.9986875954184271,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6004,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.772434388147559e-08,
+    "above(peg,socket)": 0.9968379020479234,
+    "in_region(socket,home)": 0.9819891186664291,
+    "grasped(peg,right)": 0.9994198232086717,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.37
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.0,
+     0.31,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.02,
+     -1.64,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.02,
+     -1.66,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.01,
+     1.62,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     45.23,
+     45.1,
+     45.21,
+     45.29,
+     45.02,
+     45.19,
+     44.97,
+     44.13
+    ],
+    "end": 44.0,
+    "sustained": {
+     "1": 44.0,
+     "2": 44.0,
+     "3": 44.0,
+     "4": 44.0
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.01,
+     3.1,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 27.27,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.1453,
+    "pressing_after": 0.5682,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9756197776751503,
+     "in_region(socket,home)": 0.9671025493580099,
+     "grasped(peg,right)": 0.9984618834647699,
+     "pressing(socket,left)": 0.5682304970279078,
+     "tcp_near(socket,left)": 0.9999880810120985
+    },
+    "final_shift_mm": [
+     0.01,
+     3.1,
+     -0.0
+    ],
+    "tip_offset_mm": 4.47,
+    "force_after": {
+     "step_means": [
+      34.17,
+      34.06,
+      33.86,
+      33.91,
+      33.82,
+      33.79,
+      33.9,
+      33.59
+     ],
+     "end": 33.9,
+     "sustained": {
+      "1": 33.59,
+      "2": 33.59,
+      "3": 33.59,
+      "4": 33.59
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.02,
+     2.96,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9777168569484316,
+     "in_region(socket,home)": 0.9679396728716211,
+     "grasped(peg,right)": 0.9984618235447715,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6005,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.2181440218482784e-06,
+    "above(peg,socket)": 0.9896203895875062,
+    "in_region(socket,home)": 0.9820069851881232,
+    "grasped(peg,right)": 0.9994228449857343,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.16
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.0,
+     0.23,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.04,
+     -1.67,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.04,
+     -1.7,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.39,
+     4.22,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     40.49,
+     40.27,
+     40.32,
+     40.34,
+     40.26,
+     40.09,
+     40.21,
+     40.09
+    ],
+    "end": 39.91,
+    "sustained": {
+     "1": 39.91,
+     "2": 39.91,
+     "3": 39.91,
+     "4": 39.91
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.36,
+     5.65,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 21.9,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.029,
+    "pressing_after": 0.2324,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9853783044389508,
+     "in_region(socket,home)": 0.9463722946612141,
+     "grasped(peg,right)": 0.9987570184163524,
+     "pressing(socket,left)": 0.2324135180394375,
+     "tcp_near(socket,left)": 0.9999932926169273
+    },
+    "final_shift_mm": [
+     -0.36,
+     5.65,
+     -0.0
+    ],
+    "tip_offset_mm": 3.68,
+    "force_after": {
+     "step_means": [
+      29.67,
+      29.55,
+      29.49,
+      29.47,
+      29.38,
+      29.44,
+      29.44,
+      29.27
+     ],
+     "end": 29.05,
+     "sustained": {
+      "1": 29.05,
+      "2": 29.05,
+      "3": 29.05,
+      "4": 29.05
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.33,
+     5.15,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9895341095877603,
+     "in_region(socket,home)": 0.951241920370729,
+     "grasped(peg,right)": 0.9987569314766225,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6006,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.2972800087783796e-06,
+    "above(peg,socket)": 0.9924900462625187,
+    "in_region(socket,home)": 0.982007077340296,
+    "grasped(peg,right)": 0.9994246348617051,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.67
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.06,
+     0.28,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.02,
+     -1.71,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.02,
+     -1.73,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.55,
+     3.77,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     38.77,
+     37.59,
+     37.9,
+     37.94,
+     37.99,
+     37.86,
+     37.79,
+     37.75
+    ],
+    "end": 37.5,
+    "sustained": {
+     "1": 37.5,
+     "2": 37.5,
+     "3": 37.5,
+     "4": 37.5
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.5,
+     5.07,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 21.77,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0205,
+    "pressing_after": 0.1768,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9844275034016969,
+     "in_region(socket,home)": 0.9519747654911087,
+     "grasped(peg,right)": 0.9986279834649816,
+     "pressing(socket,left)": 0.17682781333419623,
+     "tcp_near(socket,left)": 0.9999927242694098
+    },
+    "final_shift_mm": [
+     -0.5,
+     5.07,
+     -0.0
+    ],
+    "tip_offset_mm": 3.78,
+    "force_after": {
+     "step_means": [
+      28.32,
+      28.21,
+      28.24,
+      28.17,
+      28.02,
+      28.18,
+      28.02,
+      28.0
+     ],
+     "end": 28.11,
+     "sustained": {
+      "1": 28.0,
+      "2": 28.0,
+      "3": 28.0,
+      "4": 28.0
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.48,
+     4.65,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9882134820964719,
+     "in_region(socket,home)": 0.9556615360026564,
+     "grasped(peg,right)": 0.9986279903764682,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6007,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 5.073130046329144e-06,
+    "above(peg,socket)": 0.9944299232139945,
+    "in_region(socket,home)": 0.9819832076229462,
+    "grasped(peg,right)": 0.9994220774476185,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.22
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.04,
+     0.18,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.12,
+     -1.79,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.13,
+     -1.82,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.58,
+     2.6,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     40.38,
+     40.21,
+     40.26,
+     40.11,
+     39.46,
+     39.19,
+     39.39,
+     39.49
+    ],
+    "end": 39.76,
+    "sustained": {
+     "1": 39.49,
+     "2": 39.39,
+     "3": 39.19,
+     "4": 39.19
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.55,
+     3.92,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.66,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.05,
+    "pressing_after": 0.2087,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9835159994158791,
+     "in_region(socket,home)": 0.9614447824006347,
+     "grasped(peg,right)": 0.9986002567990109,
+     "pressing(socket,left)": 0.20865366493778986,
+     "tcp_near(socket,left)": 0.9999907893294049
+    },
+    "final_shift_mm": [
+     0.55,
+     3.92,
+     -0.0
+    ],
+    "tip_offset_mm": 3.87,
+    "force_after": {
+     "step_means": [
+      29.92,
+      29.9,
+      29.69,
+      29.78,
+      29.55,
+      29.7,
+      29.59,
+      29.46
+     ],
+     "end": 28.63,
+     "sustained": {
+      "1": 28.63,
+      "2": 28.63,
+      "3": 28.63,
+      "4": 28.63
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.55,
+     3.41,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9882339983344464,
+     "in_region(socket,home)": 0.9650253142397927,
+     "grasped(peg,right)": 0.9986001575486877,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6008,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 6.207760440635202e-06,
+    "above(peg,socket)": 0.9954436282662807,
+    "in_region(socket,home)": 0.9820048787264148,
+    "grasped(peg,right)": 0.9994215174192402,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.92
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.04,
+     0.23,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.01,
+     -1.75,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.01,
+     -1.77,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.52,
+     4.43,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     42.34,
+     42.54,
+     42.49,
+     42.34,
+     42.4,
+     42.23,
+     42.27,
+     41.44
+    ],
+    "end": 40.36,
+    "sustained": {
+     "1": 40.36,
+     "2": 40.36,
+     "3": 40.36,
+     "4": 40.36
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.48,
+     5.71,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.08,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0771,
+    "pressing_after": 0.4744,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9876296269871765,
+     "in_region(socket,home)": 0.9457073623977283,
+     "grasped(peg,right)": 0.9986588454912805,
+     "pressing(socket,left)": 0.47444077725443845,
+     "tcp_near(socket,left)": 0.9999931064133696
+    },
+    "final_shift_mm": [
+     -0.48,
+     5.71,
+     -0.0
+    ],
+    "tip_offset_mm": 3.43,
+    "force_after": {
+     "step_means": [
+      32.8,
+      32.75,
+      32.6,
+      32.49,
+      32.64,
+      32.42,
+      32.46,
+      32.45
+     ],
+     "end": 32.71,
+     "sustained": {
+      "1": 32.45,
+      "2": 32.45,
+      "3": 32.42,
+      "4": 32.42
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.46,
+     5.2,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.991227223233292,
+     "in_region(socket,home)": 0.9507519760602456,
+     "grasped(peg,right)": 0.9986588092897739,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6009,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 3.4100161955263886e-06,
+    "above(peg,socket)": 0.9914769979451519,
+    "in_region(socket,home)": 0.9820054053645364,
+    "grasped(peg,right)": 0.9994214676069255,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.87
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.06,
+     0.28,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.05,
+     -1.78,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.06,
+     -1.81,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.12,
+     4.38,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.52,
+     39.71,
+     39.39,
+     39.78,
+     39.78,
+     39.54,
+     39.71,
+     39.69
+    ],
+    "end": 39.68,
+    "sustained": {
+     "1": 39.68,
+     "2": 39.68,
+     "3": 39.54,
+     "4": 39.54
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.1,
+     5.65,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.93,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0394,
+    "pressing_after": 0.2879,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9866998896380426,
+     "in_region(socket,home)": 0.946338082495666,
+     "grasped(peg,right)": 0.9986804511572079,
+     "pressing(socket,left)": 0.2878624124998507,
+     "tcp_near(socket,left)": 0.9999933871323943
+    },
+    "final_shift_mm": [
+     -0.1,
+     5.65,
+     -0.0
+    ],
+    "tip_offset_mm": 3.54,
+    "force_after": {
+     "step_means": [
+      30.38,
+      30.3,
+      30.18,
+      30.34,
+      30.13,
+      30.08,
+      30.05,
+      30.04
+     ],
+     "end": 29.95,
+     "sustained": {
+      "1": 29.95,
+      "2": 29.95,
+      "3": 29.95,
+      "4": 29.95
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.09,
+     5.43,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9885392415561844,
+     "in_region(socket,home)": 0.9485185425139693,
+     "grasped(peg,right)": 0.9986804534486111,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6010,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.664251685935426e-08,
+    "above(peg,socket)": 0.9970157783272839,
+    "in_region(socket,home)": 0.981974215496744,
+    "grasped(peg,right)": 0.9994255928209381,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.28
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.06,
+     0.08,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.13,
+     -1.79,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.14,
+     -1.82,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     1.09,
+     3.88,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     41.56,
+     41.61,
+     41.36,
+     41.16,
+     41.34,
+     41.0,
+     41.02,
+     41.07
+    ],
+    "end": 41.65,
+    "sustained": {
+     "1": 41.07,
+     "2": 41.02,
+     "3": 41.0,
+     "4": 41.0
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.96,
+     5.24,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.02,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0406,
+    "pressing_after": 0.3631,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9874230590243247,
+     "in_region(socket,home)": 0.9503357898461198,
+     "grasped(peg,right)": 0.9987784626012155,
+     "pressing(socket,left)": 0.36314411711191885,
+     "tcp_near(socket,left)": 0.9999927341679963
+    },
+    "final_shift_mm": [
+     0.96,
+     5.24,
+     -0.0
+    ],
+    "tip_offset_mm": 3.46,
+    "force_after": {
+     "step_means": [
+      31.34,
+      31.37,
+      31.28,
+      31.2,
+      30.99,
+      31.19,
+      31.02,
+      31.02
+     ],
+     "end": 31.01,
+     "sustained": {
+      "1": 31.01,
+      "2": 31.01,
+      "3": 31.01,
+      "4": 30.99
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.96,
+     4.85,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9903176608432052,
+     "in_region(socket,home)": 0.9538732907126316,
+     "grasped(peg,right)": 0.9987784480762918,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6011,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 9.851618674727725e-07,
+    "above(peg,socket)": 0.9953486112295531,
+    "in_region(socket,home)": 0.982006945694193,
+    "grasped(peg,right)": 0.9994233002637714,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.95
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.07,
+     0.29,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.0,
+     -1.52,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.0,
+     -1.54,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.53,
+     3.66,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     37.23,
+     36.73,
+     36.88,
+     36.92,
+     37.05,
+     36.82,
+     37.03,
+     36.69
+    ],
+    "end": 37.4,
+    "sustained": {
+     "1": 36.69,
+     "2": 36.69,
+     "3": 36.69,
+     "4": 36.69
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.49,
+     4.81,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.35,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0334,
+    "pressing_after": 0.1744,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9841744596877193,
+     "in_region(socket,home)": 0.954233561217446,
+     "grasped(peg,right)": 0.9986349143289834,
+     "pressing(socket,left)": 0.1744342914179518,
+     "tcp_near(socket,left)": 0.9999921852731064
+    },
+    "final_shift_mm": [
+     -0.49,
+     4.81,
+     -0.0
+    ],
+    "tip_offset_mm": 3.8,
+    "force_after": {
+     "step_means": [
+      28.28,
+      28.06,
+      28.28,
+      28.08,
+      28.02,
+      28.16,
+      27.94,
+      28.02
+     ],
+     "end": 28.44,
+     "sustained": {
+      "1": 28.02,
+      "2": 27.94,
+      "3": 27.94,
+      "4": 27.94
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.48,
+     4.42,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9878010912077027,
+     "in_region(socket,home)": 0.9575267721859682,
+     "grasped(peg,right)": 0.9986349295691066,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6012,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.7620768062442949e-06,
+    "above(peg,socket)": 0.995690220592428,
+    "in_region(socket,home)": 0.9819930570692774,
+    "grasped(peg,right)": 0.999419936079797,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.84
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.03,
+     0.4,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.08,
+     -1.64,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.08,
+     -1.67,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.13,
+     1.18,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     37.35,
+     37.35,
+     37.21,
+     37.24,
+     37.06,
+     37.14,
+     37.02,
+     37.14
+    ],
+    "end": 37.62,
+    "sustained": {
+     "1": 37.14,
+     "2": 37.02,
+     "3": 37.02,
+     "4": 37.02
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.12,
+     2.36,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.17,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0315,
+    "pressing_after": 0.1738,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9713186047711271,
+     "in_region(socket,home)": 0.9714669298924199,
+     "grasped(peg,right)": 0.9984262982861654,
+     "pressing(socket,left)": 0.17378538292060236,
+     "tcp_near(socket,left)": 0.9999874456868639
+    },
+    "final_shift_mm": [
+     0.12,
+     2.36,
+     -0.0
+    ],
+    "tip_offset_mm": 4.72,
+    "force_after": {
+     "step_means": [
+      28.39,
+      28.3,
+      28.18,
+      28.1,
+      28.19,
+      27.93,
+      28.05,
+      28.08
+     ],
+     "end": 28.52,
+     "sustained": {
+      "1": 28.08,
+      "2": 28.05,
+      "3": 27.93,
+      "4": 27.93
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.13,
+     2.25,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.973431183804683,
+     "in_region(socket,home)": 0.9720826387574448,
+     "grasped(peg,right)": 0.9984262909773581,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6013,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 3.9352133154701985e-05,
+    "above(peg,socket)": 0.9941933103371102,
+    "in_region(socket,home)": 0.9819677257729926,
+    "grasped(peg,right)": 0.9994233249399052,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.15
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.02,
+     0.34,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.14,
+     -1.53,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.15,
+     -1.54,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.98,
+     4.55,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.53,
+     39.62,
+     39.33,
+     39.44,
+     39.35,
+     39.14,
+     39.04,
+     38.93
+    ],
+    "end": 38.28,
+    "sustained": {
+     "1": 38.28,
+     "2": 38.28,
+     "3": 38.28,
+     "4": 38.28
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.86,
+     5.81,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.3,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0328,
+    "pressing_after": 0.2792,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9872886302958506,
+     "in_region(socket,home)": 0.9447222658185157,
+     "grasped(peg,right)": 0.9987919767671813,
+     "pressing(socket,left)": 0.2791547078429853,
+     "tcp_near(socket,left)": 0.99999327436929
+    },
+    "final_shift_mm": [
+     0.86,
+     5.81,
+     -0.0
+    ],
+    "tip_offset_mm": 3.47,
+    "force_after": {
+     "step_means": [
+      30.06,
+      30.06,
+      30.01,
+      29.96,
+      29.92,
+      29.81,
+      29.89,
+      29.92
+     ],
+     "end": 30.17,
+     "sustained": {
+      "1": 29.92,
+      "2": 29.89,
+      "3": 29.81,
+      "4": 29.81
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.87,
+     5.47,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.98989804332195,
+     "in_region(socket,home)": 0.9481663766616633,
+     "grasped(peg,right)": 0.9987919668807486,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6014,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.4416615817802736e-07,
+    "above(peg,socket)": 0.993887046889877,
+    "in_region(socket,home)": 0.9819813357251085,
+    "grasped(peg,right)": 0.9994236130125136,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.36
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.04,
+     0.28,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.11,
+     -1.65,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.12,
+     -1.68,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.64,
+     3.57,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.41,
+     39.45,
+     39.48,
+     39.04,
+     39.16,
+     39.36,
+     38.95,
+     39.04
+    ],
+    "end": 38.88,
+    "sustained": {
+     "1": 38.88,
+     "2": 38.88,
+     "3": 38.88,
+     "4": 38.88
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.58,
+     4.8,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.55,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0484,
+    "pressing_after": 0.2398,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9857904529502763,
+     "in_region(socket,home)": 0.9543114430281247,
+     "grasped(peg,right)": 0.9986102234100889,
+     "pressing(socket,left)": 0.23982113885955408,
+     "tcp_near(socket,left)": 0.9999920928396488
+    },
+    "final_shift_mm": [
+     0.58,
+     4.8,
+     -0.0
+    ],
+    "tip_offset_mm": 3.64,
+    "force_after": {
+     "step_means": [
+      29.97,
+      30.04,
+      29.92,
+      29.93,
+      29.91,
+      29.8,
+      29.7,
+      29.76
+     ],
+     "end": 29.18,
+     "sustained": {
+      "1": 29.18,
+      "2": 29.18,
+      "3": 29.18,
+      "4": 29.18
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.57,
+     4.27,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9900476113217525,
+     "in_region(socket,home)": 0.95874754721534,
+     "grasped(peg,right)": 0.9986101987027176,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6015,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 8.829683802447086e-07,
+    "above(peg,socket)": 0.9973777911781514,
+    "in_region(socket,home)": 0.9819972407731625,
+    "grasped(peg,right)": 0.999420488049914,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.09
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.01,
+     0.33,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.0,
+     -1.46,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.0,
+     -1.48,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.24,
+     4.63,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     44.45,
+     44.12,
+     44.13,
+     43.87,
+     43.98,
+     43.92,
+     43.91,
+     43.66
+    ],
+    "end": 43.66,
+    "sustained": {
+     "1": 43.66,
+     "2": 43.66,
+     "3": 43.66,
+     "4": 43.66
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.21,
+     6.06,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.42,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0854,
+    "pressing_after": 0.4815,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9868027955397922,
+     "in_region(socket,home)": 0.9419921917076188,
+     "grasped(peg,right)": 0.9987979788159119,
+     "pressing(socket,left)": 0.48148877083034103,
+     "tcp_near(socket,left)": 0.9999930609487135
+    },
+    "final_shift_mm": [
+     -0.21,
+     6.06,
+     -0.0
+    ],
+    "tip_offset_mm": 3.53,
+    "force_after": {
+     "step_means": [
+      33.49,
+      33.53,
+      33.28,
+      33.51,
+      33.15,
+      33.35,
+      33.22,
+      32.98
+     ],
+     "end": 32.51,
+     "sustained": {
+      "1": 32.51,
+      "2": 32.51,
+      "3": 32.51,
+      "4": 32.51
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.19,
+     5.5,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9909114157895789,
+     "in_region(socket,home)": 0.9478022155494917,
+     "grasped(peg,right)": 0.9987979474486142,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6016,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.4011262344792996e-06,
+    "above(peg,socket)": 0.9948051863283873,
+    "in_region(socket,home)": 0.9819808479457273,
+    "grasped(peg,right)": 0.9994250929368225,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.12
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.04,
+     0.26,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.15,
+     -1.66,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.16,
+     -1.68,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.71,
+     4.22,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     38.17,
+     37.98,
+     37.91,
+     37.98,
+     37.66,
+     37.62,
+     37.7,
+     37.63
+    ],
+    "end": 37.29,
+    "sustained": {
+     "1": 37.29,
+     "2": 37.29,
+     "3": 37.29,
+     "4": 37.29
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.63,
+     5.49,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 21.2,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0232,
+    "pressing_after": 0.1765,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9853003130325289,
+     "in_region(socket,home)": 0.9479323703439659,
+     "grasped(peg,right)": 0.9988107408986067,
+     "pressing(socket,left)": 0.17647432260261292,
+     "tcp_near(socket,left)": 0.999993180137402
+    },
+    "final_shift_mm": [
+     0.63,
+     5.49,
+     -0.0
+    ],
+    "tip_offset_mm": 3.69,
+    "force_after": {
+     "step_means": [
+      28.37,
+      28.35,
+      28.27,
+      28.35,
+      28.23,
+      28.01,
+      28.14,
+      28.01
+     ],
+     "end": 27.99,
+     "sustained": {
+      "1": 27.99,
+      "2": 27.99,
+      "3": 27.99,
+      "4": 27.99
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.63,
+     5.01,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.989364757603056,
+     "in_region(socket,home)": 0.9525159055006922,
+     "grasped(peg,right)": 0.9988107534505841,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6017,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.5138901460497465e-08,
+    "above(peg,socket)": 0.990473830179226,
+    "in_region(socket,home)": 0.9819843939382293,
+    "grasped(peg,right)": 0.9994200773135649,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.03
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.05,
+     0.29,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.11,
+     -1.52,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.11,
+     -1.54,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.34,
+     3.86,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.36,
+     39.32,
+     39.38,
+     39.17,
+     39.33,
+     39.14,
+     38.94,
+     38.45
+    ],
+    "end": 38.58,
+    "sustained": {
+     "1": 38.45,
+     "2": 38.45,
+     "3": 38.45,
+     "4": 38.45
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.31,
+     5.12,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.61,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0493,
+    "pressing_after": 0.2426,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.984262371581976,
+     "in_region(socket,home)": 0.9514791187887042,
+     "grasped(peg,right)": 0.9986597385964628,
+     "pressing(socket,left)": 0.24263065637645187,
+     "tcp_near(socket,left)": 0.9999923407365849
+    },
+    "final_shift_mm": [
+     0.31,
+     5.12,
+     -0.0
+    ],
+    "tip_offset_mm": 3.8,
+    "force_after": {
+     "step_means": [
+      29.54,
+      29.52,
+      29.39,
+      29.45,
+      29.4,
+      29.34,
+      29.24,
+      29.23
+     ],
+     "end": 29.37,
+     "sustained": {
+      "1": 29.23,
+      "2": 29.23,
+      "3": 29.23,
+      "4": 29.23
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.31,
+     4.89,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9865375029276766,
+     "in_region(socket,home)": 0.9535629393975501,
+     "grasped(peg,right)": 0.9986596957444902,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6018,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 9.981268866976478e-08,
+    "above(peg,socket)": 0.9939473333051497,
+    "in_region(socket,home)": 0.982010789371128,
+    "grasped(peg,right)": 0.9994264303084953,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.35
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.09,
+     0.29,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.01,
+     -1.61,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.02,
+     -1.63,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.89,
+     3.19,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.68,
+     39.55,
+     39.38,
+     39.55,
+     39.42,
+     39.41,
+     39.12,
+     39.3
+    ],
+    "end": 39.66,
+    "sustained": {
+     "1": 39.3,
+     "2": 39.12,
+     "3": 39.12,
+     "4": 39.12
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.84,
+     4.49,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.49,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0475,
+    "pressing_after": 0.2241,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9834148584712793,
+     "in_region(socket,home)": 0.9569547537804528,
+     "grasped(peg,right)": 0.9985779925053399,
+     "pressing(socket,left)": 0.22410073944892067,
+     "tcp_near(socket,left)": 0.9999916246735603
+    },
+    "final_shift_mm": [
+     -0.84,
+     4.49,
+     -0.0
+    ],
+    "tip_offset_mm": 3.88,
+    "force_after": {
+     "step_means": [
+      29.84,
+      29.73,
+      29.79,
+      29.73,
+      29.6,
+      29.62,
+      29.6,
+      29.61
+     ],
+     "end": 28.91,
+     "sustained": {
+      "1": 28.91,
+      "2": 28.91,
+      "3": 28.91,
+      "4": 28.91
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.81,
+     4.01,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9880146174647825,
+     "in_region(socket,home)": 0.9607950986227854,
+     "grasped(peg,right)": 0.9985779983031193,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6019,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.212234447528493e-05,
+    "above(peg,socket)": 0.9903408276074857,
+    "in_region(socket,home)": 0.9820079066890026,
+    "grasped(peg,right)": 0.9994229544940118,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.05
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.05,
+     0.37,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.02,
+     -1.47,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.02,
+     -1.5,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.71,
+     4.68,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.32,
+     39.18,
+     39.24,
+     39.42,
+     39.2,
+     38.84,
+     38.44,
+     38.87
+    ],
+    "end": 39.5,
+    "sustained": {
+     "1": 38.87,
+     "2": 38.44,
+     "3": 38.44,
+     "4": 38.44
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.65,
+     5.87,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.11,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0329,
+    "pressing_after": 0.2844,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9870406973232528,
+     "in_region(socket,home)": 0.9441076842414298,
+     "grasped(peg,right)": 0.9986963423782521,
+     "pressing(socket,left)": 0.2843678239800239,
+     "tcp_near(socket,left)": 0.9999932564270411
+    },
+    "final_shift_mm": [
+     -0.65,
+     5.87,
+     -0.0
+    ],
+    "tip_offset_mm": 3.5,
+    "force_after": {
+     "step_means": [
+      30.21,
+      30.17,
+      30.13,
+      30.1,
+      30.12,
+      30.04,
+      30.02,
+      29.89
+     ],
+     "end": 30.02,
+     "sustained": {
+      "1": 29.89,
+      "2": 29.89,
+      "3": 29.89,
+      "4": 29.89
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.63,
+     5.41,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9904245747949106,
+     "in_region(socket,home)": 0.9486967766089623,
+     "grasped(peg,right)": 0.9986962828184882,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6020,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 4.1360763903319775e-05,
+    "above(peg,socket)": 0.9938987186162729,
+    "in_region(socket,home)": 0.9819924720239062,
+    "grasped(peg,right)": 0.9994209901745745,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 0.4
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.03,
+     0.34,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.01,
+     -1.53,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.01,
+     -1.56,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.23,
+     4.2,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     43.11,
+     42.91,
+     42.88,
+     42.6,
+     42.8,
+     42.63,
+     42.68,
+     42.6
+    ],
+    "end": 42.46,
+    "sustained": {
+     "1": 42.46,
+     "2": 42.46,
+     "3": 42.46,
+     "4": 42.46
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.2,
+     5.53,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.71,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.093,
+    "pressing_after": 0.4716,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9866826156659598,
+     "in_region(socket,home)": 0.9475036466208863,
+     "grasped(peg,right)": 0.9987727671955864,
+     "pressing(socket,left)": 0.4716278455119548,
+     "tcp_near(socket,left)": 0.9999924740133441
+    },
+    "final_shift_mm": [
+     -0.2,
+     5.53,
+     -0.0
+    ],
+    "tip_offset_mm": 3.54,
+    "force_after": {
+     "step_means": [
+      33.08,
+      33.13,
+      32.88,
+      32.91,
+      32.88,
+      32.92,
+      32.66,
+      32.73
+     ],
+     "end": 32.39,
+     "sustained": {
+      "1": 32.39,
+      "2": 32.39,
+      "3": 32.39,
+      "4": 32.39
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.18,
+     4.91,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9912340701171984,
+     "in_region(socket,home)": 0.9533958358464946,
+     "grasped(peg,right)": 0.998772738618965,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6021,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 3.743490406549199e-09,
+    "above(peg,socket)": 0.9951362679451046,
+    "in_region(socket,home)": 0.9819753760186014,
+    "grasped(peg,right)": 0.9994229081079726,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.02
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     -0.02,
+     0.27,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.09,
+     -1.54,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.1,
+     -1.57,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.61,
+     2.67,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     36.67,
+     36.58,
+     36.41,
+     36.51,
+     36.55,
+     36.29,
+     36.24,
+     36.44
+    ],
+    "end": 36.53,
+    "sustained": {
+     "1": 36.44,
+     "2": 36.24,
+     "3": 36.24,
+     "4": 36.24
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.55,
+     3.78,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.29,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0327,
+    "pressing_after": 0.1685,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.982499111494187,
+     "in_region(socket,home)": 0.9624496965505065,
+     "grasped(peg,right)": 0.9985489255221041,
+     "pressing(socket,left)": 0.16852761427291313,
+     "tcp_near(socket,left)": 0.9999904296805195
+    },
+    "final_shift_mm": [
+     0.55,
+     3.78,
+     -0.0
+    ],
+    "tip_offset_mm": 3.96,
+    "force_after": {
+     "step_means": [
+      28.2,
+      28.04,
+      28.19,
+      28.05,
+      27.99,
+      27.89,
+      28.1,
+      27.82
+     ],
+     "end": 28.12,
+     "sustained": {
+      "1": 27.82,
+      "2": 27.82,
+      "3": 27.82,
+      "4": 27.82
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.55,
+     3.36,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9868092442818766,
+     "in_region(socket,home)": 0.965404095807245,
+     "grasped(peg,right)": 0.9985489431375001,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6022,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 9.20086374311957e-08,
+    "above(peg,socket)": 0.9980259784381262,
+    "in_region(socket,home)": 0.9819808347623209,
+    "grasped(peg,right)": 0.9994241488533381,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 0.66
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     -0.05,
+     0.3,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.03,
+     -1.47,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.03,
+     -1.5,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     1.0,
+     4.63,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     42.5,
+     42.38,
+     42.21,
+     42.28,
+     42.19,
+     41.82,
+     41.75,
+     41.49
+    ],
+    "end": 39.37,
+    "sustained": {
+     "1": 39.37,
+     "2": 39.37,
+     "3": 39.37,
+     "4": 39.37
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.93,
+     5.93,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.37,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0696,
+    "pressing_after": 0.4464,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.987398941316312,
+     "in_region(socket,home)": 0.9434333422831152,
+     "grasped(peg,right)": 0.9986801328770134,
+     "pressing(socket,left)": 0.44638795230770806,
+     "tcp_near(socket,left)": 0.9999931595176252
+    },
+    "final_shift_mm": [
+     0.93,
+     5.93,
+     -0.0
+    ],
+    "tip_offset_mm": 3.46,
+    "force_after": {
+     "step_means": [
+      32.46,
+      32.32,
+      32.36,
+      32.36,
+      32.24,
+      32.28,
+      32.13,
+      32.12
+     ],
+     "end": 32.08,
+     "sustained": {
+      "1": 32.08,
+      "2": 32.08,
+      "3": 32.08,
+      "4": 32.08
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.92,
+     5.53,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9903925955185515,
+     "in_region(socket,home)": 0.9475889801377725,
+     "grasped(peg,right)": 0.9986800927344992,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6023,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 5.2160516634425225e-05,
+    "above(peg,socket)": 0.9923177627934775,
+    "in_region(socket,home)": 0.9820044837378943,
+    "grasped(peg,right)": 0.9994240307123967,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.64
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.03,
+     0.3,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.04,
+     -1.67,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.04,
+     -1.7,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.69,
+     3.27,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     40.17,
+     39.89,
+     40.05,
+     39.91,
+     39.97,
+     39.88,
+     39.76,
+     39.79
+    ],
+    "end": 39.6,
+    "sustained": {
+     "1": 39.6,
+     "2": 39.6,
+     "3": 39.6,
+     "4": 39.6
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.66,
+     4.67,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.55,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0484,
+    "pressing_after": 0.2484,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9824935400665471,
+     "in_region(socket,home)": 0.9554434138938935,
+     "grasped(peg,right)": 0.9985765025948887,
+     "pressing(socket,left)": 0.2484310899258652,
+     "tcp_near(socket,left)": 0.9999920087270835
+    },
+    "final_shift_mm": [
+     -0.66,
+     4.67,
+     -0.0
+    ],
+    "tip_offset_mm": 3.96,
+    "force_after": {
+     "step_means": [
+      29.58,
+      29.73,
+      29.57,
+      29.51,
+      29.49,
+      29.51,
+      29.32,
+      29.5
+     ],
+     "end": 29.97,
+     "sustained": {
+      "1": 29.5,
+      "2": 29.32,
+      "3": 29.32,
+      "4": 29.32
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.64,
+     4.33,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9860451882371677,
+     "in_region(socket,home)": 0.9582408604161803,
+     "grasped(peg,right)": 0.9985765120621141,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6024,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 1.6596005765256994e-05,
+    "above(peg,socket)": 0.994863078035602,
+    "in_region(socket,home)": 0.9819831417142931,
+    "grasped(peg,right)": 0.9994225369250453,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.1
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.04,
+     0.12,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.1,
+     -1.83,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.11,
+     -1.85,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.68,
+     4.32,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     43.68,
+     43.78,
+     43.74,
+     43.47,
+     43.11,
+     43.4,
+     43.18,
+     43.43
+    ],
+    "end": 43.23,
+    "sustained": {
+     "1": 43.23,
+     "2": 43.18,
+     "3": 43.18,
+     "4": 43.11
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.63,
+     5.66,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.8,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0955,
+    "pressing_after": 0.5445,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9879585658865724,
+     "in_region(socket,home)": 0.9462655287392516,
+     "grasped(peg,right)": 0.9986830109468847,
+     "pressing(socket,left)": 0.5445436744255354,
+     "tcp_near(socket,left)": 0.9999930368018162
+    },
+    "final_shift_mm": [
+     0.63,
+     5.66,
+     -0.0
+    ],
+    "tip_offset_mm": 3.39,
+    "force_after": {
+     "step_means": [
+      33.63,
+      33.72,
+      33.55,
+      33.54,
+      33.65,
+      33.4,
+      33.49,
+      33.29
+     ],
+     "end": 33.32,
+     "sustained": {
+      "1": 33.29,
+      "2": 33.29,
+      "3": 33.29,
+      "4": 33.29
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.63,
+     5.12,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9915705521557723,
+     "in_region(socket,home)": 0.9514455493940814,
+     "grasped(peg,right)": 0.9986830146860409,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6025,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.013914797943661e-05,
+    "above(peg,socket)": 0.9970199325776717,
+    "in_region(socket,home)": 0.9820044442385742,
+    "grasped(peg,right)": 0.9994246665164502,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 1.24
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.05,
+     0.36,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.02,
+     -1.5,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.02,
+     -1.52,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.51,
+     4.16,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     38.3,
+     38.21,
+     38.31,
+     38.27,
+     37.89,
+     37.88,
+     37.59,
+     37.74
+    ],
+    "end": 37.37,
+    "sustained": {
+     "1": 37.37,
+     "2": 37.37,
+     "3": 37.37,
+     "4": 37.37
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.47,
+     5.41,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 22.57,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0357,
+    "pressing_after": 0.1704,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9835501233326757,
+     "in_region(socket,home)": 0.948720251736522,
+     "grasped(peg,right)": 0.9986534921058456,
+     "pressing(socket,left)": 0.17039516329864884,
+     "tcp_near(socket,left)": 0.9999929087624893
+    },
+    "final_shift_mm": [
+     -0.47,
+     5.41,
+     -0.0
+    ],
+    "tip_offset_mm": 3.86,
+    "force_after": {
+     "step_means": [
+      28.61,
+      28.33,
+      28.4,
+      28.37,
+      28.45,
+      28.28,
+      28.26,
+      28.12
+     ],
+     "end": 27.86,
+     "sustained": {
+      "1": 27.86,
+      "2": 27.86,
+      "3": 27.86,
+      "4": 27.86
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.45,
+     4.92,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9881197239669379,
+     "in_region(socket,home)": 0.9532961021183954,
+     "grasped(peg,right)": 0.998653493113898,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6026,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 7.411617535313386e-06,
+    "above(peg,socket)": 0.990336918831773,
+    "in_region(socket,home)": 0.9819973066311845,
+    "grasped(peg,right)": 0.9994225310683664,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.06
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     -0.05,
+     0.0,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.08,
+     -2.08,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.08,
+     -2.11,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.3,
+     3.1,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.75,
+     40.27,
+     40.02,
+     40.23,
+     40.09,
+     39.93,
+     39.89,
+     39.83
+    ],
+    "end": 39.8,
+    "sustained": {
+     "1": 39.8,
+     "2": 39.8,
+     "3": 39.8,
+     "4": 39.8
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.28,
+     4.52,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.63,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0495,
+    "pressing_after": 0.228,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9833437125125741,
+     "in_region(socket,home)": 0.956761927232957,
+     "grasped(peg,right)": 0.9986321760105181,
+     "pressing(socket,left)": 0.22799179541029596,
+     "tcp_near(socket,left)": 0.9999923254278978
+    },
+    "final_shift_mm": [
+     -0.28,
+     4.52,
+     -0.0
+    ],
+    "tip_offset_mm": 3.88,
+    "force_after": {
+     "step_means": [
+      29.57,
+      29.54,
+      29.47,
+      29.44,
+      29.42,
+      29.44,
+      29.32,
+      29.23
+     ],
+     "end": 28.98,
+     "sustained": {
+      "1": 28.98,
+      "2": 28.98,
+      "3": 28.98,
+      "4": 28.98
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.26,
+     4.05,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9878240660807578,
+     "in_region(socket,home)": 0.9604911132082623,
+     "grasped(peg,right)": 0.9986322017696063,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6027,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 8.911480386952775e-09,
+    "above(peg,socket)": 0.9898464060008454,
+    "in_region(socket,home)": 0.9819699156515678,
+    "grasped(peg,right)": 0.9994231521227656,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 3.13
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.07,
+     0.26,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.15,
+     -1.62,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.16,
+     -1.65,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.79,
+     3.18,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     39.46,
+     39.41,
+     39.54,
+     39.22,
+     39.35,
+     38.83,
+     38.75,
+     38.68
+    ],
+    "end": 38.48,
+    "sustained": {
+     "1": 38.48,
+     "2": 38.48,
+     "3": 38.48,
+     "4": 38.48
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.73,
+     4.46,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 23.63,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.0495,
+    "pressing_after": 0.1777,
+    "pressing_after_robust": "false",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9847123825494026,
+     "in_region(socket,home)": 0.957212048473856,
+     "grasped(peg,right)": 0.9985993037119687,
+     "pressing(socket,left)": 0.17771537244257452,
+     "tcp_near(socket,left)": 0.9999915851172163
+    },
+    "final_shift_mm": [
+     0.73,
+     4.46,
+     -0.0
+    ],
+    "tip_offset_mm": 3.75,
+    "force_after": {
+     "step_means": [
+      29.61,
+      29.55,
+      29.39,
+      29.6,
+      29.42,
+      29.24,
+      29.41,
+      29.19
+     ],
+     "end": 28.01,
+     "sustained": {
+      "1": 28.01,
+      "2": 28.01,
+      "3": 28.01,
+      "4": 28.01
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.71,
+     3.95,
+     -0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.989114730059415,
+     "in_region(socket,home)": 0.9611936681617741,
+     "grasped(peg,right)": 0.9985992913625856,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6028,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 2.918660367084991e-05,
+    "above(peg,socket)": 0.9936714129559387,
+    "in_region(socket,home)": 0.9819981232510075,
+    "grasped(peg,right)": 0.9994237407651687,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.42
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.02,
+     0.31,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     -0.04,
+     -1.52,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     -0.04,
+     -1.54,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     -0.74,
+     4.83,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     42.14,
+     42.06,
+     41.93,
+     41.81,
+     41.89,
+     41.77,
+     41.82,
+     41.81
+    ],
+    "end": 42.38,
+    "sustained": {
+     "1": 41.81,
+     "2": 41.81,
+     "3": 41.77,
+     "4": 41.77
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     -0.7,
+     6.08,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": -0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 25.41,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.085,
+    "pressing_after": 0.4762,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9876721567282445,
+     "in_region(socket,home)": 0.9418182823128605,
+     "grasped(peg,right)": 0.9986899260446989,
+     "pressing(socket,left)": 0.4762324661343508,
+     "tcp_near(socket,left)": 0.9999932775631424
+    },
+    "final_shift_mm": [
+     -0.7,
+     6.08,
+     -0.0
+    ],
+    "tip_offset_mm": 3.42,
+    "force_after": {
+     "step_means": [
+      32.91,
+      32.77,
+      32.82,
+      32.74,
+      32.61,
+      32.65,
+      32.58,
+      32.52
+     ],
+     "end": 32.45,
+     "sustained": {
+      "1": 32.45,
+      "2": 32.45,
+      "3": 32.45,
+      "4": 32.45
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     -0.67,
+     5.58,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9911992086593068,
+     "in_region(socket,home)": 0.9470960518573868,
+     "grasped(peg,right)": 0.9986898571976675,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ },
+ {
+  "seed": 6029,
+  "start": {
+   "scores": {
+    "in_socket(peg)": 3.8373274557912396e-09,
+    "above(peg,socket)": 0.9928269185303655,
+    "in_region(socket,home)": 0.9819834646644316,
+    "grasped(peg,right)": 0.9994207913128692,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.0
+   },
+   "tip_offset_mm": 2.6
+  },
+  "phases": {
+   "forward": {
+    "shift_mm": [
+     0.05,
+     0.32,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "grasp": {
+    "shift_mm": [
+     0.1,
+     -1.51,
+     0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "approach": {
+    "shift_mm": [
+     0.11,
+     -1.53,
+     -0.0
+    ],
+    "tilt_deg": 0.0
+   },
+   "press": {
+    "shift_mm": [
+     0.38,
+     3.12,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "touched": true,
+    "step_means": [
+     44.31,
+     44.37,
+     44.06,
+     44.16,
+     43.39,
+     43.77,
+     43.2,
+     43.49
+    ],
+    "end": 43.38,
+    "sustained": {
+     "1": 43.38,
+     "2": 43.2,
+     "3": 43.2,
+     "4": 43.2
+    }
+   },
+   "extract": {
+    "shift_mm": [
+     0.36,
+     4.55,
+     -0.0
+    ],
+    "tilt_deg": 0.0,
+    "restored": true,
+    "stabilized": true,
+    "success": true,
+    "max_rise_mm": 0.0,
+    "max_tilt_deg": 0.0,
+    "min_step_mean_during": 26.85,
+    "pressing_robust_throughout": false,
+    "min_pressing_during": 0.1291,
+    "pressing_after": 0.5152,
+    "pressing_after_robust": "uncertain",
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9819225659656581,
+     "in_region(socket,home)": 0.9564836628520522,
+     "grasped(peg,right)": 0.9985736125119288,
+     "pressing(socket,left)": 0.5152053921191888,
+     "tcp_near(socket,left)": 0.9999909331110114
+    },
+    "final_shift_mm": [
+     0.36,
+     4.55,
+     -0.0
+    ],
+    "tip_offset_mm": 4.01,
+    "force_after": {
+     "step_means": [
+      33.34,
+      33.24,
+      33.21,
+      33.11,
+      33.11,
+      32.93,
+      33.09,
+      32.97
+     ],
+     "end": 32.98,
+     "sustained": {
+      "1": 32.97,
+      "2": 32.97,
+      "3": 32.93,
+      "4": 32.93
+     }
+    }
+   },
+   "withdraw": {
+    "shift_mm": [
+     0.36,
+     4.02,
+     0.0
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9872803184635742,
+     "in_region(socket,home)": 0.9606816721876654,
+     "grasped(peg,right)": 0.9985736056310126,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    }
+   }
+  },
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "max_tilt_deg": 0.0
+ }
+]

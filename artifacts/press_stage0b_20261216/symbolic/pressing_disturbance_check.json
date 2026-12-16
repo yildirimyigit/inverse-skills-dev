@@ -1,0 +1,150 @@
+{
+ "A_current": {
+  "plan": [
+   "grasp(peg,right)",
+   "approach(socket,left)",
+   "HOLE[pressing(socket,left)]",
+   "extract(peg,right)",
+   "withdraw(left)"
+  ],
+  "delegated": [
+   "pressing(socket,left)"
+  ],
+  "collateral": 0,
+  "cost": [
+   1,
+   0,
+   1,
+   1,
+   5
+  ],
+  "target": "pressing(socket,left)",
+  "fences": [
+   "grasped(peg,right)",
+   "in_region(socket,home)",
+   "in_socket(peg)",
+   "tcp_near(socket,left)"
+  ],
+  "predicted_states": [
+   {
+    "after": "grasp(peg,right)",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)"
+    ]
+   },
+   {
+    "after": "approach(socket,left)",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "HOLE[pressing(socket,left)]",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "pressing(socket,left)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "extract(peg,right)",
+    "state": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "pressing(socket,left)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "withdraw(left)",
+    "state": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)"
+    ]
+   }
+  ]
+ },
+ "B_disturbance": {
+  "plan": [
+   "grasp(peg,right)",
+   "approach(socket,left)",
+   "HOLE[pressing(socket,left)]",
+   "extract(peg,right)",
+   "withdraw(left)"
+  ],
+  "delegated": [
+   "pressing(socket,left)"
+  ],
+  "collateral": 1,
+  "cost": [
+   1,
+   1,
+   1,
+   1,
+   5
+  ],
+  "target": "pressing(socket,left)",
+  "fences": [
+   "grasped(peg,right)",
+   "in_region(socket,home)",
+   "in_socket(peg)",
+   "tcp_near(socket,left)"
+  ],
+  "predicted_states": [
+   {
+    "after": "grasp(peg,right)",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)"
+    ]
+   },
+   {
+    "after": "approach(socket,left)",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "HOLE[pressing(socket,left)]",
+    "state": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "pressing(socket,left)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "extract(peg,right)",
+    "state": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "tcp_near(socket,left)"
+    ]
+   },
+   {
+    "after": "withdraw(left)",
+    "state": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)"
+    ]
+   }
+  ]
+ },
+ "same_plan_and_spec": true
+}

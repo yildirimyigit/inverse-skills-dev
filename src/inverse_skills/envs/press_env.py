@@ -12,7 +12,7 @@ weight, so an unstabilized extraction lifts the socket), copied here. Two things
 
   * there is no rack: the reset puts the peg straight into the right hand (joint angles from the
     arm's inverse kinematics, the peg between the fingers, the gripper closed);
-  * the socket stands on a wider base plate, 120 x 360 mm, 10 mm thick (`base_half`); the walls
+  * the socket stands on a wider base plate, 120 x 440 mm, 10 mm thick (`base_half`); the walls
     and the hole are SocketPeg-v1's, and the whole socket still weighs 0.4 kg. The left hand
     presses on the plate, top-down, 120 mm from the peg's axis toward the left arm (PRESS_OFFSET).
     On SocketPeg-v1's 60 x 60 mm socket a top-down press does not fit: the hand's body reaches
@@ -72,9 +72,11 @@ PAD_X = PEG_HALF[0] + PAD_RADIUS
 # reaches toward the right arm: at 90 mm it grazed the right wrist (link7) in every calibration
 # scene (0-0.6 mm apart, up to 35 N of contact); at 120 mm the gap is 27-30 mm (Stage 0, PROTOCOL
 # §5c). The extraction can tip the socket about the plate's edge beyond the press point; the
-# press that prevents it is about (clip - weight) x 0.18 / (0.18 - 0.12) = 17 N for the clip's
-# 9.5 N, as for the first design (90 mm on a 280 mm plate, 16 N).
-BASE_HALF = (0.06, 0.18)
+# press that prevents it is about (clip - weight) x L / (L - 0.12) for half-length L: 17 N for the
+# clip's 9.5 N on Stage 0's 360 mm plate, 12 N on this 440 mm one (Stage 0b, PROTOCOL §0). The
+# mass stays 0.4 kg, so the weight (3.9 N) is still below the clip's grip and an unpressed
+# extraction still lifts the socket.
+BASE_HALF = (0.06, 0.22)
 # Where the left hand's TCP is when its closed fingertips (10 mm beyond the TCP) touch the plate:
 # relative to the socket's origin (the plate's bottom centre).
 PRESS_OFFSET = np.array([0.0, -0.12, FLOOR_TOP + 0.01])

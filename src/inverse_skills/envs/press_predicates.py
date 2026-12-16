@@ -21,10 +21,10 @@ means and the latest 10 ms. So a press must have lasted that many steps, and mus
 the end of the step: neither a contact spike from an impact nor a hand that has just let go can make
 the predicate true.
 
-Values marked CALIBRATED were set by the Stage 0 calibration on scenes 6000-6029 only, by the rules
-of artifacts/press_stage0_20261216/PROTOCOL.md §2 (scripts/press_stage0_calibrate.py --summarize;
+Values marked CALIBRATED were set by the Stage 0b calibration on scenes 6000-6029 only, by the rules
+of artifacts/press_stage0b_20261216/PROTOCOL.md §2 (scripts/press_stage0b_calibrate.py --summarize;
 calibration/values.json), and this file was frozen (its sha256 in calibration/frozen.json) before
-any evaluation scene was run.
+any evaluation scene was run. Stage 0's values (on the 360 mm plate) are in commit 0a04f3c.
 """
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ _INSERT_LATERAL = 0.005      # m of the tip's offset from the socket's axis that
 _INSERT_LATERAL_TEMP = 0.002
 _INSERT_DEPTH_TEMP = 0.004   # the depth term is 0 with the tip level with the walls' top
 # above(peg,socket): the tip within 1 cm of the socket's axis and at least 1 cm above the walls' top.
-_ABOVE_LATERAL = 0.01        # CALIBRATED (rule 7: the tip's offset is at most 4.5 mm, so the 10 mm floor)
+_ABOVE_LATERAL = 0.01        # CALIBRATED (rule 7: the tip's offset is at most 4.7 mm, so the 10 mm floor)
 _ABOVE_LATERAL_TEMP = 0.003
 _ABOVE_CLEARANCE = 0.01
 _ABOVE_HEIGHT_TEMP = 0.004
@@ -58,14 +58,15 @@ _GRASP_PINCH = 5.0
 _GRASP_PINCH_TEMP = 1.5
 # pressing(socket,left): the left TCP within _PRESS_ZONE (horizontally) of the press point, and the
 # sustained force (the smallest of the last PRESS_WINDOW step means) at least _PRESS_FORCE.
-# Calibration: presses up to 19.6 N let the socket rise (> 1 mm) in every scene, from 20.1 N none
-# did; the largest failing press anywhere within 20 mm of the press point was 29.6 N (20 mm toward
-# the plate's edge). Robustly true (score 0.8) at 1.25 x 29.6 = 37.0 N; robustly false at or below
-# 28.5 N. Impact spikes reach 88 N for one or two steps and 0 N over three.
-_PRESS_ZONE = 0.02           # CALIBRATED (rule 5: no left-hand contact at any K3 offset)
+# Calibration on the 440 mm plate: at the press point, presses up to 14.8 N let the socket rise
+# (> 1 mm), from 13.7 N up most did not; the largest failing press anywhere within 20 mm of the
+# press point was 15.6 N (20 mm toward the plate's edge). Robustly true (score 0.8) at 1.25 x 15.6 =
+# 19.5 N; robustly false at or below 15.0 N. Impact spikes reach 88 N for one step, 80 N over two
+# and 0 N over three. A 30 mm zone was refused: 30 mm inward the left arm touched the right arm.
+_PRESS_ZONE = 0.02           # CALIBRATED (rule 5: 20 mm; 30 and 40 mm refused by contact)
 _PRESS_ZONE_TEMP = 0.005     # CALIBRATED (rule 5)
-_PRESS_FORCE = 32.74         # N, CALIBRATED (rules 1, 3, 4)
-_PRESS_FORCE_TEMP = 6.17     # N, CALIBRATED (rule 4)
+_PRESS_FORCE = 17.21         # N, CALIBRATED (rules 1, 3, 4)
+_PRESS_FORCE_TEMP = 3.24     # N, CALIBRATED (rule 4)
 PRESS_WINDOW = 3             # control steps, CALIBRATED (rule 2)
 # tcp_near(socket,left): within 6 cm of the press point (the hover is 3 cm above it).
 _LEFT_NEAR = 0.06

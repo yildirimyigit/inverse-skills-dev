@@ -1,0 +1,97 @@
+{
+ "zones": {
+  "40": {
+   "F_fail_n": 28.63,
+   "W": 3,
+   "F_rt_n": 35.79,
+   "D_ref_mm": 20.0,
+   "F_fail_from": {
+    "seed": 6008,
+    "offset_mm": [
+     0.0,
+     -40.0
+    ],
+    "depth_mm": 5.0,
+    "max_rise_mm": 1.07,
+    "restored": true
+   },
+   "offsets_with_contact": [
+    [
+     0.0,
+     30.0
+    ]
+   ],
+   "offsets_where_12mm_fails": [],
+   "a_no_contact": false,
+   "b_press_works": true,
+   "c_D_ref_at_most_12mm": false,
+   "qualifies": false
+  },
+  "30": {
+   "F_fail_n": 21.03,
+   "W": 3,
+   "F_rt_n": 26.29,
+   "D_ref_mm": 12.0,
+   "F_fail_from": {
+    "seed": 6001,
+    "offset_mm": [
+     0.0,
+     -30.0
+    ],
+    "depth_mm": 5.0,
+    "max_rise_mm": 1.1,
+    "restored": true
+   },
+   "offsets_with_contact": [
+    [
+     0.0,
+     30.0
+    ]
+   ],
+   "offsets_where_12mm_fails": [],
+   "a_no_contact": false,
+   "b_press_works": true,
+   "c_D_ref_at_most_12mm": true,
+   "qualifies": false
+  },
+  "20": {
+   "F_fail_n": 15.57,
+   "W": 3,
+   "F_rt_n": 19.46,
+   "D_ref_mm": 8.0,
+   "F_fail_from": {
+    "seed": 6003,
+    "offset_mm": [
+     0.0,
+     -20.0
+    ],
+    "depth_mm": 3.0,
+    "max_rise_mm": 1.53,
+    "restored": true
+   },
+   "offsets_with_contact": [],
+   "offsets_where_12mm_fails": [],
+   "a_no_contact": true,
+   "b_press_works": true,
+   "c_D_ref_at_most_12mm": true,
+   "qualifies": true
+  }
+ },
+ "worst_no_press_sustained_by_window_n": {
+  "1": 87.51,
+  "2": 79.82,
+  "3": 0.0,
+  "4": 0.0
+ },
+ "_PRESS_ZONE": 0.02,
+ "_PRESS_ZONE_TEMP": 0.005,
+ "PRESS_WINDOW": 3,
+ "F_fail_n": 15.57,
+ "F_rt_n": 19.46,
+ "_PRESS_FORCE": 17.21,
+ "_PRESS_FORCE_TEMP": 3.24,
+ "D_ref_mm": 8.0,
+ "LEAD_m": 0.008,
+ "max_tip_offset_mm": 4.72,
+ "_ABOVE_LATERAL_mm": 10.0
+}

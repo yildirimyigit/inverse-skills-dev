@@ -1,0 +1,39 @@
+{
+ "by_lateral_step": {
+  "0.025": {
+   "episodes": 120,
+   "contact_rate": 0.025,
+   "target_rate": 0.0,
+   "contract_rate": 0.0,
+   "extractions_restored": 0,
+   "extractions_stabilized": 0,
+   "lead_m": 0.008
+  },
+  "0.01": {
+   "episodes": 120,
+   "contact_rate": 0.067,
+   "target_rate": 0.008,
+   "contract_rate": 0.008,
+   "extractions_restored": 1,
+   "extractions_stabilized": 1,
+   "lead_m": 0.008
+  },
+  "0.005": {
+   "episodes": 120,
+   "contact_rate": 0.125,
+   "target_rate": 0.067,
+   "contract_rate": 0.067,
+   "extractions_restored": 8,
+   "extractions_stabilized": 8,
+   "lead_m": 0.008
+  }
+ },
+ "qualifying": [],
+ "chosen_lateral_m": 0.005,
+ "STEP": [
+  0.005,
+  0.005,
+  0.025
+ ],
+ "fallback": true
+}

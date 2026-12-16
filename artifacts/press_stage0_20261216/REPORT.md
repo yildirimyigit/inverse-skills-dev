@@ -58,17 +58,24 @@ scenes. No training should start from the current state.
 
 **E4 by press depth** (50 scenes each; "ok" = extraction succeeded with the socket kept down):
 
-| Depth | Force at the handoff | `pressing` true / uncertain / false | Extractions ok | Socket rise (max) |
-|---|---|---|---|---|
-| 0–4 mm | 0–11 N | 0 / 0 / 250 | 0/250 | 1.6–7.7 mm |
-| 6 mm | 13–17 N | 0 / 0 / 50 | 50/50 | 0.8 mm |
-| 8 mm | 19–23 N | 0 / 35 / 15 | 50/50 | 0.2 mm |
-| 12 mm | 27–34 N | 47 / 3 / 0 | 50/50 | 0.2 mm |
-| 16 mm | 36–44 N | 50 / 0 / 0 | 50/50 | 0.0 mm |
-| 20 mm | 45–54 N | 50 / 0 / 0 | 50/50 | 0.0 mm |
+| Depth | Force at the handoff | Force after the lift | `pressing` true / uncertain / false | Extractions ok | Socket rise (max) |
+|---|---|---|---|---|---|
+| 0–4 mm | 0–20 N | 0–11 N | 0 / 0 / 250 | 0/250 | 1.6–7.7 mm |
+| 6 mm | 21–27 N | 13–17 N | 0 / 0 / 50 | 50/50 | 0.8 mm |
+| 8 mm | 27–33 N | 19–23 N | 0 / 35 / 15 | 50/50 | 0.2 mm |
+| 12 mm | 36–45 N | 27–34 N | 47 / 3 / 0 | 50/50 | 0.2 mm |
+| 16 mm | 45–54 N | 36–44 N | 50 / 0 / 0 | 50/50 | 0.0 mm |
+| 20 mm | 51–57 N | 45–54 N | 50 / 0 / 0 | 50/50 | 0.0 mm |
 
 `pressing` is **conservative**. It never says true when the extraction would fail. But 65
-robustly-false handoffs (6–8 mm, 13–23 N) also succeeded.
+robustly-false handoffs (6–8 mm, 21–29 N at the handoff) also succeeded.
+
+*Corrected 2026-12-16, after this report was committed (0a04f3c).* The first version had one force
+column, labelled "Force at the handoff". It held the force **after** the lift: the evaluation
+script records `sustained_n` after the extraction has run. The handoff column above is recovered
+exactly from the recorded `pressing` score at the handoff (score = 0.5(1 + tanh((F − 32.74)/6.17)),
+unsaturated in every row). No gate used that column, so no gate result changes. The data files are
+unchanged. The claim it supported in §5.1 is corrected there.
 
 ## 3. What was changed during calibration, and why
 
@@ -123,10 +130,14 @@ are kept unchanged.
   carried away. It needs to push to keep the socket *on the table*.
 - On the calibration scenes, presses up to 19.6 N (4 mm deep) let the socket rise 1.2–7.8 mm and
   drop back. From 20.1 N (6 mm) up, it stayed within 1 mm.
-- On the evaluation scenes, 6 mm presses gave only 13–17 N and still held. What holds the socket
+- ~~On the evaluation scenes, 6 mm presses gave only 13–17 N and still held. What holds the socket
   is the hand's stiffness, through how far its set-point sits below the surface, as well as its
   preload. So force alone is not a sharp boundary, and `pressing`, which reads force, is
-  conservative (§2).
+  conservative (§2).~~ *Corrected 2026-12-16 (see the note under the E4 table):* the 13–17 N was
+  the force after the lift. At the handoff, the evaluation's 6 mm presses gave 21–27 N and its 4 mm
+  presses 13–20 N. So the evaluation agrees with the calibration: at the press point, about 20 N
+  separates failure from success. `pressing` is conservative because its threshold (37 N) is set by
+  the zone's edge side (§5.2), not because force predicts poorly.
 
 **5.2 How much force is needed depends on where the hand presses.**
 - The socket tips about the plate's edge beyond the hand, so a press nearer that edge needs more

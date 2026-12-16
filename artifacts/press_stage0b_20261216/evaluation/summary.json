@@ -1,0 +1,337 @@
+{
+ "E1": {
+  "start_ok": 50,
+  "forward_ok": 50,
+  "scenes": 50,
+  "pass": true
+ },
+ "E2": {
+  "i_as_modelled": 38,
+  "i_differences": {
+   "after extract(peg,right): pressing(socket,left) measured uncertain": 12
+  },
+  "ii_restored": 50,
+  "iii_clear": 50,
+  "iv_forward_again": 50,
+  "v_stabilized": 50,
+  "scenes": 50,
+  "max_rise_mm": 0.01,
+  "max_final_shift_mm": 3.31,
+  "pass": false
+ },
+ "E3": {
+  "i_not_stabilized": 50,
+  "i_not_restored": 50,
+  "i_rise_mm": [
+   147.09,
+   147.48
+  ],
+  "ii_not_stabilized": 50,
+  "ii_not_restored": 0,
+  "ii_rise_mm": [
+   2.34,
+   4.17
+  ],
+  "scenes": [
+   50,
+   50
+  ],
+  "pass": true
+ },
+ "E4": {
+  "by_class": {
+   "robust_true": {
+    "handoffs": 255,
+    "restored": 255,
+    "stabilized": 255,
+    "both": 255
+   },
+   "uncertain": {
+    "handoffs": 40,
+    "restored": 40,
+    "stabilized": 38,
+    "both": 38
+   },
+   "robust_false": {
+    "handoffs": 205,
+    "restored": 205,
+    "stabilized": 11,
+    "both": 11
+   }
+  },
+  "by_depth": {
+   "0": {
+    "handoff_force_n": [
+     0.0,
+     0.0
+    ],
+    "pressing_true_uncertain_false": [
+     0,
+     0,
+     50
+    ],
+    "restored": 50,
+    "stabilized": 0,
+    "max_rise_mm": 4.17
+   },
+   "1": {
+    "handoff_force_n": [
+     2.07,
+     3.42
+    ],
+    "pressing_true_uncertain_false": [
+     0,
+     0,
+     50
+    ],
+    "restored": 50,
+    "stabilized": 0,
+    "max_rise_mm": 2.63
+   },
+   "2": {
+    "handoff_force_n": [
+     5.2,
+     10.16
+    ],
+    "pressing_true_uncertain_false": [
+     0,
+     0,
+     50
+    ],
+    "restored": 50,
+    "stabilized": 0,
+    "max_rise_mm": 1.5
+   },
+   "3": {
+    "handoff_force_n": [
+     9.47,
+     15.83
+    ],
+    "pressing_true_uncertain_false": [
+     0,
+     2,
+     48
+    ],
+    "restored": 50,
+    "stabilized": 4,
+    "max_rise_mm": 1.24
+   },
+   "4": {
+    "handoff_force_n": [
+     13.43,
+     20.71
+    ],
+    "pressing_true_uncertain_false": [
+     5,
+     38,
+     7
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": 0.89
+   },
+   "6": {
+    "handoff_force_n": [
+     19.56,
+     27.09
+    ],
+    "pressing_true_uncertain_false": [
+     50,
+     0,
+     0
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": 0.19
+   },
+   "8": {
+    "handoff_force_n": [
+     23.99,
+     34.34
+    ],
+    "pressing_true_uncertain_false": [
+     50,
+     0,
+     0
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": 0.01
+   },
+   "12": {
+    "handoff_force_n": [
+     35.38,
+     43.11
+    ],
+    "pressing_true_uncertain_false": [
+     50,
+     0,
+     0
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": 0.0
+   },
+   "16": {
+    "handoff_force_n": [
+     44.22,
+     53.68
+    ],
+    "pressing_true_uncertain_false": [
+     50,
+     0,
+     0
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": -0.0
+   },
+   "20": {
+    "handoff_force_n": [
+     53.15,
+     64.49
+    ],
+    "pressing_true_uncertain_false": [
+     50,
+     0,
+     0
+    ],
+    "restored": 50,
+    "stabilized": 50,
+    "max_rise_mm": -0.0
+   }
+  },
+  "i_restored_rate": 1.0,
+  "ii_stabilized_rate": 1.0,
+  "iii_robust_true_at_D_ref": 50,
+  "iv_pressing_robust_throughout": 150,
+  "iv_pressing_after_extract": {
+   "true": 188,
+   "uncertain": 44,
+   "false": 23
+  },
+  "pass": true
+ },
+ "E5": {
+  "restored": 50,
+  "stabilized": 0,
+  "scenes": 50,
+  "rise_mm": [
+   2.81,
+   4.84
+  ]
+ },
+ "E6": {
+  "episodes": 400,
+  "premature": 0,
+  "max_score_by_pattern": {
+   "at_touch": 0.0,
+   "rise": 0.0,
+   "light": 0.0072,
+   "bounce": 0.0
+  },
+  "pass": true
+ },
+ "E7": {
+  "episodes": 200,
+  "handoff_ok": 200,
+  "step": [
+   0.005,
+   0.005,
+   0.025
+  ],
+  "lead_m": 0.008,
+  "contact_rate": 0.105,
+  "target_rate": 0.02,
+  "i_contract_rate": 0.02,
+  "stops_with_a_fence_not_held": {},
+  "stop_steps": [
+   17,
+   23,
+   28,
+   31
+  ],
+  "ii_restored": 4,
+  "ii_stabilized": 4,
+  "ii_extractions": 4,
+  "episodes_with_a_fence_robustly_broken_at_some_step": 14,
+  "episodes_with_reward_above_minus_0.9": 8,
+  "pass": false
+ },
+ "E8": {
+  "scenes": 50,
+  "i_completed_with_goal": 50,
+  "ii_stabilized": 50,
+  "failed_steps": [],
+  "attempts_above_1": 0,
+  "divergences": {},
+  "uncertain": {
+   "after extract(peg,right): pressing(socket,left)": 14
+  },
+  "fences_broken": {},
+  "pressing_after_extract": {
+   "true": 36,
+   "uncertain": 14,
+   "false": 0
+  },
+  "force_before_extract_n": [
+   24.4,
+   36.48
+  ],
+  "hole_steps": [
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   14,
+   15
+  ],
+  "forward_again_ok": 50,
+  "clear": 50,
+  "pass": true
+ }
+}
