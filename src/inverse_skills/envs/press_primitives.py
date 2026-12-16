@@ -40,7 +40,9 @@ TRAVEL_Z = 0.25           # the right hand's travel height
 HALF_OPEN = 0.2           # gripper command for a 40 mm opening, clear of the peg
 PEG_GRASP_BELOW_TOP = 0.02    # the regrasp: the right hand grips the inserted peg this far below its top
 LIFT = 0.15               # extract: the right hand rises this far, straight up
-HOVER = 0.03              # approach: the left TCP this far above the press point
+HOVER = 0.005             # approach: the left TCP this far above the press point. 5 mm since Stage 0c
+                          # (artifacts/press_stage0c_20261216/PROTOCOL.md §0): from Stage 0b's 30 mm,
+                          # random exploration rarely pressed (2%); Stage 0b's runs used 30 mm (04ca356)
 WITHDRAW_UP = 0.06        # withdraw: the left hand first rises this far, then returns to rest
 INSERT_SCALE = 0.15       # the forward's push-down: the set-point leads the hand by at most 15 mm
                           # (at 50 mm the arm lagged sideways, the tip landed 6 mm off the hole's

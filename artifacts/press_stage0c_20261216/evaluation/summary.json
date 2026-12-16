@@ -1,0 +1,266 @@
+{
+ "E1": {
+  "scenes": 50,
+  "start_ok": 50,
+  "forward_ok": 50,
+  "pass": true
+ },
+ "E2": {
+  "scenes": 50,
+  "i_a_boolean_agreement": 50,
+  "i_a_boolean_differences": {},
+  "i_b_robust_as_modelled": 50,
+  "i_b_robust_differences": {},
+  "uncertain_by_step": {
+   "after extract(peg,right): pressing(socket,left)": 6
+  },
+  "exception_pressing_after_extract": {
+   "robust": {
+    "true": 44,
+    "uncertain": 6
+   },
+   "boolean_true": 50,
+   "score_range": [
+    0.72,
+    0.97
+   ]
+  },
+  "ii_restored": 50,
+  "iii_clear": 50,
+  "iv_forward_again": 50,
+  "v_stabilized": 50,
+  "max_rise_mm": 0.0,
+  "hover_gap_mm": [
+   4.53,
+   4.82
+  ],
+  "press_force_n": [
+   25.66,
+   33.2
+  ],
+  "max_final_sideways_shift_mm": 3.36,
+  "pass": true
+ },
+ "S": {
+  "S0_no_support": {
+   "scenes": 50,
+   "restored": 0,
+   "stabilized": 0,
+   "rise_mm": [
+    147.12,
+    147.46
+   ],
+   "tilt_deg": [
+    1.28,
+    1.66
+   ],
+   "gap_at_handoff_mm": [
+    229.93,
+    229.93
+   ],
+   "pressing_at_handoff": {
+    "false": 50
+   },
+   "force_at_handoff_n": [
+    0.0,
+    0.0
+   ],
+   "max_press_force_during_lift_n": [
+    0.0,
+    0.0
+   ]
+  },
+  "S1_hover": {
+   "scenes": 50,
+   "restored": 50,
+   "stabilized": 0,
+   "rise_mm": [
+    15.74,
+    17.96
+   ],
+   "tilt_deg": [
+    4.1,
+    4.68
+   ],
+   "gap_at_handoff_mm": [
+    4.53,
+    4.82
+   ],
+   "pressing_at_handoff": {
+    "false": 50
+   },
+   "force_at_handoff_n": [
+    0.0,
+    0.0
+   ],
+   "max_press_force_during_lift_n": [
+    14.41,
+    16.08
+   ]
+  },
+  "S2_rest": {
+   "scenes": 50,
+   "restored": 50,
+   "stabilized": 0,
+   "rise_mm": [
+    2.39,
+    4.14
+   ],
+   "tilt_deg": [
+    0.62,
+    1.08
+   ],
+   "gap_at_handoff_mm": [
+    -0.48,
+    -0.43
+   ],
+   "pressing_at_handoff": {
+    "false": 50
+   },
+   "force_at_handoff_n": [
+    0.0,
+    0.0
+   ],
+   "max_press_force_during_lift_n": [
+    6.37,
+    6.67
+   ]
+  },
+  "S3_press": {
+   "scenes": 50,
+   "restored": 50,
+   "stabilized": 50,
+   "rise_mm": [
+    0.0,
+    0.0
+   ],
+   "tilt_deg": [
+    0.0,
+    0.0
+   ],
+   "gap_at_handoff_mm": [
+    -0.41,
+    -0.4
+   ],
+   "pressing_at_handoff": {
+    "true": 50
+   },
+   "force_at_handoff_n": [
+    25.66,
+    33.2
+   ],
+   "max_press_force_during_lift_n": [
+    19.87,
+    23.64
+   ]
+  },
+  "pass": true
+ },
+ "E7": {
+  "episodes": 200,
+  "handoff_ok": 200,
+  "contact_rate": 0.69,
+  "target_rate": 0.265,
+  "i_contract_rate": 0.265,
+  "stops_with_a_fence_not_held": {},
+  "stop_steps": [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   7,
+   7,
+   8,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   11,
+   12,
+   13,
+   15,
+   15,
+   16,
+   16,
+   17,
+   17,
+   18,
+   20,
+   21,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   23,
+   24,
+   25,
+   26,
+   28,
+   28,
+   28,
+   28,
+   29,
+   30,
+   30,
+   32,
+   34,
+   34,
+   35,
+   39
+  ],
+  "force_at_valid_stops_n": [
+   19.59,
+   34.25
+  ],
+  "ii_extractions": 53,
+  "ii_restored": 53,
+  "ii_stabilized": 53,
+  "rise_after_valid_stops_mm": [
+   0.0,
+   0.08
+  ],
+  "episodes_with_a_fence_robustly_broken_at_some_step": 0,
+  "episodes_with_reward_above_minus_0.9": 73,
+  "pass": true
+ },
+ "E8": {
+  "scenes": 50,
+  "i_completed_with_goal": 50,
+  "ii_stabilized": 50,
+  "iii_no_divergence": 50,
+  "divergences": {},
+  "uncertain_by_step": {
+   "after extract(peg,right): pressing(socket,left)": 5
+  },
+  "pressing_after_extract": {
+   "true": 45,
+   "uncertain": 5
+  },
+  "fences_broken": {},
+  "failed_steps": [],
+  "attempts_above_1": 0,
+  "forward_again_ok": 50,
+  "clear": 50,
+  "hole_steps": [
+   5,
+   5
+  ],
+  "force_before_extract_n": [
+   19.91,
+   34.39
+  ],
+  "max_rise_mm": 0.0,
+  "pass": true
+ },
+ "all_pass": true
+}

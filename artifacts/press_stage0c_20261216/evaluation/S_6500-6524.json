@@ -1,0 +1,5202 @@
+[
+ {
+  "seed": 6500,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.15,
+   -2.86,
+   145.92
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.12,
+  "max_tilt_deg": 1.51,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9801963734802049,
+   "above(peg,socket)": 2.41758058017183e-10,
+   "in_region(socket,home)": 1.1557532708650342e-11,
+   "grasped(peg,right)": 0.9983078518299424,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6500,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.53,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.71,
+  "final_shift_mm": [
+   -0.06,
+   3.69,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.96,
+  "max_tilt_deg": 4.68,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8135632000478694,
+   "in_region(socket,home)": 0.9631183374696437,
+   "grasped(peg,right)": 0.9983083508391194,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999732083685159
+  }
+ },
+ {
+  "seed": 6500,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.55,
+  "final_shift_mm": [
+   0.01,
+   1.44,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.68,
+  "max_tilt_deg": 0.96,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9211233411877087,
+   "in_region(socket,home)": 0.9761511357951244,
+   "grasped(peg,right)": 0.9983312211873453,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999893203700415
+  }
+ },
+ {
+  "seed": 6500,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9983,
+   "force": {
+    "step_means": [
+     28.14,
+     27.81,
+     27.78,
+     27.85,
+     27.78,
+     27.72,
+     27.63,
+     27.57
+    ],
+    "end": 27.71,
+    "sustained": {
+     "1": 27.57,
+     "2": 27.57,
+     "3": 27.57,
+     "4": 27.57
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 19.87,
+  "final_shift_mm": [
+   0.18,
+   1.92,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 13.32,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0833,
+  "pressing_after": 0.7605,
+  "pressing_after_robust": "uncertain",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9716060740621585,
+   "in_region(socket,home)": 0.9737905874592867,
+   "grasped(peg,right)": 0.9983953868807587,
+   "pressing(socket,left)": 0.7604610175503891,
+   "tcp_near(socket,left)": 0.9999918844693798
+  }
+ },
+ {
+  "seed": 6501,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.02,
+   -2.82,
+   145.77
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.42,
+  "max_tilt_deg": 1.62,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9788354533646169,
+   "above(peg,socket)": 2.2447693703853133e-10,
+   "in_region(socket,home)": 1.1899092822176272e-11,
+   "grasped(peg,right)": 0.9982832949101688,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6501,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.74,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.96,
+  "final_shift_mm": [
+   -0.17,
+   3.53,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.35,
+  "max_tilt_deg": 4.52,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8049709027653185,
+   "in_region(socket,home)": 0.9641929509036222,
+   "grasped(peg,right)": 0.9982864802601981,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999736092588345
+  }
+ },
+ {
+  "seed": 6501,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.46,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.56,
+  "final_shift_mm": [
+   -0.34,
+   1.49,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 4.14,
+  "max_tilt_deg": 1.08,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9156071286346616,
+   "in_region(socket,home)": 0.9759249795379552,
+   "grasped(peg,right)": 0.9983039216750063,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999893486831093
+  }
+ },
+ {
+  "seed": 6501,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     32.1,
+     32.15,
+     32.06,
+     31.88,
+     31.82,
+     31.8,
+     31.75,
+     31.74
+    ],
+    "end": 32.25,
+    "sustained": {
+     "1": 31.74,
+     "2": 31.74,
+     "3": 31.74,
+     "4": 31.74
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.55,
+  "final_shift_mm": [
+   0.42,
+   2.28,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.14,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2183,
+  "pressing_after": 0.9348,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9728194702463984,
+   "in_region(socket,home)": 0.971892745825018,
+   "grasped(peg,right)": 0.9984055870407209,
+   "pressing(socket,left)": 0.9348409904347021,
+   "tcp_near(socket,left)": 0.9999919967039659
+  }
+ },
+ {
+  "seed": 6502,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.01,
+   -2.68,
+   145.84
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.29,
+  "max_tilt_deg": 1.66,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9821490303272328,
+   "above(peg,socket)": 4.5728676401068924e-10,
+   "in_region(socket,home)": 1.174810249082725e-11,
+   "grasped(peg,right)": 0.9983178835332525,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6502,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.69,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.63,
+  "final_shift_mm": [
+   -0.28,
+   3.85,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.88,
+  "max_tilt_deg": 4.14,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.7564223291315604,
+   "in_region(socket,home)": 0.9619468394488495,
+   "grasped(peg,right)": 0.9983358585025787,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999732557814849
+  }
+ },
+ {
+  "seed": 6502,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.44,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.46,
+  "final_shift_mm": [
+   -0.13,
+   1.41,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.06,
+  "max_tilt_deg": 0.8,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9307016080918082,
+   "in_region(socket,home)": 0.9763134469217796,
+   "grasped(peg,right)": 0.9983398411792914,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999900496995429
+  }
+ },
+ {
+  "seed": 6502,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     29.65,
+     29.82,
+     29.78,
+     29.78,
+     29.55,
+     29.87,
+     29.64,
+     29.52
+    ],
+    "end": 29.55,
+    "sustained": {
+     "1": 29.52,
+     "2": 29.52,
+     "3": 29.52,
+     "4": 29.52
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 21.28,
+  "final_shift_mm": [
+   0.05,
+   2.34,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.34,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1452,
+  "pressing_after": 0.8794,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.972585472202717,
+   "in_region(socket,home)": 0.9715860679263325,
+   "grasped(peg,right)": 0.9984144536009113,
+   "pressing(socket,left)": 0.8794057765235272,
+   "tcp_near(socket,left)": 0.9999919041131506
+  }
+ },
+ {
+  "seed": 6503,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.05,
+   -2.51,
+   145.84
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.21,
+  "max_tilt_deg": 1.28,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9771143304386659,
+   "above(peg,socket)": 3.0141089624180495e-10,
+   "in_region(socket,home)": 1.1733725102658354e-11,
+   "grasped(peg,right)": 0.9983055319306828,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6503,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.61,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.44,
+  "final_shift_mm": [
+   0.14,
+   3.62,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.52,
+  "max_tilt_deg": 4.57,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.822578265111404,
+   "in_region(socket,home)": 0.9635873514212717,
+   "grasped(peg,right)": 0.998308917194934,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999740344658319
+  }
+ },
+ {
+  "seed": 6503,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.51,
+  "final_shift_mm": [
+   0.17,
+   1.46,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.67,
+  "max_tilt_deg": 0.96,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9275134897323711,
+   "in_region(socket,home)": 0.9760664846252975,
+   "grasped(peg,right)": 0.9983289197430245,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999895899630459
+  }
+ },
+ {
+  "seed": 6503,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     29.63,
+     29.65,
+     29.6,
+     29.18,
+     29.35,
+     29.41,
+     29.13,
+     29.48
+    ],
+    "end": 30.08,
+    "sustained": {
+     "1": 29.48,
+     "2": 29.13,
+     "3": 29.13,
+     "4": 29.13
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.7,
+  "final_shift_mm": [
+   -0.17,
+   2.17,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 13.87,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1126,
+  "pressing_after": 0.7328,
+  "pressing_after_robust": "uncertain",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9685565738616111,
+   "in_region(socket,home)": 0.9724858088346421,
+   "grasped(peg,right)": 0.9983819438364733,
+   "pressing(socket,left)": 0.7327621199038337,
+   "tcp_near(socket,left)": 0.9999919347440054
+  }
+ },
+ {
+  "seed": 6504,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.06,
+   -2.71,
+   145.79
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.35,
+  "max_tilt_deg": 1.6,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9800078784985051,
+   "above(peg,socket)": 2.2966972768045935e-10,
+   "in_region(socket,home)": 1.1848522163404596e-11,
+   "grasped(peg,right)": 0.9982728554504818,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6504,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.64,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.99,
+  "final_shift_mm": [
+   0.27,
+   3.67,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.41,
+  "max_tilt_deg": 4.54,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8086566081620574,
+   "in_region(socket,home)": 0.9632336987789001,
+   "grasped(peg,right)": 0.9982763319146382,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999734854244202
+  }
+ },
+ {
+  "seed": 6504,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.48,
+  "final_shift_mm": [
+   0.29,
+   1.46,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 4.12,
+  "max_tilt_deg": 1.07,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9251405225077438,
+   "in_region(socket,home)": 0.9760681032442942,
+   "grasped(peg,right)": 0.9982956685384556,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999894921901558
+  }
+ },
+ {
+  "seed": 6504,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9993,
+   "force": {
+    "step_means": [
+     30.13,
+     30.13,
+     30.07,
+     30.03,
+     29.8,
+     29.34,
+     29.02,
+     29.56
+    ],
+    "end": 29.87,
+    "sustained": {
+     "1": 29.56,
+     "2": 29.02,
+     "3": 29.02,
+     "4": 29.02
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 21.44,
+  "final_shift_mm": [
+   -0.62,
+   3.2,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.58,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1646,
+  "pressing_after": 0.9017,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9821427265119256,
+   "in_region(socket,home)": 0.9664588636596914,
+   "grasped(peg,right)": 0.998483830510795,
+   "pressing(socket,left)": 0.9017068399764903,
+   "tcp_near(socket,left)": 0.9999932472152568
+  }
+ },
+ {
+  "seed": 6505,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.09,
+   -2.61,
+   145.84
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.23,
+  "max_tilt_deg": 1.53,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9801691546691889,
+   "above(peg,socket)": 4.4047726577289836e-10,
+   "in_region(socket,home)": 1.1743994665636137e-11,
+   "grasped(peg,right)": 0.9983212285951817,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6505,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.59,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.27,
+  "final_shift_mm": [
+   -0.3,
+   3.73,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.5,
+  "max_tilt_deg": 4.3,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8122767777538347,
+   "in_region(socket,home)": 0.962802261585168,
+   "grasped(peg,right)": 0.998325632014246,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999736593106263
+  }
+ },
+ {
+  "seed": 6505,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.54,
+  "final_shift_mm": [
+   -0.29,
+   1.43,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.97,
+  "max_tilt_deg": 0.77,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9288807889350712,
+   "in_region(socket,home)": 0.9761840864565652,
+   "grasped(peg,right)": 0.9983416122461692,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999897354907434
+  }
+ },
+ {
+  "seed": 6505,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9991,
+   "force": {
+    "step_means": [
+     28.99,
+     29.11,
+     29.1,
+     28.44,
+     29.0,
+     28.8,
+     28.74,
+     28.57
+    ],
+    "end": 28.63,
+    "sustained": {
+     "1": 28.57,
+     "2": 28.57,
+     "3": 28.57,
+     "4": 28.57
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.59,
+  "final_shift_mm": [
+   0.52,
+   3.25,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 13.84,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1112,
+  "pressing_after": 0.7508,
+  "pressing_after_robust": "uncertain",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9768238290492393,
+   "in_region(socket,home)": 0.9660979118205258,
+   "grasped(peg,right)": 0.998498222269506,
+   "pressing(socket,left)": 0.7507674398491062,
+   "tcp_near(socket,left)": 0.9999932255548342
+  }
+ },
+ {
+  "seed": 6506,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.08,
+   -2.54,
+   145.83
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.24,
+  "max_tilt_deg": 1.36,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9778698469626961,
+   "above(peg,socket)": 4.991885238503357e-10,
+   "in_region(socket,home)": 1.1754486273218845e-11,
+   "grasped(peg,right)": 0.9983218321531244,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6506,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.61,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.89,
+  "final_shift_mm": [
+   -0.26,
+   3.9,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.6,
+  "max_tilt_deg": 4.33,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8105491523921313,
+   "in_region(socket,home)": 0.9615911958884564,
+   "grasped(peg,right)": 0.9983199823024241,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999730996406597
+  }
+ },
+ {
+  "seed": 6506,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.56,
+  "final_shift_mm": [
+   -0.27,
+   1.45,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.81,
+  "max_tilt_deg": 0.73,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9296523297205155,
+   "in_region(socket,home)": 0.9761276914345023,
+   "grasped(peg,right)": 0.9983460918099855,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999897271903538
+  }
+ },
+ {
+  "seed": 6506,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9991,
+   "force": {
+    "step_means": [
+     29.25,
+     29.18,
+     29.15,
+     29.06,
+     29.04,
+     29.16,
+     28.95,
+     28.99
+    ],
+    "end": 28.54,
+    "sustained": {
+     "1": 28.54,
+     "2": 28.54,
+     "3": 28.54,
+     "4": 28.54
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.74,
+  "final_shift_mm": [
+   0.43,
+   2.16,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 13.92,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1158,
+  "pressing_after": 0.8038,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.967463179271371,
+   "in_region(socket,home)": 0.9725722371929308,
+   "grasped(peg,right)": 0.9983946007594342,
+   "pressing(socket,left)": 0.8037616483612939,
+   "tcp_near(socket,left)": 0.99999176663218
+  }
+ },
+ {
+  "seed": 6507,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.01,
+   -2.52,
+   145.8
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.38,
+  "max_tilt_deg": 1.45,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9791378766463156,
+   "above(peg,socket)": 5.826000237796336e-10,
+   "in_region(socket,home)": 1.1845857628145495e-11,
+   "grasped(peg,right)": 0.9983190112132936,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6507,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.73,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.12,
+  "final_shift_mm": [
+   0.38,
+   3.83,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.8,
+  "max_tilt_deg": 4.12,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8012713031253385,
+   "in_region(socket,home)": 0.9621285365323599,
+   "grasped(peg,right)": 0.9983293596735898,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999735035246266
+  }
+ },
+ {
+  "seed": 6507,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.46,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.59,
+  "final_shift_mm": [
+   0.15,
+   1.4,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.6,
+  "max_tilt_deg": 0.68,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9307803740522265,
+   "in_region(socket,home)": 0.9763332617616943,
+   "grasped(peg,right)": 0.9983400529300065,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999900875809877
+  }
+ },
+ {
+  "seed": 6507,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9995,
+   "force": {
+    "step_means": [
+     31.41,
+     31.52,
+     31.39,
+     30.86,
+     30.68,
+     30.84,
+     30.82,
+     30.77
+    ],
+    "end": 29.93,
+    "sustained": {
+     "1": 29.93,
+     "2": 29.93,
+     "3": 29.93,
+     "4": 29.93
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.0,
+  "final_shift_mm": [
+   -0.29,
+   2.86,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": -0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.08,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2116,
+  "pressing_after": 0.929,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9725110912065175,
+   "in_region(socket,home)": 0.9685579128565505,
+   "grasped(peg,right)": 0.9984602182894797,
+   "pressing(socket,left)": 0.929035967823569,
+   "tcp_near(socket,left)": 0.9999925138785721
+  }
+ },
+ {
+  "seed": 6508,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.04,
+   -2.6,
+   145.77
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.4,
+  "max_tilt_deg": 1.65,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9798057087586298,
+   "above(peg,socket)": 5.869459918095288e-10,
+   "in_region(socket,home)": 1.1900314067503359e-11,
+   "grasped(peg,right)": 0.9983057958240564,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6508,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.76,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.41,
+  "final_shift_mm": [
+   -0.27,
+   3.76,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.78,
+  "max_tilt_deg": 4.11,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.776397546453266,
+   "in_region(socket,home)": 0.9626036281150309,
+   "grasped(peg,right)": 0.9983213457596447,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999738147094795
+  }
+ },
+ {
+  "seed": 6508,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.45,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.51,
+  "final_shift_mm": [
+   -0.19,
+   1.46,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.51,
+  "max_tilt_deg": 0.65,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9252291686671581,
+   "in_region(socket,home)": 0.9760470398016736,
+   "grasped(peg,right)": 0.9983253080579617,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999900292162527
+  }
+ },
+ {
+  "seed": 6508,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9993,
+   "force": {
+    "step_means": [
+     31.2,
+     31.23,
+     31.01,
+     31.06,
+     30.93,
+     31.01,
+     30.94,
+     30.84
+    ],
+    "end": 30.66,
+    "sustained": {
+     "1": 30.66,
+     "2": 30.66,
+     "3": 30.66,
+     "4": 30.66
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.56,
+  "final_shift_mm": [
+   0.22,
+   2.2,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.52,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2605,
+  "pressing_after": 0.9456,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9675731908747476,
+   "in_region(socket,home)": 0.9723210166931164,
+   "grasped(peg,right)": 0.9983870967933146,
+   "pressing(socket,left)": 0.9455716619673005,
+   "tcp_near(socket,left)": 0.9999914033303997
+  }
+ },
+ {
+  "seed": 6509,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.03,
+   -2.78,
+   145.85
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.25,
+  "max_tilt_deg": 1.51,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9796136189957856,
+   "above(peg,socket)": 2.6219820759010304e-10,
+   "in_region(socket,home)": 1.171501784469342e-11,
+   "grasped(peg,right)": 0.9982980598308353,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6509,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.62,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.49,
+  "final_shift_mm": [
+   0.16,
+   3.52,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.67,
+  "max_tilt_deg": 4.61,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8098040562577007,
+   "in_region(socket,home)": 0.9642962267776671,
+   "grasped(peg,right)": 0.9982970556961295,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999739119506568
+  }
+ },
+ {
+  "seed": 6509,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.48,
+  "final_shift_mm": [
+   0.19,
+   1.67,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.85,
+  "max_tilt_deg": 1.0,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.908740574643904,
+   "in_region(socket,home)": 0.9750712530704064,
+   "grasped(peg,right)": 0.99832248403393,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999889537409179
+  }
+ },
+ {
+  "seed": 6509,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9992,
+   "force": {
+    "step_means": [
+     29.18,
+     29.28,
+     29.18,
+     29.2,
+     29.04,
+     28.82,
+     28.86,
+     28.93
+    ],
+    "end": 28.76,
+    "sustained": {
+     "1": 28.76,
+     "2": 28.76,
+     "3": 28.76,
+     "4": 28.76
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.82,
+  "final_shift_mm": [
+   -0.17,
+   2.3,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": -0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.28,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1407,
+  "pressing_after": 0.7629,
+  "pressing_after_robust": "uncertain",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.973166412706777,
+   "in_region(socket,home)": 0.9717921041356409,
+   "grasped(peg,right)": 0.9984113487256923,
+   "pressing(socket,left)": 0.7629195789800995,
+   "tcp_near(socket,left)": 0.9999922279367512
+  }
+ },
+ {
+  "seed": 6510,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.09,
+   -2.6,
+   145.77
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.45,
+  "max_tilt_deg": 1.58,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9781077067034689,
+   "above(peg,socket)": 2.2159718504610737e-10,
+   "in_region(socket,home)": 1.1894651930077771e-11,
+   "grasped(peg,right)": 0.9982840974019196,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6510,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.74,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.08,
+  "final_shift_mm": [
+   -0.27,
+   3.58,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.45,
+  "max_tilt_deg": 4.55,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8193390347073526,
+   "in_region(socket,home)": 0.9638948413805712,
+   "grasped(peg,right)": 0.9982919210516714,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999740882834671
+  }
+ },
+ {
+  "seed": 6510,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.44,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.6,
+  "final_shift_mm": [
+   -0.24,
+   1.81,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 4.07,
+  "max_tilt_deg": 1.06,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9046419542931377,
+   "in_region(socket,home)": 0.9743916429007253,
+   "grasped(peg,right)": 0.9983027569562486,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999891459149475
+  }
+ },
+ {
+  "seed": 6510,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9995,
+   "force": {
+    "step_means": [
+     31.77,
+     31.66,
+     31.88,
+     31.85,
+     31.72,
+     31.56,
+     31.87,
+     31.74
+    ],
+    "end": 31.9,
+    "sustained": {
+     "1": 31.74,
+     "2": 31.74,
+     "3": 31.56,
+     "4": 31.56
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.59,
+  "final_shift_mm": [
+   0.66,
+   2.98,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.38,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2445,
+  "pressing_after": 0.9403,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9759784439275254,
+   "in_region(socket,home)": 0.967856683351541,
+   "grasped(peg,right)": 0.9984538187670707,
+   "pressing(socket,left)": 0.9403291441534054,
+   "tcp_near(socket,left)": 0.9999927013685816
+  }
+ },
+ {
+  "seed": 6511,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   -0.0,
+   -2.58,
+   145.78
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.44,
+  "max_tilt_deg": 1.56,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9779003750863509,
+   "above(peg,socket)": 5.559160354273729e-10,
+   "in_region(socket,home)": 1.1880829653421188e-11,
+   "grasped(peg,right)": 0.9983108198058088,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6511,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.75,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.75,
+  "final_shift_mm": [
+   0.44,
+   3.71,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.76,
+  "max_tilt_deg": 4.11,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.7919772783319896,
+   "in_region(socket,home)": 0.9629395976817232,
+   "grasped(peg,right)": 0.9983183487100504,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999738426185552
+  }
+ },
+ {
+  "seed": 6511,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.46,
+  "final_shift_mm": [
+   0.3,
+   1.34,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.73,
+  "max_tilt_deg": 0.71,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9293983138668769,
+   "in_region(socket,home)": 0.9765925980350361,
+   "grasped(peg,right)": 0.9983287319846174,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999902129015026
+  }
+ },
+ {
+  "seed": 6511,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     31.77,
+     31.9,
+     31.68,
+     31.83,
+     31.29,
+     31.34,
+     31.59,
+     31.5
+    ],
+    "end": 31.67,
+    "sustained": {
+     "1": 31.5,
+     "2": 31.5,
+     "3": 31.34,
+     "4": 31.29
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.62,
+  "final_shift_mm": [
+   -0.45,
+   2.62,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.56,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2656,
+  "pressing_after": 0.9395,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9690595106082842,
+   "in_region(socket,home)": 0.9699822691527041,
+   "grasped(peg,right)": 0.9984298973703477,
+   "pressing(socket,left)": 0.939452061392031,
+   "tcp_near(socket,left)": 0.9999920885452648
+  }
+ },
+ {
+  "seed": 6512,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   -0.02,
+   -2.99,
+   145.75
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.46,
+  "max_tilt_deg": 1.64,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9750938343797314,
+   "above(peg,socket)": 2.2113200159878943e-10,
+   "in_region(socket,home)": 1.1950718192821341e-11,
+   "grasped(peg,right)": 0.9982727049918673,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6512,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.78,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.92,
+  "final_shift_mm": [
+   0.26,
+   3.17,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.21,
+  "max_tilt_deg": 4.49,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8074264906170197,
+   "in_region(socket,home)": 0.966603316926703,
+   "grasped(peg,right)": 0.9982760174304646,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999742580093117
+  }
+ },
+ {
+  "seed": 6512,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.46,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.47,
+  "final_shift_mm": [
+   0.27,
+   1.16,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 4.07,
+  "max_tilt_deg": 1.06,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9116787234217034,
+   "in_region(socket,home)": 0.9774343474004379,
+   "grasped(peg,right)": 0.9982926998171726,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999896977597693
+  }
+ },
+ {
+  "seed": 6512,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9995,
+   "force": {
+    "step_means": [
+     32.67,
+     32.6,
+     32.51,
+     32.71,
+     32.37,
+     32.41,
+     32.43,
+     32.44
+    ],
+    "end": 33.01,
+    "sustained": {
+     "1": 32.44,
+     "2": 32.43,
+     "3": 32.41,
+     "4": 32.37
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 23.04,
+  "final_shift_mm": [
+   -0.53,
+   2.38,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.74,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2876,
+  "pressing_after": 0.9575,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9735059815602041,
+   "in_region(socket,home)": 0.9713811861727005,
+   "grasped(peg,right)": 0.9984446971765653,
+   "pressing(socket,left)": 0.9575259831720355,
+   "tcp_near(socket,left)": 0.9999923370576244
+  }
+ },
+ {
+  "seed": 6513,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.12,
+   -2.5,
+   145.74
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.46,
+  "max_tilt_deg": 1.4,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9795927273823152,
+   "above(peg,socket)": 2.207323768210756e-10,
+   "in_region(socket,home)": 1.198774413069259e-11,
+   "grasped(peg,right)": 0.9982695273499735,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6513,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.78,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.68,
+  "final_shift_mm": [
+   -0.06,
+   4.43,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.57,
+  "max_tilt_deg": 4.58,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.7776396247832316,
+   "in_region(socket,home)": 0.9574583530509269,
+   "grasped(peg,right)": 0.9982747461601802,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999705711236362
+  }
+ },
+ {
+  "seed": 6513,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.58,
+  "final_shift_mm": [
+   -0.22,
+   1.59,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.96,
+  "max_tilt_deg": 1.03,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9259137268728046,
+   "in_region(socket,home)": 0.9754640391322619,
+   "grasped(peg,right)": 0.998290221874498,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.999989574107359
+  }
+ },
+ {
+  "seed": 6513,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     33.0,
+     32.72,
+     32.11,
+     32.36,
+     32.06,
+     32.21,
+     31.91,
+     31.84
+    ],
+    "end": 31.2,
+    "sustained": {
+     "1": 31.2,
+     "2": 31.2,
+     "3": 31.2,
+     "4": 31.2
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 23.17,
+  "final_shift_mm": [
+   0.57,
+   2.54,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 16.22,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.3519,
+  "pressing_after": 0.9569,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9743718744291767,
+   "in_region(socket,home)": 0.9704867669429285,
+   "grasped(peg,right)": 0.9983936354442435,
+   "pressing(socket,left)": 0.9569267371050842,
+   "tcp_near(socket,left)": 0.9999920006479864
+  }
+ },
+ {
+  "seed": 6514,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.03,
+   -2.66,
+   145.78
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.37,
+  "max_tilt_deg": 1.52,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9787894559962795,
+   "above(peg,socket)": 4.942866671520108e-10,
+   "in_region(socket,home)": 1.1891598816760052e-11,
+   "grasped(peg,right)": 0.9983079553700679,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6514,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.74,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.93,
+  "final_shift_mm": [
+   0.13,
+   3.58,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.79,
+  "max_tilt_deg": 4.12,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8005829813995684,
+   "in_region(socket,home)": 0.9638637134384445,
+   "grasped(peg,right)": 0.9983221076582011,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999739957765834
+  }
+ },
+ {
+  "seed": 6514,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.52,
+  "final_shift_mm": [
+   0.09,
+   1.31,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.8,
+  "max_tilt_deg": 0.73,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9292985626102093,
+   "in_region(socket,home)": 0.976756357678033,
+   "grasped(peg,right)": 0.9983263931169405,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999900626433706
+  }
+ },
+ {
+  "seed": 6514,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9996,
+   "force": {
+    "step_means": [
+     31.22,
+     31.1,
+     31.17,
+     31.27,
+     31.05,
+     31.07,
+     30.99,
+     31.07
+    ],
+    "end": 30.73,
+    "sustained": {
+     "1": 30.73,
+     "2": 30.73,
+     "3": 30.73,
+     "4": 30.73
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.23,
+  "final_shift_mm": [
+   -0.27,
+   3.29,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": -0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.33,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2391,
+  "pressing_after": 0.9188,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9772137919921629,
+   "in_region(socket,home)": 0.9658184203622349,
+   "grasped(peg,right)": 0.998485095148818,
+   "pressing(socket,left)": 0.9188379936936187,
+   "tcp_near(socket,left)": 0.9999931671599973
+  }
+ },
+ {
+  "seed": 6515,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.11,
+   -2.55,
+   145.75
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.42,
+  "max_tilt_deg": 1.54,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9784130536988676,
+   "above(peg,socket)": 3.3241975838649296e-10,
+   "in_region(socket,home)": 1.1957934642481405e-11,
+   "grasped(peg,right)": 0.998287972358571,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6515,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.8,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.81,
+  "final_shift_mm": [
+   -0.03,
+   4.97,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.27,
+  "max_tilt_deg": 4.24,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.6313989105211066,
+   "in_region(socket,home)": 0.9528347415452614,
+   "grasped(peg,right)": 0.9982948815356529,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999684636532296
+  }
+ },
+ {
+  "seed": 6515,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.45,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.42,
+  "final_shift_mm": [
+   -0.05,
+   1.51,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.35,
+  "max_tilt_deg": 0.87,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9242312674546517,
+   "in_region(socket,home)": 0.9758333966247951,
+   "grasped(peg,right)": 0.9983054788912152,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999899428124674
+  }
+ },
+ {
+  "seed": 6515,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9993,
+   "force": {
+    "step_means": [
+     32.14,
+     32.2,
+     32.09,
+     31.71,
+     31.88,
+     31.71,
+     31.74,
+     31.66
+    ],
+    "end": 31.46,
+    "sustained": {
+     "1": 31.46,
+     "2": 31.46,
+     "3": 31.46,
+     "4": 31.46
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 23.21,
+  "final_shift_mm": [
+   0.14,
+   2.21,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.83,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2996,
+  "pressing_after": 0.9583,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9698150874607337,
+   "in_region(socket,home)": 0.9722877867987771,
+   "grasped(peg,right)": 0.9983852200097232,
+   "pressing(socket,left)": 0.9583229559782451,
+   "tcp_near(socket,left)": 0.9999913464146706
+  }
+ },
+ {
+  "seed": 6516,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.04,
+   -2.64,
+   145.75
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.4,
+  "max_tilt_deg": 1.47,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9781632857713114,
+   "above(peg,socket)": 2.558370182370595e-10,
+   "in_region(socket,home)": 1.1947942635259778e-11,
+   "grasped(peg,right)": 0.9982764516451978,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6516,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.78,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.8,
+  "final_shift_mm": [
+   0.03,
+   2.91,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 17.06,
+  "max_tilt_deg": 4.45,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8675399577054934,
+   "in_region(socket,home)": 0.968290716807079,
+   "grasped(peg,right)": 0.9982824975456444,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999762222746527
+  }
+ },
+ {
+  "seed": 6516,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.51,
+  "final_shift_mm": [
+   -0.09,
+   1.42,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.79,
+  "max_tilt_deg": 0.99,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9243106901523986,
+   "in_region(socket,home)": 0.9762454577078947,
+   "grasped(peg,right)": 0.9982978491542236,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.999989788530631
+  }
+ },
+ {
+  "seed": 6516,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9993,
+   "force": {
+    "step_means": [
+     31.57,
+     31.29,
+     31.37,
+     31.35,
+     31.36,
+     31.32,
+     31.31,
+     31.08
+    ],
+    "end": 30.54,
+    "sustained": {
+     "1": 30.54,
+     "2": 30.54,
+     "3": 30.54,
+     "4": 30.54
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.84,
+  "final_shift_mm": [
+   0.05,
+   1.79,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.77,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2917,
+  "pressing_after": 0.946,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9685153801704589,
+   "in_region(socket,home)": 0.9744574148847868,
+   "grasped(peg,right)": 0.9983540990106193,
+   "pressing(socket,left)": 0.9459660527036851,
+   "tcp_near(socket,left)": 0.9999909400351645
+  }
+ },
+ {
+  "seed": 6517,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.03,
+   -2.67,
+   145.81
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.3,
+  "max_tilt_deg": 1.43,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.979516303189124,
+   "above(peg,socket)": 4.719531987440462e-10,
+   "in_region(socket,home)": 1.1799228261111239e-11,
+   "grasped(peg,right)": 0.9983189575627216,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6517,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.71,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.13,
+  "final_shift_mm": [
+   0.05,
+   3.7,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.92,
+  "max_tilt_deg": 4.15,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8012332434589441,
+   "in_region(socket,home)": 0.9630341245273499,
+   "grasped(peg,right)": 0.9983291009255951,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999736076998913
+  }
+ },
+ {
+  "seed": 6517,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.43,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.56,
+  "final_shift_mm": [
+   -0.03,
+   1.63,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.93,
+  "max_tilt_deg": 0.76,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9160789057293972,
+   "in_region(socket,home)": 0.9752386043219159,
+   "grasped(peg,right)": 0.9983381669583767,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.999989500131413
+  }
+ },
+ {
+  "seed": 6517,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9992,
+   "force": {
+    "step_means": [
+     31.13,
+     31.03,
+     30.96,
+     30.92,
+     30.95,
+     30.82,
+     30.94,
+     30.74
+    ],
+    "end": 30.69,
+    "sustained": {
+     "1": 30.69,
+     "2": 30.69,
+     "3": 30.69,
+     "4": 30.69
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 21.5,
+  "final_shift_mm": [
+   0.03,
+   1.62,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.57,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.164,
+  "pressing_after": 0.8943,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9585408523044181,
+   "in_region(socket,home)": 0.9753002504924633,
+   "grasped(peg,right)": 0.9983469831495143,
+   "pressing(socket,left)": 0.8943287063479646,
+   "tcp_near(socket,left)": 0.9999907320408826
+  }
+ },
+ {
+  "seed": 6518,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.04,
+   -2.66,
+   145.76
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.4,
+  "max_tilt_deg": 1.61,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9805113089908424,
+   "above(peg,socket)": 3.68456265498196e-10,
+   "in_region(socket,home)": 1.1938838806457852e-11,
+   "grasped(peg,right)": 0.9982925953732926,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6518,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.78,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.93,
+  "final_shift_mm": [
+   -0.14,
+   3.69,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.42,
+  "max_tilt_deg": 4.28,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8029294579980564,
+   "in_region(socket,home)": 0.9631297357936089,
+   "grasped(peg,right)": 0.9982998018647514,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999737794712839
+  }
+ },
+ {
+  "seed": 6518,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.48,
+  "final_shift_mm": [
+   0.12,
+   1.6,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.14,
+  "max_tilt_deg": 0.82,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.918491153591248,
+   "in_region(socket,home)": 0.9753967577126519,
+   "grasped(peg,right)": 0.9983130046338041,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999895379138493
+  }
+ },
+ {
+  "seed": 6518,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9996,
+   "force": {
+    "step_means": [
+     32.8,
+     32.79,
+     32.63,
+     32.67,
+     32.46,
+     32.49,
+     32.58,
+     32.52
+    ],
+    "end": 32.68,
+    "sustained": {
+     "1": 32.52,
+     "2": 32.52,
+     "3": 32.49,
+     "4": 32.46
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.91,
+  "final_shift_mm": [
+   -0.05,
+   3.14,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.76,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2906,
+  "pressing_after": 0.947,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.973666401331738,
+   "in_region(socket,home)": 0.966823507794479,
+   "grasped(peg,right)": 0.9984614422720495,
+   "pressing(socket,left)": 0.9469803354759017,
+   "tcp_near(socket,left)": 0.9999929016241176
+  }
+ },
+ {
+  "seed": 6519,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.06,
+   -2.72,
+   145.91
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.16,
+  "max_tilt_deg": 1.54,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9802621140191607,
+   "above(peg,socket)": 5.5250748420832e-10,
+   "in_region(socket,home)": 1.1582790282460564e-11,
+   "grasped(peg,right)": 0.9983425897774427,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6519,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.56,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.23,
+  "final_shift_mm": [
+   0.35,
+   4.34,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.11,
+  "max_tilt_deg": 4.2,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.732295808236719,
+   "in_region(socket,home)": 0.9582224912942824,
+   "grasped(peg,right)": 0.9983495259483229,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999714732948044
+  }
+ },
+ {
+  "seed": 6519,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.48,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.58,
+  "final_shift_mm": [
+   -0.16,
+   1.36,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.39,
+  "max_tilt_deg": 0.62,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9282546656638504,
+   "in_region(socket,home)": 0.9765245197588481,
+   "grasped(peg,right)": 0.9983597214611837,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.999990028905825
+  }
+ },
+ {
+  "seed": 6519,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.999,
+   "force": {
+    "step_means": [
+     28.74,
+     28.27,
+     28.57,
+     28.41,
+     28.51,
+     28.38,
+     28.48,
+     28.34
+    ],
+    "end": 28.87,
+    "sustained": {
+     "1": 28.34,
+     "2": 28.34,
+     "3": 28.34,
+     "4": 28.34
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.1,
+  "final_shift_mm": [
+   0.23,
+   3.32,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 13.64,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0992,
+  "pressing_after": 0.8036,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.975991184498761,
+   "in_region(socket,home)": 0.9656380870771283,
+   "grasped(peg,right)": 0.9985143795801938,
+   "pressing(socket,left)": 0.8035688138380956,
+   "tcp_near(socket,left)": 0.999993269967554
+  }
+ },
+ {
+  "seed": 6520,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.13,
+   -2.61,
+   145.84
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.29,
+  "max_tilt_deg": 1.54,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9807262402092951,
+   "above(peg,socket)": 3.875306187062222e-10,
+   "in_region(socket,home)": 1.1745660000173075e-11,
+   "grasped(peg,right)": 0.9983093257321465,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6520,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.63,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.08,
+  "final_shift_mm": [
+   -0.26,
+   3.03,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.43,
+  "max_tilt_deg": 4.28,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8541485951022944,
+   "in_region(socket,home)": 0.9674901502414388,
+   "grasped(peg,right)": 0.998309133629254,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999760380109639
+  }
+ },
+ {
+  "seed": 6520,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.55,
+  "final_shift_mm": [
+   -0.31,
+   1.43,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.28,
+  "max_tilt_deg": 0.85,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9311210350299209,
+   "in_region(socket,home)": 0.9761820770632714,
+   "grasped(peg,right)": 0.9983354413145419,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999896363995295
+  }
+ },
+ {
+  "seed": 6520,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9991,
+   "force": {
+    "step_means": [
+     29.69,
+     29.6,
+     29.18,
+     29.49,
+     29.24,
+     29.41,
+     29.6,
+     29.18
+    ],
+    "end": 28.55,
+    "sustained": {
+     "1": 28.55,
+     "2": 28.55,
+     "3": 28.55,
+     "4": 28.55
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.93,
+  "final_shift_mm": [
+   0.42,
+   1.99,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.19,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1344,
+  "pressing_after": 0.8547,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.968157541058404,
+   "in_region(socket,home)": 0.973442480589487,
+   "grasped(peg,right)": 0.9983686245542712,
+   "pressing(socket,left)": 0.8546894600547922,
+   "tcp_near(socket,left)": 0.999991510785695
+  }
+ },
+ {
+  "seed": 6521,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.07,
+   -2.49,
+   145.74
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.46,
+  "max_tilt_deg": 1.34,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9768495720616309,
+   "above(peg,socket)": 5.759874799338149e-10,
+   "in_region(socket,home)": 1.1981027281393608e-11,
+   "grasped(peg,right)": 0.9983030559033511,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6521,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.82,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.74,
+  "final_shift_mm": [
+   -0.22,
+   7.04,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 15.84,
+  "max_tilt_deg": 4.13,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.38584958545762615,
+   "in_region(socket,home)": 0.9303732753154687,
+   "grasped(peg,right)": 0.9982906517725273,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999550782999662
+  }
+ },
+ {
+  "seed": 6521,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.58,
+  "final_shift_mm": [
+   -0.25,
+   1.27,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.6,
+  "max_tilt_deg": 0.68,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9324266543449056,
+   "in_region(socket,home)": 0.9769297518063083,
+   "grasped(peg,right)": 0.9983224589931436,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999903027669341
+  }
+ },
+ {
+  "seed": 6521,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9991,
+   "force": {
+    "step_means": [
+     32.49,
+     32.28,
+     32.09,
+     32.16,
+     32.15,
+     31.99,
+     32.01,
+     31.02
+    ],
+    "end": 28.57,
+    "sustained": {
+     "1": 28.57,
+     "2": 28.57,
+     "3": 28.57,
+     "4": 28.57
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 23.64,
+  "final_shift_mm": [
+   0.34,
+   3.5,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 16.44,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.3833,
+  "pressing_after": 0.9657,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9793007254906148,
+   "in_region(socket,home)": 0.9644522082258905,
+   "grasped(peg,right)": 0.9985005444573872,
+   "pressing(socket,left)": 0.9656548427038034,
+   "tcp_near(socket,left)": 0.9999931546701935
+  }
+ },
+ {
+  "seed": 6522,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.09,
+   -2.65,
+   145.77
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.41,
+  "max_tilt_deg": 1.59,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9794055257105849,
+   "above(peg,socket)": 3.4102737300756303e-10,
+   "in_region(socket,home)": 1.1896761353824559e-11,
+   "grasped(peg,right)": 0.9982902802943437,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6522,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.74,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 14.88,
+  "final_shift_mm": [
+   -0.44,
+   3.19,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.34,
+  "max_tilt_deg": 4.26,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8428326835921939,
+   "in_region(socket,home)": 0.9664839001533787,
+   "grasped(peg,right)": 0.9983011996757187,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999753195818051
+  }
+ },
+ {
+  "seed": 6522,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.48,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.54,
+  "final_shift_mm": [
+   -0.25,
+   1.47,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.46,
+  "max_tilt_deg": 0.9,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9207064534910923,
+   "in_region(socket,home)": 0.9759987551787039,
+   "grasped(peg,right)": 0.9983067291687189,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999897388399877
+  }
+ },
+ {
+  "seed": 6522,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9996,
+   "force": {
+    "step_means": [
+     31.04,
+     31.33,
+     30.6,
+     31.32,
+     30.92,
+     31.16,
+     30.9,
+     30.95
+    ],
+    "end": 30.88,
+    "sustained": {
+     "1": 30.88,
+     "2": 30.88,
+     "3": 30.88,
+     "4": 30.88
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 22.39,
+  "final_shift_mm": [
+   0.52,
+   3.32,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": -0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 15.41,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.2473,
+  "pressing_after": 0.9062,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9788094616758347,
+   "in_region(socket,home)": 0.965633488507085,
+   "grasped(peg,right)": 0.9984791818301176,
+   "pressing(socket,left)": 0.9061728435370731,
+   "tcp_near(socket,left)": 0.9999931723527622
+  }
+ },
+ {
+  "seed": 6523,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.04,
+   -2.54,
+   145.83
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.28,
+  "max_tilt_deg": 1.39,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9803122005310814,
+   "above(peg,socket)": 4.8778403538563e-10,
+   "in_region(socket,home)": 1.1760370455249358e-11,
+   "grasped(peg,right)": 0.9983189215674484,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6523,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.63,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.15,
+  "final_shift_mm": [
+   -0.33,
+   3.72,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.13,
+  "max_tilt_deg": 4.2,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.7928664661996496,
+   "in_region(socket,home)": 0.9628612672621866,
+   "grasped(peg,right)": 0.9983218682757493,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999738060484304
+  }
+ },
+ {
+  "seed": 6523,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.57,
+  "final_shift_mm": [
+   -0.38,
+   1.37,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 2.9,
+  "max_tilt_deg": 0.75,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9371899664271544,
+   "in_region(socket,home)": 0.9764881802662757,
+   "grasped(peg,right)": 0.9983429120378962,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999898768005847
+  }
+ },
+ {
+  "seed": 6523,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.4,
+   "pressing": 0.9993,
+   "force": {
+    "step_means": [
+     29.73,
+     29.68,
+     29.56,
+     29.05,
+     29.23,
+     29.49,
+     29.37,
+     29.1
+    ],
+    "end": 29.13,
+    "sustained": {
+     "1": 29.1,
+     "2": 29.1,
+     "3": 29.1,
+     "4": 29.1
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 20.88,
+  "final_shift_mm": [
+   0.41,
+   2.59,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.26,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1392,
+  "pressing_after": 0.8257,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.972461196101174,
+   "in_region(socket,home)": 0.9701926087623047,
+   "grasped(peg,right)": 0.9984342600263143,
+   "pressing(socket,left)": 0.8256875267162291,
+   "tcp_near(socket,left)": 0.9999923421371666
+  }
+ },
+ {
+  "seed": 6524,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   -0.01,
+   -2.52,
+   145.81
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.32,
+  "max_tilt_deg": 1.51,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9798177644557986,
+   "above(peg,socket)": 4.59433380228802e-10,
+   "in_region(socket,home)": 1.1811940314743197e-11,
+   "grasped(peg,right)": 0.9983130566107956,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6524,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.7,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.0,
+  "final_shift_mm": [
+   -0.12,
+   3.22,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.0,
+  "max_tilt_deg": 4.17,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.8549240475753896,
+   "in_region(socket,home)": 0.9663308649627902,
+   "grasped(peg,right)": 0.9983233272878889,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.999975768898675
+  }
+ },
+ {
+  "seed": 6524,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.46,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.53,
+  "final_shift_mm": [
+   -0.14,
+   1.43,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.03,
+  "max_tilt_deg": 0.79,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9303085910511222,
+   "in_region(socket,home)": 0.976219284617168,
+   "grasped(peg,right)": 0.9983273473693088,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999900716124777
+  }
+ },
+ {
+  "seed": 6524,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9996,
+   "force": {
+    "step_means": [
+     30.55,
+     30.37,
+     30.37,
+     30.47,
+     30.3,
+     30.37,
+     30.38,
+     30.13
+    ],
+    "end": 30.0,
+    "sustained": {
+     "1": 30.0,
+     "2": 30.0,
+     "3": 30.0,
+     "4": 30.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 21.58,
+  "final_shift_mm": [
+   0.17,
+   3.16,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.76,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1808,
+  "pressing_after": 0.8604,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9767788895303655,
+   "in_region(socket,home)": 0.9666769802035409,
+   "grasped(peg,right)": 0.9984824328945723,
+   "pressing(socket,left)": 0.8603797903998278,
+   "tcp_near(socket,left)": 0.9999929369752457
+  }
+ }
+]

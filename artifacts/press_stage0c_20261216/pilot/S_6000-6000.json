@@ -1,0 +1,210 @@
+[
+ {
+  "seed": 6000,
+  "condition": "S0_no_support",
+  "at_handoff": {
+   "gap_mm": 229.93,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 0.0,
+  "final_shift_mm": [
+   0.08,
+   -2.64,
+   145.79
+  ],
+  "restored": false,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 147.35,
+  "max_tilt_deg": 1.46,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.9811521971480246,
+   "above(peg,socket)": 3.7739100733347186e-10,
+   "in_region(socket,home)": 1.1854850434644959e-11,
+   "grasped(peg,right)": 0.9982946406585711,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ },
+ {
+  "seed": 6000,
+  "condition": "S1_hover",
+  "at_handoff": {
+   "gap_mm": 4.71,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": null
+  },
+  "max_press_force_during_lift_n": 15.09,
+  "final_shift_mm": [
+   -0.03,
+   3.25,
+   0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 16.36,
+  "max_tilt_deg": 4.27,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.851357155067985,
+   "in_region(socket,home)": 0.9660998639815214,
+   "grasped(peg,right)": 0.9983079390634433,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999752228017704
+  }
+ },
+ {
+  "seed": 6000,
+  "condition": "S2_rest",
+  "at_handoff": {
+   "gap_mm": -0.47,
+   "pressing": 0.0,
+   "force": {
+    "step_means": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "end": 0.0,
+    "sustained": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 6.53,
+  "final_shift_mm": [
+   -0.11,
+   1.5,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": false,
+  "success": false,
+  "max_rise_mm": 3.14,
+  "max_tilt_deg": 0.82,
+  "min_step_mean_during": 0.0,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.0,
+  "pressing_after": 0.0,
+  "pressing_after_robust": "false",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.926102013285877,
+   "in_region(socket,home)": 0.9758755779374497,
+   "grasped(peg,right)": 0.9983161039443016,
+   "pressing(socket,left)": 2.4337769151783206e-05,
+   "tcp_near(socket,left)": 0.9999896366288857
+  }
+ },
+ {
+  "seed": 6000,
+  "condition": "S3_press",
+  "at_handoff": {
+   "gap_mm": -0.41,
+   "pressing": 0.9994,
+   "force": {
+    "step_means": [
+     30.59,
+     30.62,
+     30.59,
+     30.51,
+     30.24,
+     30.36,
+     30.29,
+     30.28
+    ],
+    "end": 30.76,
+    "sustained": {
+     "1": 30.28,
+     "2": 30.28,
+     "3": 30.28,
+     "4": 30.24
+    }
+   },
+   "touched": true
+  },
+  "max_press_force_during_lift_n": 21.89,
+  "final_shift_mm": [
+   0.2,
+   2.44,
+   -0.0
+  ],
+  "restored": true,
+  "stabilized": true,
+  "success": true,
+  "max_rise_mm": 0.0,
+  "max_tilt_deg": 0.0,
+  "min_step_mean_during": 14.89,
+  "pressing_robust_throughout": false,
+  "min_pressing_during": 0.1923,
+  "pressing_after": 0.9185,
+  "pressing_after_robust": "true",
+  "scores": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9736065188942751,
+   "in_region(socket,home)": 0.9710509919500369,
+   "grasped(peg,right)": 0.9984109721191172,
+   "pressing(socket,left)": 0.9184994879905608,
+   "tcp_near(socket,left)": 0.9999920677370817
+  }
+ }
+]
