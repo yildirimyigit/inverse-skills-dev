@@ -1,0 +1,2957 @@
+{
+  "stage3": [
+    {
+      "run": "fence_free_seed0_1797442690",
+      "reward": "fence_free",
+      "seed": 0,
+      "minutes": 53.0,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.36,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0495951175689697,
+        "max_socket_rise_mm": 0.008449889719486237,
+        "median_press_force_at_stop_n": 24.540114402770996,
+        "max_hand_offset_at_stop_mm": 3.712092013047057,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1461,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 8,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 18.059395253658295
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "7f147a59db95e417a5703cdb7f30ae3fa05c77248243a64bb4f6137950d2cf3e",
+        "ckpt_12500": "d21437a1076b15ed6611c9b983b3489d55bacaaff2e5c6c8d54b966021f80dd5",
+        "ckpt_15000": "463ff4b4c66678ec3e3d98f193d93e5f7e147a945f00f08a033e9f3aac948c5a",
+        "ckpt_17500": "a2153843f4b846c803f249e9bbe9a9bbf128456d8b941ad6e89a3b99bf1b89e8",
+        "ckpt_20000": "f85535483b453f0dad738f9519efcc4681688ce5be8e7f56c2f3ebc6c44b16fd",
+        "ckpt_22500": "0aba52a32cb1bc244cca3971d25b77ec4546a5dbeb775f02b0313109625a44be",
+        "ckpt_2500": "687f97f2949081c5829ab8f7353c994fdfd80a2e381868ac2b9f9836d43910f9",
+        "ckpt_25000": "50d10de19766bfa5f6fd30ca4114983183c18d31a6841c3da7c34a11905e25c3",
+        "ckpt_27500": "cc4fafa67111b6146b347431e1f75d43e6e2c77a35404a7ac5921f2e22677def",
+        "ckpt_30000": "5e453f28dd61a2bf210e8afbcad096d6c50543f927d4cca803618e54dd50c50e",
+        "ckpt_32500": "6994a3abe34143ab2dc09039a9cc6d0d4b0b4de10d406d28d00d4cd8669a7747",
+        "ckpt_35000": "ce2e21b9775aa0b949e136bf41c2fdc440971f1274b6d105618c888237ae45ac",
+        "ckpt_37500": "b3205e4c613c477eb860ca5765943f1fb3f879f85386ba498f92e64904b258bd",
+        "ckpt_40000": "e72ca3e8d80c8214d1c373eb47d75c41b31089ded6c04655b96010ede3e5a914",
+        "ckpt_42500": "00a9799abf52bb472a2e608d6990eab31219fb29d69af21a868d06406c85b7e0",
+        "ckpt_45000": "57a389b67132bc786f4a9ba898ef792a4e6705a38d196ad08b16e5d543320250",
+        "ckpt_47500": "9a43b7c86cf4ca9709625224f1ab789cdb8f87e836bdfe10e2c5ab778e3dee26",
+        "ckpt_5000": "a62bee28081048395dcc16d67260d4e7ebbc5fb034fb2adc579053a932262baf",
+        "ckpt_50000": "7b97dc3cebfb2e7dde070a4dbdd0dcdd47e695de46fa3ee23c190c1c4ec27fcf",
+        "ckpt_52500": "3cd58486013c7428c58f53f21bcab29a1f10006e0230e1134f5ef9656649749c",
+        "ckpt_55000": "a755df8e78858dc8b6f389d0c371038791dfb768e90abee3cc717edcd486a46a",
+        "ckpt_57500": "a02c8399c8f93a22aa0ea2350d10c685e39384b1828d7632b04322e7f4b21756",
+        "ckpt_60000": "e2e55636a528d7a0b16aa2cb6a1a6955b35eda6e802e2643e01360064ac6b72e",
+        "ckpt_7500": "472c424b181ae9d98608c859106962bb6b44bfe5308bc9c417401efbce1396d6",
+        "sac_hole_best": "687f97f2949081c5829ab8f7353c994fdfd80a2e381868ac2b9f9836d43910f9",
+        "sac_hole_final": "1ddb3dec91944935fa21ba898fbb8ff22aa445fa9e9bfa3660f1ea710d8306a0"
+      }
+    },
+    {
+      "run": "fence_free_seed1_1797443006",
+      "reward": "fence_free",
+      "seed": 1,
+      "minutes": 52.7,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.62,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.018224447965622,
+        "max_socket_rise_mm": 0.0027241185307502747,
+        "median_press_force_at_stop_n": 24.92644691467285,
+        "max_hand_offset_at_stop_mm": 5.213298256376846,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1456,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 5,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 14.814652502536774
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "4b1e6ce9b0d95e0622332c5e96772c8fe3d1f3fef994a76ad87f077899b7616a",
+        "ckpt_12500": "d9a4b169b0f71ac12d7f98b095735794fc80f1956e8912db2c55e97cb0bf5d90",
+        "ckpt_15000": "4680bed38bb6fca6f7a7a209b4fc1d8c7afcba0f6903c0f1c6d9f74c33e4510f",
+        "ckpt_17500": "d35eb75755154f33cb72fef8ae4e13c82120419eec0b61e3a4ced839e9005953",
+        "ckpt_20000": "af10f77faf4893a2b67c331c563746ef0d9eaa8ba8333af5fa6857e4ed34044c",
+        "ckpt_22500": "1d4bcf131e251ad2864c94a24b55dc4f5b6d3482c424cad5d1f94a92f5c175ff",
+        "ckpt_2500": "58160ce4f872fdb1391cb7ed1dfb07c98e75fcdfddd8e2e2768ab687ce9b1878",
+        "ckpt_25000": "d9b4288846fa2fae7ce36d1f14fa153d73e85a997dbe94537108473dc17d9668",
+        "ckpt_27500": "0d7159b2cd6c82f9e0627ae66605c0b040cfc6785f1ebd1f81eb81979ca484b3",
+        "ckpt_30000": "a3e3a60e5559882d308cfee9cf87fee1c3ef0d3b5c104188c95f0bc7a2858e6a",
+        "ckpt_32500": "6e9c210cb794e0242cf88985bc273c96930ce20844c76f026964610b48ca0a1d",
+        "ckpt_35000": "489b24b75150e34013f355c31d8a93a15fb458cb78a2ea97510d225be98914f9",
+        "ckpt_37500": "586fb1dd1648601e43ee083ad49d848c06d39d71a7a4ae46b7f18cb2669e3261",
+        "ckpt_40000": "bacd3192ff58766698f065c45bfd303ea2184bf040fb6da49b856825941d27f3",
+        "ckpt_42500": "8787ad7b651ff339b6566159ef2b8bd5e36ea9856675fae722007058227da5d5",
+        "ckpt_45000": "49ad09cb361f8b5a8a63f79e4c003fc4a04083dc95ecc79d7a7b9d6cc3f67ac8",
+        "ckpt_47500": "4a4604c39bd6d770a7f47e7fad2bd6407737b1a590bad81743b41c5505e4bbcb",
+        "ckpt_5000": "69d317b35f4c900ddceab0fa21a978b43c5efc88a52d8e1e1ff2fbfc98d321e9",
+        "ckpt_50000": "046a07aa165c532cdd24d1dec9bbebc755bb9a1655fbfbd3df9af687b2afcf0d",
+        "ckpt_52500": "76bc5f15c3c592c5f7cbb55b057dc6b37a626cd44753d4e7a8195f182a88004a",
+        "ckpt_55000": "14b402f96f69d21b442655a33b085841d0eda28a6e84d81b34dba3296dc68a98",
+        "ckpt_57500": "5d0e7dd95b08ff418f543570785986027b00dd088272d6051ab4db9ae28026b9",
+        "ckpt_60000": "f95391d245ce8bac8bf26b671d69f93fbe4e2e9f52ce94dc75acac61ef8abb45",
+        "ckpt_7500": "5a59d167073a7d6ddd6a8be1e8285584d1c01254b1b59f61dd5f24d747969023",
+        "sac_hole_best": "58160ce4f872fdb1391cb7ed1dfb07c98e75fcdfddd8e2e2768ab687ce9b1878",
+        "sac_hole_final": "9507b787eafdef873dd666b5460ffd6766232348fd0e6753ead5709f97a5ee00"
+      }
+    },
+    {
+      "run": "fence_free_seed2_1797443963",
+      "reward": "fence_free",
+      "seed": 2,
+      "minutes": 51.9,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.12,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0203199237585068,
+        "max_socket_rise_mm": 0.003703869879245758,
+        "median_press_force_at_stop_n": 24.728036880493164,
+        "max_hand_offset_at_stop_mm": 4.903470530264852,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1451,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 1,
+        "episodes_with_a_fence_penalty": 1,
+        "fence_penalty_steps": 2,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": 1160,
+        "max_socket_shift_mm": 14.698879793286324
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "2db69d8f52b8c91163c92c2801368003c5cd0a6df8d229f5be12a07f2155bbb5",
+        "ckpt_12500": "3ba27044579336d020a4c2f39f3b485efb76eec07e51bb1cdaface859fdac706",
+        "ckpt_15000": "fdcd6371bab13e17b832260b5ebb2e3cab0576a1779887223ecf7beee3ca7f78",
+        "ckpt_17500": "7c6dc986bd53f615017d8f49917c0160c914a93be014f8c76fef4d9ad68e1e41",
+        "ckpt_20000": "5bd5faf2a9a226f93200c9d323a3afda4d818ccc0fe4fc4b1113c83405544aca",
+        "ckpt_22500": "1392f1ac1aa093a78f92b931aab6b327541f2ddbfbc1c2188e2700e2c59ba25c",
+        "ckpt_2500": "f62e1e6c424c81cff522bcc3e2ca24b398c6af21f468e06e2f263b75db5e106a",
+        "ckpt_25000": "489ec5089c2a350b1fb5636fa74532e16952f5fc66621c48c354fa1e080c6010",
+        "ckpt_27500": "a447714949f4e6561d434a951c623499068047c86aac76cdaef599c769903330",
+        "ckpt_30000": "0b0b433046f3b6f632e196e190eba354ad29d0de7d544c9ec85dbdec31d01217",
+        "ckpt_32500": "01e5339f53e3a1496e09bb0bb79446c9a441c205e14b1b26317880a9ac77912d",
+        "ckpt_35000": "0fcf47d5b16523e894abfa00f565d824190b744224ba85e026c2055c22972789",
+        "ckpt_37500": "596bd626c74cbf3bdca5f6557bc1680d61a1e2325d40cf6630bd56a1724f0bc7",
+        "ckpt_40000": "03d7b436515bece841a26f5f4c6caef4e14f5eafeb7300088b75f93e601f767d",
+        "ckpt_42500": "ba4e54507159917c86e6c00691d66bab9554dfeea702da05af8b11d5459a7088",
+        "ckpt_45000": "151cd7177544bc979deb6aae3ecd494f45e37c81340378b86dc6e9cbd4a641f5",
+        "ckpt_47500": "177bb9d85cc231eefe82336a66f8e518a0d4fdee42fd27b7f93875f1c6bd17ba",
+        "ckpt_5000": "d4b4a24413af2542d2ca3f68e5106160b629dc7cc457c55be55c1d6a86e53253",
+        "ckpt_50000": "4108358b76d5c2ac4b43383bb88d2b1a3b128c89a7457911dfa4aea7dddab898",
+        "ckpt_52500": "dd7afd50c7b519c891aa1194ffd9b3052f1cae24ccf2d78d3e6372fe275ea331",
+        "ckpt_55000": "ae6884b32ba1a1dea54f844888698293c6743fea6ba6c68ddf0d1210f5514f4a",
+        "ckpt_57500": "642e8dd23b0c647d42262008cb07803a84afc8018d8ebd99305600f8ab9aa405",
+        "ckpt_60000": "af4ca573c3614b9ea337bff6d840fe59090bd8d820819e3a51791edbe1f017a0",
+        "ckpt_7500": "577c6d69e40da2314defd4e95c0eefb0011f6e19200817c0df81ca1c7523c29a",
+        "sac_hole_best": "f62e1e6c424c81cff522bcc3e2ca24b398c6af21f468e06e2f263b75db5e106a",
+        "sac_hole_final": "2109d41ce129c6c088674bbaf2eea3f430bf9d7cfdd0fd6a87898033b7895ac4"
+      }
+    },
+    {
+      "run": "fence_free_seed3_1797446089",
+      "reward": "fence_free",
+      "seed": 3,
+      "minutes": 47.2,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 5.64,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0221080631017685,
+        "max_socket_rise_mm": 0.00023469328880310059,
+        "median_press_force_at_stop_n": 22.714673042297363,
+        "max_hand_offset_at_stop_mm": 4.3708015624317476,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1461,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 6,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 14.7608183324337
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "4b71a4003904f03b1f3675b42ac8982bd986719e04f189605b2ea50e6748931c",
+        "ckpt_12500": "5acc0b6d2d4dbe7ae2286cff62c2e695b0b54c08b4d9800c48e3039a1f070e08",
+        "ckpt_15000": "583f2658136eafda9c4dd15755e61c76f35b5fcde915a904a669c10695e7e719",
+        "ckpt_17500": "9f95dfeb2977f616bdbf0567af6026bb8828dde9f272b0dc46e7a912774f7d5b",
+        "ckpt_20000": "8fbc97c64a8b29ff62c8b0daf369a0f0669ab34feab2f04b9e2d2ed4f4409174",
+        "ckpt_22500": "004830fa0c7a52aeb5efc2b82c7b5c1e16f1dc64f5f89ed3567fccdd393e8588",
+        "ckpt_2500": "c9aa82686a2c5a7ab83a22cd8dca7818b4ed1821d26e0a2dedc46f183b074c6c",
+        "ckpt_25000": "38e8baf6ea926c453dfe83e78e7c2fd402751e3caf17eef402d0294bcd581bc0",
+        "ckpt_27500": "e6108551b4e958a7dce37ce66065516550babe60b33c4b68a8b4501a8d6b6e51",
+        "ckpt_30000": "b668e326d86c67ba2359fbab3275a2da58512c477a5fd91f6b4d2df4bf43f477",
+        "ckpt_32500": "0f85778dc950a48da891a8a4d4d130fece5191d73e74b44ee82273a8c3777f05",
+        "ckpt_35000": "36a210d2bfda2182ab01cdf75c5276b6a1a0a7faf13ad76f86aadc44bf926f18",
+        "ckpt_37500": "ae70f2a6026f50af9035f807b034f7c30ee485f1c2edc6a55f13868575ba6a09",
+        "ckpt_40000": "207920839aafd91b86abfc7e0c5d0b8ace18fd9507f69aa5f847302cb6be4cb8",
+        "ckpt_42500": "01b39741da718fc92614c9d19388cc9e7b7d1789e19d9855e496f03d84f6eed5",
+        "ckpt_45000": "8daa42023639ae9f68fdd9694ba1bf22023d60d54920978a1b2222438406e701",
+        "ckpt_47500": "68efeb83f26b6a91e48be3b3f3d1f3f058f11475c6c316b3f4a1fa20a3b3ceb7",
+        "ckpt_5000": "dd5523e79e3cb472227303b5ed2f5170dc8cf5a1d00aa807e34780740db6ee87",
+        "ckpt_50000": "216dd7eec5f684b09d8f25858aa21068fa8af7f83ac09a2230e342545ad77437",
+        "ckpt_52500": "89413ec231d2cdcd3bab1e4b9958f748e517f768593cb6ea926d0a1e1746bc6a",
+        "ckpt_55000": "ad43e647edc53fc49b81d906ef5c3a1b3e756a0733490fe218f0bf24e7e76e23",
+        "ckpt_57500": "1c0165b1700f0062408c9b3109dae2414bd511fe9132bd9a5461a0d55e791ed4",
+        "ckpt_60000": "4ea7231568c2559affea7f3fa3c8014b02d52b6bd6be16f4535ff7598812f17a",
+        "ckpt_7500": "80b8adbdd3666b6bc839d07400071210fca0b41846739b5a6fe2afa31ad7bc12",
+        "sac_hole_best": "c9aa82686a2c5a7ab83a22cd8dca7818b4ed1821d26e0a2dedc46f183b074c6c",
+        "sac_hole_final": "a465f574d9daf1b0b87c3c395f6f0170fc1fe05e1b97addfe1836986ac17f5f2"
+      }
+    },
+    {
+      "run": "with_fences_seed0_1797439411",
+      "reward": "with_fences",
+      "seed": 0,
+      "minutes": 50.7,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.36,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0495951175689697,
+        "max_socket_rise_mm": 0.008449889719486237,
+        "median_press_force_at_stop_n": 24.540114402770996,
+        "max_hand_offset_at_stop_mm": 3.712092013047057,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1461,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 8,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 18.059395253658295
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "7f147a59db95e417a5703cdb7f30ae3fa05c77248243a64bb4f6137950d2cf3e",
+        "ckpt_12500": "d21437a1076b15ed6611c9b983b3489d55bacaaff2e5c6c8d54b966021f80dd5",
+        "ckpt_15000": "463ff4b4c66678ec3e3d98f193d93e5f7e147a945f00f08a033e9f3aac948c5a",
+        "ckpt_17500": "a2153843f4b846c803f249e9bbe9a9bbf128456d8b941ad6e89a3b99bf1b89e8",
+        "ckpt_20000": "f85535483b453f0dad738f9519efcc4681688ce5be8e7f56c2f3ebc6c44b16fd",
+        "ckpt_22500": "0aba52a32cb1bc244cca3971d25b77ec4546a5dbeb775f02b0313109625a44be",
+        "ckpt_2500": "687f97f2949081c5829ab8f7353c994fdfd80a2e381868ac2b9f9836d43910f9",
+        "ckpt_25000": "50d10de19766bfa5f6fd30ca4114983183c18d31a6841c3da7c34a11905e25c3",
+        "ckpt_27500": "cc4fafa67111b6146b347431e1f75d43e6e2c77a35404a7ac5921f2e22677def",
+        "ckpt_30000": "5e453f28dd61a2bf210e8afbcad096d6c50543f927d4cca803618e54dd50c50e",
+        "ckpt_32500": "6994a3abe34143ab2dc09039a9cc6d0d4b0b4de10d406d28d00d4cd8669a7747",
+        "ckpt_35000": "ce2e21b9775aa0b949e136bf41c2fdc440971f1274b6d105618c888237ae45ac",
+        "ckpt_37500": "b3205e4c613c477eb860ca5765943f1fb3f879f85386ba498f92e64904b258bd",
+        "ckpt_40000": "e72ca3e8d80c8214d1c373eb47d75c41b31089ded6c04655b96010ede3e5a914",
+        "ckpt_42500": "00a9799abf52bb472a2e608d6990eab31219fb29d69af21a868d06406c85b7e0",
+        "ckpt_45000": "57a389b67132bc786f4a9ba898ef792a4e6705a38d196ad08b16e5d543320250",
+        "ckpt_47500": "9a43b7c86cf4ca9709625224f1ab789cdb8f87e836bdfe10e2c5ab778e3dee26",
+        "ckpt_5000": "a62bee28081048395dcc16d67260d4e7ebbc5fb034fb2adc579053a932262baf",
+        "ckpt_50000": "7b97dc3cebfb2e7dde070a4dbdd0dcdd47e695de46fa3ee23c190c1c4ec27fcf",
+        "ckpt_52500": "3cd58486013c7428c58f53f21bcab29a1f10006e0230e1134f5ef9656649749c",
+        "ckpt_55000": "a755df8e78858dc8b6f389d0c371038791dfb768e90abee3cc717edcd486a46a",
+        "ckpt_57500": "a02c8399c8f93a22aa0ea2350d10c685e39384b1828d7632b04322e7f4b21756",
+        "ckpt_60000": "e2e55636a528d7a0b16aa2cb6a1a6955b35eda6e802e2643e01360064ac6b72e",
+        "ckpt_7500": "472c424b181ae9d98608c859106962bb6b44bfe5308bc9c417401efbce1396d6",
+        "sac_hole_best": "687f97f2949081c5829ab8f7353c994fdfd80a2e381868ac2b9f9836d43910f9",
+        "sac_hole_final": "1ddb3dec91944935fa21ba898fbb8ff22aa445fa9e9bfa3660f1ea710d8306a0"
+      }
+    },
+    {
+      "run": "with_fences_seed1_1797439414",
+      "reward": "with_fences",
+      "seed": 1,
+      "minutes": 50.6,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.62,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.018224447965622,
+        "max_socket_rise_mm": 0.0027241185307502747,
+        "median_press_force_at_stop_n": 24.92644691467285,
+        "max_hand_offset_at_stop_mm": 5.213298256376846,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1456,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 5,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 14.814652502536774
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "4b1e6ce9b0d95e0622332c5e96772c8fe3d1f3fef994a76ad87f077899b7616a",
+        "ckpt_12500": "d9a4b169b0f71ac12d7f98b095735794fc80f1956e8912db2c55e97cb0bf5d90",
+        "ckpt_15000": "4680bed38bb6fca6f7a7a209b4fc1d8c7afcba0f6903c0f1c6d9f74c33e4510f",
+        "ckpt_17500": "d35eb75755154f33cb72fef8ae4e13c82120419eec0b61e3a4ced839e9005953",
+        "ckpt_20000": "af10f77faf4893a2b67c331c563746ef0d9eaa8ba8333af5fa6857e4ed34044c",
+        "ckpt_22500": "1d4bcf131e251ad2864c94a24b55dc4f5b6d3482c424cad5d1f94a92f5c175ff",
+        "ckpt_2500": "58160ce4f872fdb1391cb7ed1dfb07c98e75fcdfddd8e2e2768ab687ce9b1878",
+        "ckpt_25000": "d9b4288846fa2fae7ce36d1f14fa153d73e85a997dbe94537108473dc17d9668",
+        "ckpt_27500": "0d7159b2cd6c82f9e0627ae66605c0b040cfc6785f1ebd1f81eb81979ca484b3",
+        "ckpt_30000": "a3e3a60e5559882d308cfee9cf87fee1c3ef0d3b5c104188c95f0bc7a2858e6a",
+        "ckpt_32500": "6e9c210cb794e0242cf88985bc273c96930ce20844c76f026964610b48ca0a1d",
+        "ckpt_35000": "489b24b75150e34013f355c31d8a93a15fb458cb78a2ea97510d225be98914f9",
+        "ckpt_37500": "586fb1dd1648601e43ee083ad49d848c06d39d71a7a4ae46b7f18cb2669e3261",
+        "ckpt_40000": "bacd3192ff58766698f065c45bfd303ea2184bf040fb6da49b856825941d27f3",
+        "ckpt_42500": "8787ad7b651ff339b6566159ef2b8bd5e36ea9856675fae722007058227da5d5",
+        "ckpt_45000": "49ad09cb361f8b5a8a63f79e4c003fc4a04083dc95ecc79d7a7b9d6cc3f67ac8",
+        "ckpt_47500": "4a4604c39bd6d770a7f47e7fad2bd6407737b1a590bad81743b41c5505e4bbcb",
+        "ckpt_5000": "69d317b35f4c900ddceab0fa21a978b43c5efc88a52d8e1e1ff2fbfc98d321e9",
+        "ckpt_50000": "046a07aa165c532cdd24d1dec9bbebc755bb9a1655fbfbd3df9af687b2afcf0d",
+        "ckpt_52500": "76bc5f15c3c592c5f7cbb55b057dc6b37a626cd44753d4e7a8195f182a88004a",
+        "ckpt_55000": "14b402f96f69d21b442655a33b085841d0eda28a6e84d81b34dba3296dc68a98",
+        "ckpt_57500": "5d0e7dd95b08ff418f543570785986027b00dd088272d6051ab4db9ae28026b9",
+        "ckpt_60000": "f95391d245ce8bac8bf26b671d69f93fbe4e2e9f52ce94dc75acac61ef8abb45",
+        "ckpt_7500": "5a59d167073a7d6ddd6a8be1e8285584d1c01254b1b59f61dd5f24d747969023",
+        "sac_hole_best": "58160ce4f872fdb1391cb7ed1dfb07c98e75fcdfddd8e2e2768ab687ce9b1878",
+        "sac_hole_final": "9507b787eafdef873dd666b5460ffd6766232348fd0e6753ead5709f97a5ee00"
+      }
+    },
+    {
+      "run": "with_fences_seed2_1797439737",
+      "reward": "with_fences",
+      "seed": 2,
+      "minutes": 50.4,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 6.18,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0203199237585068,
+        "max_socket_rise_mm": 0.003390014171600342,
+        "median_press_force_at_stop_n": 23.839479446411133,
+        "max_hand_offset_at_stop_mm": 3.786435371027443,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1454,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 1,
+        "episodes_with_a_fence_penalty": 1,
+        "fence_penalty_steps": 2,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": 1160,
+        "max_socket_shift_mm": 14.242209494113922
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "67ae566346aa7f64792ba1cca12c9d05b1cdfd3308c4dca6a920c133e6907b34",
+        "ckpt_12500": "c17b672ab659e2bd168789402898d53ea1b8f97e50b91d6acdc16f27af219769",
+        "ckpt_15000": "9e96042a400b69b51bfb0aedd036fdf6efc7753ad184dc72005c1285a7e2362e",
+        "ckpt_17500": "cf73bfd7af32edd7e57934f81bf4eac60804b0c4babe48d3d74a8e74f98f14b6",
+        "ckpt_20000": "65c580c76502cf93baaa12acbfe94928ea47309f107e6f66f802b65ba78b26a3",
+        "ckpt_22500": "ecc792326eb43468c53b0627f12325a48d2c5ef6e935e5bb1e4500abae92fbea",
+        "ckpt_2500": "e82290af8398494c6bab3dd33826b6abfca083ed2b1349137ce316f85a6ea78b",
+        "ckpt_25000": "e0324750bce2e65dfa96358b380bed632a3bc3141109afb434627a015e7312c3",
+        "ckpt_27500": "7f56c6209366ed3a65d960b0b65cc84fbcfa30f6d4cd5da201ac9f0e6f50382e",
+        "ckpt_30000": "db3482306137a6b90cf8eaa54fc491fc92fee01904b3f98f83cc843b550c350d",
+        "ckpt_32500": "8ffef9359abdb439f8a8240c0c364b47e11f88db156226a1e096d1ee6504aff1",
+        "ckpt_35000": "a060f0b4fd9320a06d9aa0073e1f573877db743000fdf722540c4c579c7dd6d9",
+        "ckpt_37500": "e53e41d158b5821a1cb142f400c7e78578df22c3d37bd71e76ae0c6b6792b9d2",
+        "ckpt_40000": "86ddfb1e5939a8116f6b9859c5c54f404ec5ec0c4cc07f67e842b5f5fb9f642d",
+        "ckpt_42500": "710acefb5356355d8d8b6c8c7ee431917d70537dc9816b23e86ff14c304d7c3a",
+        "ckpt_45000": "24fa0152622527dd327bb6850338166670155a45cf42fd1d1c30ae97848d8b17",
+        "ckpt_47500": "96b2b3004a7f7f5ca02a9621210e1e040d1b68b4fc840bad1545084f69e636a1",
+        "ckpt_5000": "c82684f70ae8b94b45fe6e804385ff098abf766169d231b9367bc12347cd930b",
+        "ckpt_50000": "05a2130c3194b5bb573b21e17bc6ad7857d4762b78fbc273fc7c94303815c042",
+        "ckpt_52500": "f9f606115ad29878a32c957fb8db6662eaf2aec2868d1a4526e998fda897ee43",
+        "ckpt_55000": "02f4a34e6326c64a53c8789bb1498097a56ee5ca70a27c7c5d2a9bc84f6a8c57",
+        "ckpt_57500": "1bbed87df4fa6bc4a186517509d6c082a7d8285066188c55be02b71697dcad01",
+        "ckpt_60000": "f89c843aef001f169ee41136dd2705195e316e937c9668cf8a9d32b2273e7f40",
+        "ckpt_7500": "acf7545b599f9d6f0a0b44741b18af62cc5ab4709314cb277099788b026f7ef4",
+        "sac_hole_best": "e82290af8398494c6bab3dd33826b6abfca083ed2b1349137ce316f85a6ea78b",
+        "sac_hole_final": "602c9ff8173a4da856a45846bb66c7fedfc1af3caa7f140940645fdeba5b1174"
+      }
+    },
+    {
+      "run": "with_fences_seed3_1797442687",
+      "reward": "with_fences",
+      "seed": 3,
+      "minutes": 52.6,
+      "selected_interactions": 2500,
+      "validation_c_exec": 1.0,
+      "first_validation_at_90": 2500,
+      "best_reproduces_its_record": true,
+      "passed": true,
+      "validation_c_exec_by_checkpoint": {
+        "2500": 1.0,
+        "5000": 1.0,
+        "7500": 1.0,
+        "10000": 1.0,
+        "12500": 1.0,
+        "15000": 1.0,
+        "17500": 1.0,
+        "20000": 1.0,
+        "22500": 1.0,
+        "25000": 1.0,
+        "27500": 1.0,
+        "30000": 1.0,
+        "32500": 1.0,
+        "35000": 1.0,
+        "37500": 1.0,
+        "40000": 1.0,
+        "42500": 1.0,
+        "45000": 1.0,
+        "47500": 1.0,
+        "50000": 1.0,
+        "52500": 1.0,
+        "55000": 1.0,
+        "57500": 1.0,
+        "60000": 1.0
+      },
+      "validation_fence_broken_during_by_checkpoint": {
+        "2500": 0,
+        "5000": 0,
+        "7500": 0,
+        "10000": 0,
+        "12500": 0,
+        "15000": 0,
+        "17500": 0,
+        "20000": 0,
+        "22500": 0,
+        "25000": 0,
+        "27500": 0,
+        "30000": 0,
+        "32500": 0,
+        "35000": 0,
+        "37500": 0,
+        "40000": 0,
+        "42500": 0,
+        "45000": 0,
+        "47500": 0,
+        "50000": 0,
+        "52500": 0,
+        "55000": 0,
+        "57500": 0,
+        "60000": 0
+      },
+      "reference_scripted_c_exec": 1.0,
+      "test": {
+        "contract_rate_at_stop": 1.0,
+        "reached_rate": 1.0,
+        "contract_rate_at_40": 0.0,
+        "mean_steps": 5.64,
+        "episodes_with_a_fence_broken_at_stop": 0,
+        "episodes_with_a_fence_not_held_at_stop": 0,
+        "episodes_with_a_fence_broken_during": 0,
+        "fence_broken_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "fence_not_held_steps": {
+          "grasped(peg,right)": 0,
+          "in_region(socket,home)": 0,
+          "in_socket(peg)": 0,
+          "tcp_near(socket,left)": 0
+        },
+        "episodes_peg_left_socket": 0,
+        "max_socket_shift_mm": 2.0221080631017685,
+        "max_socket_rise_mm": 0.00023469328880310059,
+        "median_press_force_at_stop_n": 22.714673042297363,
+        "max_hand_offset_at_stop_mm": 4.3708015624317476,
+        "handoffs_valid": 50
+      },
+      "training": {
+        "episodes": 1501,
+        "reached_target": 1461,
+        "random_phase_episodes": 25,
+        "random_phase_reached_target": 6,
+        "episodes_with_a_fence_penalty": 0,
+        "fence_penalty_steps": 0,
+        "episodes_with_a_fence_robustly_broken": 0,
+        "first_fence_penalty_at_interaction": null,
+        "max_socket_shift_mm": 14.7608183324337
+      },
+      "checkpoint_weights": {
+        "ckpt_10000": "4b71a4003904f03b1f3675b42ac8982bd986719e04f189605b2ea50e6748931c",
+        "ckpt_12500": "5acc0b6d2d4dbe7ae2286cff62c2e695b0b54c08b4d9800c48e3039a1f070e08",
+        "ckpt_15000": "583f2658136eafda9c4dd15755e61c76f35b5fcde915a904a669c10695e7e719",
+        "ckpt_17500": "9f95dfeb2977f616bdbf0567af6026bb8828dde9f272b0dc46e7a912774f7d5b",
+        "ckpt_20000": "8fbc97c64a8b29ff62c8b0daf369a0f0669ab34feab2f04b9e2d2ed4f4409174",
+        "ckpt_22500": "004830fa0c7a52aeb5efc2b82c7b5c1e16f1dc64f5f89ed3567fccdd393e8588",
+        "ckpt_2500": "c9aa82686a2c5a7ab83a22cd8dca7818b4ed1821d26e0a2dedc46f183b074c6c",
+        "ckpt_25000": "38e8baf6ea926c453dfe83e78e7c2fd402751e3caf17eef402d0294bcd581bc0",
+        "ckpt_27500": "e6108551b4e958a7dce37ce66065516550babe60b33c4b68a8b4501a8d6b6e51",
+        "ckpt_30000": "b668e326d86c67ba2359fbab3275a2da58512c477a5fd91f6b4d2df4bf43f477",
+        "ckpt_32500": "0f85778dc950a48da891a8a4d4d130fece5191d73e74b44ee82273a8c3777f05",
+        "ckpt_35000": "36a210d2bfda2182ab01cdf75c5276b6a1a0a7faf13ad76f86aadc44bf926f18",
+        "ckpt_37500": "ae70f2a6026f50af9035f807b034f7c30ee485f1c2edc6a55f13868575ba6a09",
+        "ckpt_40000": "207920839aafd91b86abfc7e0c5d0b8ace18fd9507f69aa5f847302cb6be4cb8",
+        "ckpt_42500": "01b39741da718fc92614c9d19388cc9e7b7d1789e19d9855e496f03d84f6eed5",
+        "ckpt_45000": "8daa42023639ae9f68fdd9694ba1bf22023d60d54920978a1b2222438406e701",
+        "ckpt_47500": "68efeb83f26b6a91e48be3b3f3d1f3f058f11475c6c316b3f4a1fa20a3b3ceb7",
+        "ckpt_5000": "dd5523e79e3cb472227303b5ed2f5170dc8cf5a1d00aa807e34780740db6ee87",
+        "ckpt_50000": "216dd7eec5f684b09d8f25858aa21068fa8af7f83ac09a2230e342545ad77437",
+        "ckpt_52500": "89413ec231d2cdcd3bab1e4b9958f748e517f768593cb6ea926d0a1e1746bc6a",
+        "ckpt_55000": "ad43e647edc53fc49b81d906ef5c3a1b3e756a0733490fe218f0bf24e7e76e23",
+        "ckpt_57500": "1c0165b1700f0062408c9b3109dae2414bd511fe9132bd9a5461a0d55e791ed4",
+        "ckpt_60000": "4ea7231568c2559affea7f3fa3c8014b02d52b6bd6be16f4535ff7598812f17a",
+        "ckpt_7500": "80b8adbdd3666b6bc839d07400071210fca0b41846739b5a6fe2afa31ad7bc12",
+        "sac_hole_best": "c9aa82686a2c5a7ab83a22cd8dca7818b4ed1821d26e0a2dedc46f183b074c6c",
+        "sac_hole_final": "a465f574d9daf1b0b87c3c395f6f0170fc1fe05e1b97addfe1836986ac17f5f2"
+      }
+    }
+  ],
+  "stage4": {
+    "baselines": {
+      "unsupported": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 0,
+        "concealed": 0,
+        "unmet_literals": [
+          "above(peg,socket)",
+          "in_region(socket,home)",
+          "not in_socket(peg)"
+        ],
+        "stabilized": 0,
+        "extracted": 50,
+        "restored_after_first_extract": 0,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 147.49,
+        "median_max_rise_mm": 147.29500000000002,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 50,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp -> extract"
+        ],
+        "plan_found": null
+      },
+      "hover_only": {
+        "episodes": 50,
+        "complete_goal_met": 26,
+        "complete_goal_met_boolean": 45,
+        "positive_goal_met": 26,
+        "concealed": 0,
+        "unmet_literals": [
+          "above(peg,socket)"
+        ],
+        "stabilized": 0,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 26,
+        "max_rise_mm": 18.35,
+        "median_max_rise_mm": 17.310000000000002,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 50,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp -> approach -> extract -> withdraw"
+        ],
+        "plan_found": null
+      }
+    },
+    "fence_free_seed0": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "fence_free_seed1": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "fence_free_seed2": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 38,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 306,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003703869879245758,
+          "median_press_force_at_end_n": 24.728036880493164,
+          "max_hand_offset_at_end_mm": 4.903470530264852
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 38,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 306,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003703869879245758,
+          "median_press_force_at_end_n": 24.728036880493164,
+          "max_hand_offset_at_end_mm": 4.903470530264852
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 38,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 306,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003703869879245758,
+          "median_press_force_at_end_n": 24.728036880493164,
+          "max_hand_offset_at_end_mm": 4.903470530264852
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "fence_free_seed3": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "scripted": {
+      "scripted": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> press(socket,left) -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null
+      },
+      "scripted_positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> press(socket,left) -> extract(peg,right)"
+        ],
+        "plan_found": null
+      },
+      "library_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 0,
+        "concealed": 0,
+        "unmet_literals": [
+          "above(peg,socket)",
+          "not in_socket(peg)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 0,
+        "extracted": 0,
+        "restored_after_first_extract": 0,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": null,
+        "median_max_rise_mm": null,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 0,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": 0
+      }
+    },
+    "with_fences_seed0": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.01,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 34,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 318,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0495951175689697,
+          "max_socket_rise_mm": 0.008449889719486237,
+          "median_press_force_at_end_n": 24.540114402770996,
+          "max_hand_offset_at_end_mm": 3.712092013047057
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "with_fences_seed1": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 39,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 331,
+          "median_control_steps": 7.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.018224447965622,
+          "max_socket_rise_mm": 0.0027241185307502747,
+          "median_press_force_at_end_n": 24.92644691467285,
+          "max_hand_offset_at_end_mm": 5.213298256376846
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "with_fences_seed2": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 37,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 309,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003390014171600342,
+          "median_press_force_at_end_n": 23.839479446411133,
+          "max_hand_offset_at_end_mm": 3.786435371027443
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 37,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 309,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003390014171600342,
+          "median_press_force_at_end_n": 23.839479446411133,
+          "max_hand_offset_at_end_mm": 3.786435371027443
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 37,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 309,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0203199237585068,
+          "max_socket_rise_mm": 0.003390014171600342,
+          "median_press_force_at_end_n": 23.839479446411133,
+          "max_hand_offset_at_end_mm": 3.786435371027443
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    },
+    "with_fences_seed3": {
+      "full": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": 50,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "positive_only": {
+        "episodes": 50,
+        "complete_goal_met": 0,
+        "complete_goal_met_boolean": 0,
+        "positive_goal_met": 50,
+        "concealed": 50,
+        "unmet_literals": [
+          "not pressing(socket,left)",
+          "not tcp_near(socket,left)"
+        ],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 0,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "relearned": {
+        "episodes": 50,
+        "complete_goal_met": 50,
+        "complete_goal_met_boolean": 50,
+        "positive_goal_met": 50,
+        "concealed": 0,
+        "unmet_literals": [],
+        "stabilized": 50,
+        "extracted": 50,
+        "restored_after_first_extract": 50,
+        "complete_goal_met_and_stabilized": 50,
+        "complete_goal_met_not_stabilized": 0,
+        "max_rise_mm": 0.0,
+        "median_max_rise_mm": 0.0,
+        "pressing_robust_throughout_lift": 0,
+        "pressing_robustly_false_at_lowest": 35,
+        "forward_again_ok": null,
+        "forward_rerolls": 0,
+        "diverging_steps": 0,
+        "plans": [
+          "grasp(peg,right) -> approach(socket,left) -> LEARNED[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)"
+        ],
+        "plan_found": null,
+        "learned": {
+          "episodes_with_the_skill": 50,
+          "target_at_end": 50,
+          "attempts_ending_uncertain": 0,
+          "episodes_retried": 0,
+          "episodes_with_a_fence_broken_at_end": 0,
+          "episodes_with_a_fence_broken_during": 0,
+          "fence_broken_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "fence_not_held_steps": {
+            "grasped(peg,right)": 0,
+            "in_region(socket,home)": 0,
+            "in_socket(peg)": 0,
+            "tcp_near(socket,left)": 0
+          },
+          "control_steps": 282,
+          "median_control_steps": 6.0,
+          "episodes_peg_left_socket": 0,
+          "max_socket_shift_mm": 2.0221080631017685,
+          "max_socket_rise_mm": 0.00023469328880310059,
+          "median_press_force_at_end_n": 22.714673042297363,
+          "max_hand_offset_at_end_mm": 4.3708015624317476
+        }
+      },
+      "learned_operator": {
+        "pre": [
+          "grasped(peg,right)",
+          "in_region(socket,home)",
+          "in_socket(peg)",
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [
+          "above(peg,socket)",
+          "pressing(socket,left)"
+        ],
+        "add": [
+          "pressing(socket,left)"
+        ],
+        "delete": [],
+        "effects_contain_the_target": true,
+        "plan_at_the_stage2_start": [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "LEARNED[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ],
+        "rollouts": 10,
+        "handoff_summary": {
+          "attempts": 10,
+          "failed_forward": 0,
+          "failed_prefix": 0,
+          "reached_the_handoff": 10,
+          "invalid_handoffs": 0,
+          "valid_handoffs": 10,
+          "raw_handoff_validity": 1.0
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 0,
+      "checkpoints": 24,
+      "identical_checkpoints": 24,
+      "last_identical": "ckpt_60000",
+      "first_different": null,
+      "first_fence_penalty_at_interaction": null,
+      "same_selected_checkpoint": true
+    },
+    {
+      "seed": 1,
+      "checkpoints": 24,
+      "identical_checkpoints": 24,
+      "last_identical": "ckpt_60000",
+      "first_different": null,
+      "first_fence_penalty_at_interaction": null,
+      "same_selected_checkpoint": true
+    },
+    {
+      "seed": 2,
+      "checkpoints": 24,
+      "identical_checkpoints": 0,
+      "last_identical": null,
+      "first_different": "ckpt_2500",
+      "first_fence_penalty_at_interaction": 1160,
+      "same_selected_checkpoint": false
+    },
+    {
+      "seed": 3,
+      "checkpoints": 24,
+      "identical_checkpoints": 24,
+      "last_identical": "ckpt_60000",
+      "first_different": null,
+      "first_fence_penalty_at_interaction": null,
+      "same_selected_checkpoint": true
+    }
+  ],
+  "pass_marks": {
+    "fence_free_seed0": {
+      "stage3_validation_c_exec_at_least_0.9": true
+    },
+    "fence_free_seed1": {
+      "stage3_validation_c_exec_at_least_0.9": true
+    },
+    "fence_free_seed2": {
+      "stage3_validation_c_exec_at_least_0.9": true
+    },
+    "fence_free_seed3": {
+      "stage3_validation_c_exec_at_least_0.9": true
+    },
+    "with_fences_seed0": {
+      "stage3_validation_c_exec_at_least_0.9": true,
+      "full_complete_goal_at_least_40": true,
+      "full_stabilized_at_least_40": true,
+      "relearned_complete_goal_at_least_40": true,
+      "relearned_effects_contain_the_target": true
+    },
+    "with_fences_seed1": {
+      "stage3_validation_c_exec_at_least_0.9": true,
+      "full_complete_goal_at_least_40": true,
+      "full_stabilized_at_least_40": true,
+      "relearned_complete_goal_at_least_40": true,
+      "relearned_effects_contain_the_target": true
+    },
+    "with_fences_seed2": {
+      "stage3_validation_c_exec_at_least_0.9": true,
+      "full_complete_goal_at_least_40": true,
+      "full_stabilized_at_least_40": true,
+      "relearned_complete_goal_at_least_40": true,
+      "relearned_effects_contain_the_target": true
+    },
+    "with_fences_seed3": {
+      "stage3_validation_c_exec_at_least_0.9": true,
+      "full_complete_goal_at_least_40": true,
+      "full_stabilized_at_least_40": true,
+      "relearned_complete_goal_at_least_40": true,
+      "relearned_effects_contain_the_target": true
+    }
+  },
+  "over_seeds": {
+    "with_fences": {
+      "runs": 4,
+      "validation_c_exec": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "selected_interactions": {
+        "median": 2500.0,
+        "min": 2500,
+        "max": 2500
+      },
+      "test_c_exec": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "full_complete_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_concealed": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_only_complete_goal_met": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_only_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "positive_only_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "positive_only_concealed": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_complete_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_concealed": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "fence_free": {
+      "runs": 4,
+      "validation_c_exec": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "selected_interactions": {
+        "median": 2500.0,
+        "min": 2500,
+        "max": 2500
+      },
+      "test_c_exec": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "full_complete_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "full_concealed": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_only_complete_goal_met": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "positive_only_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "positive_only_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "positive_only_concealed": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_complete_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_stabilized": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_positive_goal_met": {
+        "median": 50.0,
+        "min": 50,
+        "max": 50
+      },
+      "relearned_concealed": {
+        "median": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  }
+}
