@@ -1,0 +1,97 @@
+{
+ "E1": {
+  "start_ok": 50,
+  "forward_ok": 50,
+  "scenes": 50,
+  "pass": true
+ },
+ "E2": {
+  "as_modelled": 50,
+  "restored": 50,
+  "clear": 50,
+  "forward_again": 31,
+  "scenes": 50,
+  "max_final_shift_mm": 10.73,
+  "pass": false
+ },
+ "E3": {
+  "extraction_failed": 50,
+  "scenes": 50,
+  "pass": true,
+  "rise_mm": [
+   147.07,
+   147.48
+  ]
+ },
+ "E4": {
+  "by_class": {
+   "robust_true": {
+    "handoffs": 147,
+    "succeeded": 147
+   },
+   "uncertain": {
+    "handoffs": 38,
+    "succeeded": 38
+   },
+   "robust_false": {
+    "handoffs": 315,
+    "succeeded": 65
+   }
+  },
+  "robust_true_success_rate": 1.0,
+  "held_during_lift_rate": 0.3401360544217687,
+  "robust_true_at_D_ref": 50,
+  "pass": false
+ },
+ "E5": {
+  "succeeded": 0,
+  "scenes": 50
+ },
+ "E6": {
+  "episodes": 400,
+  "premature": 0,
+  "max_score_by_pattern": {
+   "at_touch": 0.0,
+   "rise": 0.0,
+   "light": 0.0006,
+   "bounce": 0.0
+  },
+  "pass": true
+ },
+ "E7": {
+  "by_step_size": {
+   "0.01": {
+    "episodes": 200,
+    "handoff_ok": 200,
+    "contact_rate": 0.31,
+    "robust_rate": 0.015,
+    "first_robust_steps": [
+     18,
+     26,
+     32
+    ],
+    "fence_broken_rate": 0.455,
+    "extractions": 3,
+    "extractions_succeeded": 1,
+    "discoverable": false
+   },
+   "0.025": {
+    "episodes": 200,
+    "handoff_ok": 200,
+    "contact_rate": 0.34,
+    "robust_rate": 0.015,
+    "first_robust_steps": [
+     10,
+     17,
+     37
+    ],
+    "fence_broken_rate": 0.58,
+    "extractions": 3,
+    "extractions_succeeded": 2,
+    "discoverable": false
+   }
+  },
+  "extraction_success_rate": 0.5,
+  "pass": false
+ }
+}
