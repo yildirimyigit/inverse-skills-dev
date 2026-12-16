@@ -1,0 +1,307 @@
+{
+  "start": [
+    "in_region(socket,home)",
+    "in_socket(peg)"
+  ],
+  "goal": [
+    "above(peg,socket)",
+    "grasped(peg,right)",
+    "in_region(socket,home)",
+    "not in_socket(peg)",
+    "not pressing(socket,left)",
+    "not tcp_near(socket,left)"
+  ],
+  "goal_source": "press_stage0b_common.GOAL_POSITIVE/GOAL_NEGATIVE (hand-written; no extraction yet)",
+  "library": [
+    {
+      "name": "grasp(peg,right)",
+      "pre": [
+        "in_socket(peg)",
+        "not grasped(peg,right)"
+      ],
+      "add": [
+        "grasped(peg,right)"
+      ],
+      "delete": []
+    },
+    {
+      "name": "extract(peg,right)",
+      "pre": [
+        "grasped(peg,right)",
+        "in_socket(peg)",
+        "pressing(socket,left)"
+      ],
+      "add": [
+        "above(peg,socket)"
+      ],
+      "delete": [
+        "in_socket(peg)"
+      ]
+    },
+    {
+      "name": "approach(socket,left)",
+      "pre": [
+        "not tcp_near(socket,left)"
+      ],
+      "add": [
+        "tcp_near(socket,left)"
+      ],
+      "delete": []
+    },
+    {
+      "name": "withdraw(left)",
+      "pre": [
+        "tcp_near(socket,left)"
+      ],
+      "add": [],
+      "delete": [
+        "pressing(socket,left)",
+        "tcp_near(socket,left)"
+      ]
+    }
+  ],
+  "mutex_groups": [
+    [
+      "above(peg,socket)",
+      "in_socket(peg)"
+    ]
+  ],
+  "implications": {
+    "pressing(socket,left)": [
+      "tcp_near(socket,left)"
+    ]
+  },
+  "candidates": [
+    "above(peg,socket)",
+    "grasped(peg,right)",
+    "in_region(socket,home)",
+    "in_socket(peg)",
+    "not grasped(peg,right)",
+    "not in_socket(peg)",
+    "not pressing(socket,left)",
+    "not tcp_near(socket,left)",
+    "pressing(socket,left)",
+    "tcp_near(socket,left)"
+  ],
+  "with_upstream_preference": {
+    "plan": [
+      "grasp(peg,right)",
+      "approach(socket,left)",
+      "HOLE[pressing(socket,left)]",
+      "extract(peg,right)",
+      "withdraw(left)"
+    ],
+    "cost": [
+      1,
+      0,
+      1,
+      1,
+      5
+    ],
+    "ties": []
+  },
+  "minimal_hole_sets": [
+    {
+      "holes": [
+        "above(peg,socket)"
+      ],
+      "cost": [
+        1,
+        0,
+        2
+      ],
+      "admissible": false,
+      "upstream_of_each": {
+        "above(peg,socket)": [
+          "grasped(peg,right)",
+          "in_socket(peg)",
+          "not grasped(peg,right)",
+          "pressing(socket,left)"
+        ]
+      },
+      "plans": [
+        [
+          "grasp(peg,right)",
+          "HOLE[above(peg,socket)]"
+        ]
+      ]
+    },
+    {
+      "holes": [
+        "pressing(socket,left)"
+      ],
+      "cost": [
+        1,
+        0,
+        5
+      ],
+      "admissible": true,
+      "upstream_of_each": {
+        "pressing(socket,left)": []
+      },
+      "plans": [
+        [
+          "grasp(peg,right)",
+          "approach(socket,left)",
+          "HOLE[pressing(socket,left)]",
+          "extract(peg,right)",
+          "withdraw(left)"
+        ]
+      ]
+    }
+  ],
+  "without_upstream_preference": {
+    "holes": [
+      "above(peg,socket)"
+    ],
+    "cost": [
+      1,
+      0,
+      2
+    ],
+    "admissible": false,
+    "upstream_of_each": {
+      "above(peg,socket)": [
+        "grasped(peg,right)",
+        "in_socket(peg)",
+        "not grasped(peg,right)",
+        "pressing(socket,left)"
+      ]
+    },
+    "plans": [
+      [
+        "grasp(peg,right)",
+        "HOLE[above(peg,socket)]"
+      ]
+    ]
+  },
+  "hole_spec": {
+    "hole": "HOLE[pressing(socket,left)]",
+    "target": {
+      "atom": "pressing(socket,left)",
+      "polarity": "positive"
+    },
+    "achieve": "pressing(socket,left)",
+    "object": "socket",
+    "start": [
+      "tcp_near(socket,left)"
+    ],
+    "start_absent": [],
+    "preserve": [
+      "grasped(peg,right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "preserve_absent": [],
+    "fences": [
+      {
+        "atom": "grasped(peg,right)",
+        "polarity": "positive"
+      },
+      {
+        "atom": "in_region(socket,home)",
+        "polarity": "positive"
+      },
+      {
+        "atom": "in_socket(peg)",
+        "polarity": "positive"
+      },
+      {
+        "atom": "tcp_near(socket,left)",
+        "polarity": "positive"
+      }
+    ],
+    "handoff_state": [
+      "grasped(peg,right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "handoff_conditions": {
+      "hold": [
+        "grasped(peg,right)",
+        "in_region(socket,home)",
+        "in_socket(peg)",
+        "tcp_near(socket,left)"
+      ],
+      "absent": [
+        "pressing(socket,left)"
+      ]
+    },
+    "prefix": [
+      {
+        "name": "grasp(peg,right)",
+        "pre": [
+          "in_socket(peg)"
+        ],
+        "pre_absent": [
+          "grasped(peg,right)"
+        ],
+        "add": [
+          "grasped(peg,right)"
+        ],
+        "delete": [],
+        "hole_for": null
+      },
+      {
+        "name": "approach(socket,left)",
+        "pre": [],
+        "pre_absent": [
+          "tcp_near(socket,left)"
+        ],
+        "add": [
+          "tcp_near(socket,left)"
+        ],
+        "delete": [],
+        "hole_for": null
+      }
+    ],
+    "suffix": [
+      {
+        "name": "extract(peg,right)",
+        "pre": [
+          "grasped(peg,right)",
+          "in_socket(peg)",
+          "pressing(socket,left)"
+        ],
+        "pre_absent": [],
+        "add": [
+          "above(peg,socket)"
+        ],
+        "delete": [
+          "in_socket(peg)"
+        ],
+        "hole_for": null
+      },
+      {
+        "name": "withdraw(left)",
+        "pre": [
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [],
+        "add": [],
+        "delete": [
+          "pressing(socket,left)",
+          "tcp_near(socket,left)"
+        ],
+        "hole_for": null
+      }
+    ],
+    "plan": [
+      "grasp(peg,right)",
+      "approach(socket,left)",
+      "HOLE[pressing(socket,left)]",
+      "extract(peg,right)",
+      "withdraw(left)"
+    ],
+    "hole_index": 2,
+    "cost": [
+      1,
+      0,
+      1,
+      1,
+      5
+    ]
+  }
+}

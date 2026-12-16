@@ -1,0 +1,137 @@
+{
+  "seed": 6300,
+  "scripted_only": true,
+  "conditions": {
+    "A": {
+      "title": "A  SCRIPTED - no support: left hand at rest",
+      "press_depth_mm": null,
+      "at_handoff": {
+        "pressing": 0.0,
+        "force": {
+          "step_means": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": 0.0,
+          "sustained": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        }
+      },
+      "lift": {
+        "restored": false,
+        "stabilized": false,
+        "max_rise_mm": 147.35,
+        "max_tilt_deg": 1.43,
+        "pressing_after": 0.0,
+        "pressing_after_robust": "false",
+        "final_shift_mm": [
+          0.06,
+          -2.61,
+          145.79
+        ]
+      }
+    },
+    "B": {
+      "title": "B  SCRIPTED - passive support: hand rests on the plate (0 mm)",
+      "press_depth_mm": 0.0,
+      "at_handoff": {
+        "pressing": 0.0,
+        "force": {
+          "step_means": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "end": 0.0,
+          "sustained": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0
+          }
+        }
+      },
+      "lift": {
+        "restored": true,
+        "stabilized": false,
+        "max_rise_mm": 3.89,
+        "max_tilt_deg": 1.01,
+        "pressing_after": 0.0,
+        "pressing_after_robust": "false",
+        "final_shift_mm": [
+          0.07,
+          1.92,
+          -0.0
+        ]
+      }
+    },
+    "C": {
+      "title": "C  SCRIPTED - active press: set-point 8 mm below the plate",
+      "press_depth_mm": 8.0,
+      "at_handoff": {
+        "pressing": 0.9996,
+        "force": {
+          "step_means": [
+            30.94,
+            30.99,
+            30.9,
+            30.98,
+            30.64,
+            30.84,
+            30.7,
+            30.59
+          ],
+          "end": 30.22,
+          "sustained": {
+            "1": 30.22,
+            "2": 30.22,
+            "3": 30.22,
+            "4": 30.22
+          }
+        }
+      },
+      "lift": {
+        "restored": true,
+        "stabilized": true,
+        "max_rise_mm": 0.0,
+        "max_tilt_deg": 0.0,
+        "pressing_after": 0.9293,
+        "pressing_after_robust": "true",
+        "final_shift_mm": [
+          0.15,
+          3.24,
+          -0.0
+        ]
+      }
+    }
+  },
+  "same_as_stage0b_records": {
+    "A": {
+      "rise_here": 147.35,
+      "rise_recorded": 147.35
+    },
+    "B": {
+      "rise_here": 3.89,
+      "rise_recorded": 3.89
+    },
+    "C": {
+      "rise_here": 0.0,
+      "rise_recorded": 0.0
+    }
+  }
+}
