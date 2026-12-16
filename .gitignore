@@ -178,3 +178,11 @@ artifacts/press_stage0c_20261216/video/*
 # SocketPress Stages 1 and 2 (2026-12-16): the protocol, the extracted operator, the plan, the hole
 # spec and the report.
 !artifacts/press_stage12_20261216/
+# SocketPress Stages 3 and 4 (2026-12-16): the protocol, frozen hashes, the runs' configs and summaries,
+# the Stage 4 records and the report. Checkpoints and console logs stay local, with their checksums in
+# each run's summary.json; the videos stay local, identified by video/README.md.
+!artifacts/press_stage34_20261216/
+artifacts/press_stage34_20261216/**/*.zip
+artifacts/press_stage34_20261216/logs/
+artifacts/press_stage34_20261216/video/*
+!artifacts/press_stage34_20261216/video/README.md
