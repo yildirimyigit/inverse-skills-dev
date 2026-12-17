@@ -1,0 +1,133 @@
+{
+ "W": {
+  "scenes": 50,
+  "W1_waiting_pose_valid": 50,
+  "W2a_no_left_contact_in_any_substep": 50,
+  "W2b_same_lift_as_hand_at_rest": 50,
+  "W3_not_restored_and_not_stabilized": 50,
+  "footprint_gap_mm": [
+   21.55,
+   22.26
+  ],
+  "nearest_links": {
+   "panda_link6": 50
+  },
+  "tcp_near_at_waiting": [
+   1.0,
+   1.0
+  ],
+  "rise_at_rest_mm": [
+   147.09,
+   147.49
+  ],
+  "rise_from_waiting_mm": [
+   147.09,
+   147.5
+  ],
+  "rise_difference_mm": [
+   0.0,
+   0.04
+  ],
+  "goal_unmet_after_withdraw": {
+   "above(peg,socket)": 50,
+   "in_region(socket,home)": 50,
+   "not in_socket(peg)": 50
+  },
+  "substeps_watched": [
+   500,
+   500
+  ],
+  "pass": true
+ },
+ "E": {
+  "scenes": 50,
+  "E1_start_and_forward_as_modelled": 50,
+  "E2a_boolean_agreement": 50,
+  "boolean_differences": {},
+  "E2b_robust_as_modelled": 50,
+  "robust_differences": {},
+  "exception_pressing_after_extract": {
+   "robust": {
+    "true": 41,
+    "uncertain": 9
+   },
+   "boolean_true": 50
+  },
+  "E3_restored": 50,
+  "E4_stabilized": 50,
+  "E5_clear": 50,
+  "E6_forward_again": 50,
+  "max_rise_mm": 0.0,
+  "press_force_n": [
+   26.91,
+   32.72
+  ],
+  "slide_steps": [
+   47,
+   47
+  ],
+  "slide_shift_change_mm": [
+   1.66,
+   3.79
+  ],
+  "pressing_robust_throughout_lift": 0,
+  "pass": true
+ },
+ "X": {
+  "scenes": 50,
+  "plans": {
+   "grasp(peg,right) -> approach(socket,left) -> HOLE[pressing(socket,left)] -> extract(peg,right) -> withdraw(left)": 50
+  },
+  "spec_equals_stage2": 50,
+  "X1_completed_with_goal": 50,
+  "X2_stabilized": 50,
+  "X3_no_divergence": 50,
+  "divergences": {},
+  "uncertain_by_step": {
+   "after extract(peg,right): pressing(socket,left)": 9
+  },
+  "fences_broken": {},
+  "failed_steps": [],
+  "attempts_above_1": 0,
+  "X4_forward_again": 50,
+  "X5_clear": 50,
+  "stand_in_decisions": [
+   7,
+   7
+  ],
+  "max_rise_mm": 0.01,
+  "pass": true
+ },
+ "XP": {
+  "episodes": 1000,
+  "handoff_ok": 1000,
+  "reached_zone": 90,
+  "contact": 217,
+  "contact_in_zone": 23,
+  "target_reached": 4,
+  "XP1_contract_valid": 0,
+  "contract_valid_rate": 0.0,
+  "stops_with_a_fence_not_held": {
+   "grasped(peg,right)": 2,
+   "in_region(socket,home)": 3,
+   "in_socket(peg)": 4
+  },
+  "stop_decisions": [],
+  "extractions_after_valid_stops": {
+   "restored": 0,
+   "stabilized": 0
+  },
+  "episodes_with_a_fence_robustly_broken": {
+   "grasped(peg,right)": 89,
+   "in_region(socket,home)": 94,
+   "in_socket(peg)": 10,
+   "tcp_near(socket,left)": 953
+  },
+  "episodes_where_the_rewards_differ": 987,
+  "decisions_where_the_rewards_differ": 26187,
+  "left_arm_touched_the_right_arm_over_1n": 200,
+  "left_arm_touched_the_peg_over_1n": 22,
+  "pass": false
+ },
+ "all_pass": false
+}
