@@ -195,3 +195,17 @@ artifacts/press_reach_20261217/**/*.zip
 artifacts/press_reach_20261217/logs/
 artifacts/press_reach_20261217/video/*
 !artifacts/press_reach_20261217/video/README.md
+
+# SocketPress with a reaching handoff, training (2026-12-17): the protocols, frozen hashes, the runs'
+# configs and summaries, the Stage 4 records and the report. Kept local: checkpoints, replay buffers,
+# resume records (progress.json), per-episode training records and console logs, with checksums in
+# each run's summary.json; the videos, identified by video/README.md.
+!artifacts/press_reach_train_20261217/
+artifacts/press_reach_train_20261217/**/*.zip
+artifacts/press_reach_train_20261217/**/*.pkl
+artifacts/press_reach_train_20261217/**/*.tmp
+artifacts/press_reach_train_20261217/**/progress.json
+artifacts/press_reach_train_20261217/**/training_episodes.json
+artifacts/press_reach_train_20261217/**/logs/
+artifacts/press_reach_train_20261217/video/*
+!artifacts/press_reach_train_20261217/video/README.md
