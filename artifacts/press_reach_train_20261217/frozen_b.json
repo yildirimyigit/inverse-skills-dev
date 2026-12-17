@@ -1,0 +1,58 @@
+{
+  "frozen_on": "2026-12-17",
+  "option": "B",
+  "interface": {
+    "wait_offset_m": [
+      0.0,
+      -0.165,
+      0.005
+    ],
+    "near_radius_m": 0.2,
+    "step_m": [
+      0.025,
+      0.025,
+      0.01
+    ],
+    "lead_xy_m": 0.025,
+    "lead_z_m": 0.008,
+    "hold": 5,
+    "horizon_decisions": 40
+  },
+  "files": {
+    "src/inverse_skills/envs/press_reach_env.py": "cb1d6f8d3985ad8808071941defbb34aa83c274e452b4d8fc1384d02b2b1bb99",
+    "src/inverse_skills/envs/press_reach.py": "82f7a9ca52975a2d1a2a1b2cf31541a51a4715b4d83760c5d7c98d867464c0ab",
+    "src/inverse_skills/envs/press_hole_env.py": "190464e5e1431beb45988cd525031ab37b373b6b79126d34d63b0ca9db8c994f",
+    "src/inverse_skills/envs/press_executive.py": "1e16089627edf2ce2e29d982124d3410297644a49bf16cffd6fb23b704b86363",
+    "src/inverse_skills/envs/press_predicates.py": "c9750f69d326ecec991795c4d9d9b421b9a669be0558e7ca0601434054fc0d11",
+    "src/inverse_skills/envs/press_primitives.py": "37991848f7580df0b7921bc23e4a8c6248b336a4541f9efc7e2e02d0dd2c098a",
+    "src/inverse_skills/envs/press_env.py": "44f9f59bd9e1a031278320dc6413fb61d5c460da5baade737f63a828bb20a884",
+    "src/inverse_skills/envs/press_domain.py": "e9c27481443132eda5bf44085c05d71371ba6eeb16556c2f491b592fbee51629",
+    "src/inverse_skills/envs/press_skill_io.py": "3bb1a1656a2bd91253b6e8bd33050e3d825beb88f0470d309d559a14ef0bc270",
+    "src/inverse_skills/operators/hole_planner.py": "492adb4d1a48d7bc94303c07f13c0b1e0ab1d5cc1adc2d54b6f0d0468de31530",
+    "src/inverse_skills/operators/exact_hole_planner.py": "b34efd266642e6cc8e30c52d5ac2dedcc2d904bc583e21d58dfac64e45ffb5f1",
+    "src/inverse_skills/operators/restoration.py": "b06acdc50bd4d01886999ce57781803aca25efd09475c33e34f372d9dfc65b4a",
+    "src/inverse_skills/operators/literals.py": "c08990d6ea03b5164ca248b5702fb3a4e6823048b731215ee39396b59572cd31",
+    "src/inverse_skills/operators/extractor.py": "3e766740540f9bf5ef5200f437144601b1835c15858b7374fc0c58ac0a20aa77",
+    "src/inverse_skills/operators/handoff.py": "e6a4ee35d09ce55f1d9ebd6e4fd2b7c290aa724c0f08a316e746cb9f2bf00a56",
+    "scripts/press_reach_train.py": "2c9b3e9d132b099b51d9ccbf202c26035db9c7d45c8fe310d6606b8cadaf2856",
+    "scripts/press_stage3_train.py": "881af58bd2f3e141e1e301e3acf24aa7d038bde200360fa713e3218edcc07f92",
+    "scripts/press_reach_queue.py": "9125cb1acdb4d26e1a2b06a4cd2d0ff2b0f241a42529e4c34e79fabcdc4f9c04",
+    "scripts/press_reach_stage4.py": "3164ebb28056fcf836bac7add517555dacdcfa574311afd15324e900bede86ae",
+    "scripts/press_stage4_execute.py": "701f3b68046d89ec7fde7b7705554606dede34d5a14bcc09b563500793f1a4d8",
+    "scripts/press_stage0_common.py": "a50714ed23f8581808417bd4f85e87fe13b61191538c444f47c1c2f25ed2fd38",
+    "scripts/press_stage0b_common.py": "df7bbe362011af77e99b09a277a4288681d1d168de92fe8481b9319804b69ca1",
+    "tests/test_press_reach_env.py": "3a3abe4fd67aec56a99275fcaded528bbc3850058b2b774aed7fb2e83dd5376c",
+    "artifacts/press_reach_20261217/stage12/hole_spec.json": "f43187d29c4bdc07fcebbfdd07a06e834749f79201031c9330a81ba45f51cfee",
+    "artifacts/press_reach_20261217/stage12/stage1_operator.json": "3213d00b7ea52945159a70c34ab82c481774c96aa0685cdc3c68e1b4d7ecaaba",
+    "artifacts/press_reach_20261217/stage12/stage2_plan.json": "d58e211826e95ac6d2e33bf09df2cdc08b493e1498268a017d0dae09e943f000",
+    "src/inverse_skills/envs/press_reach_curriculum.py": "2864941659db1205db9ee08e11fc00aacc52732d223a5e4ff44f9380bb12b892",
+    "scripts/press_reach_train_curriculum.py": "be57dd86b19d6e21c0f70ab22f1e297cc6bdf9cd6739ef98d60eb7e6c4fdabe2",
+    "scripts/press_reach_curriculum_check.py": "117e1dd5c3212ca4e58ce20a9d425c4f9bbb42ff558098f8bc3a82ee90a1723d",
+    "tests/test_press_reach_curriculum.py": "3da5e9c5543d81871e2436896087f12b2edc9a02527ff726c9208776ed1f3c15",
+    "scripts/press_reach_learned_video.py": "c4eb966a09149e5898dd679ccf04d21f31249d5715f843e736de69eb5ddca4e2",
+    "scripts/press_reach_video.py": "802cc516a06b03496c8fcc614fba1d3446e936c946659850260e73275c63d6c5",
+    "scripts/press_stage0c_video.py": "2cb9a2200da6e83732c0870734ef0a4db87ae4b56cf7ecd2f7877f623907755b",
+    "scripts/press_reach_feasibility.py": "a8ce9cb353350c460fc0ee5dbc31ae3467450b9e26b66f9465ae9a1e316abe45",
+    "artifacts/press_reach_train_20261217/B_precheck/precheck.json": "da16ba781b4388773d22679948e0f60976b51bf4a8f12a9c28bc0f07c0237b52"
+  }
+}
