@@ -1,0 +1,85 @@
+[
+ {
+  "seed": 8000,
+  "at_rest": {
+   "stabilized": false,
+   "max_rise_mm": 147.35,
+   "max_tilt_deg": 1.48,
+   "min_step_mean_during": 0.0,
+   "pressing_robust_throughout": false,
+   "min_pressing_during": 0.0,
+   "pressing_after": 0.0,
+   "pressing_after_robust": "false",
+   "left_contact": {
+    "socket_impulse": 0.0,
+    "peg_impulse": 0.0,
+    "max_socket_force_n": 0.0,
+    "substeps": 500
+   },
+   "scores_after": {
+    "in_socket(peg)": 0.9784170616734863,
+    "above(peg,socket)": 6.061445234628593e-10,
+    "in_region(socket,home)": 1.1801448707160489e-11,
+    "grasped(peg,right)": 0.9983221186729803,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 1.588690290432737e-11
+   }
+  },
+  "waiting": {
+   "scores": {
+    "in_socket(peg)": 0.9673651700991148,
+    "above(peg,socket)": 4.477060389085352e-10,
+    "in_region(socket,home)": 0.9757935017228341,
+    "grasped(peg,right)": 0.9984295296005068,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.9985777777910287
+   },
+   "footprint_gap_mm": 21.93,
+   "nearest_link": "panda_link6",
+   "tcp_minus_press_point_mm": [
+    0.48,
+    -167.11,
+    6.28
+   ],
+   "off_waiting_point_mm": 2.51
+  },
+  "unsupported": {
+   "stabilized": false,
+   "max_rise_mm": 147.34,
+   "max_tilt_deg": 1.59,
+   "min_step_mean_during": 0.0,
+   "pressing_robust_throughout": false,
+   "min_pressing_during": 0.0,
+   "pressing_after": 0.0,
+   "pressing_after_robust": "false",
+   "left_contact": {
+    "socket_impulse": 0.0,
+    "peg_impulse": 0.0,
+    "max_socket_force_n": 0.0,
+    "substeps": 500
+   },
+   "scores_after": {
+    "in_socket(peg)": 0.9793868583794737,
+    "above(peg,socket)": 6.047295442179745e-10,
+    "in_region(socket,home)": 1.1794565324407813e-11,
+    "grasped(peg,right)": 0.9983195379643806,
+    "pressing(socket,left)": 0.0,
+    "tcp_near(socket,left)": 0.03696912399982216
+   }
+  },
+  "final": {
+   "in_socket(peg)": 0.9793066293449277,
+   "above(peg,socket)": 6.048134770786362e-10,
+   "in_region(socket,home)": 1.1784628828337418e-11,
+   "grasped(peg,right)": 0.998319523928249,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 2.909483765023424e-11
+  },
+  "goal_met": false,
+  "goal_unmet": [
+   "above(peg,socket)",
+   "in_region(socket,home)",
+   "not in_socket(peg)"
+  ]
+ }
+]

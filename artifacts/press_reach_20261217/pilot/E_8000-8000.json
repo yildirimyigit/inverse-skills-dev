@@ -1,0 +1,204 @@
+[
+ {
+  "seed": 8000,
+  "start": {
+   "in_socket(peg)": 1.2254835938696473e-05,
+   "above(peg,socket)": 0.9916698416772585,
+   "in_region(socket,home)": 0.9820076565719165,
+   "grasped(peg,right)": 0.9994249739703164,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  },
+  "after_forward": {
+   "in_socket(peg)": 0.9723282014198993,
+   "above(peg,socket)": 4.696182331898058e-10,
+   "in_region(socket,home)": 0.9806978703815286,
+   "grasped(peg,right)": 0.0,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  },
+  "slide": {
+   "steps": 47,
+   "touched": true,
+   "shift_change_mm": [
+    -0.66,
+    3.43,
+    0.0
+   ]
+  },
+  "press_forces": {
+   "step_means": [
+    29.84,
+    29.48,
+    29.61,
+    29.38,
+    29.37,
+    29.37,
+    29.41,
+    29.29
+   ],
+   "end": 29.85,
+   "sustained": {
+    "1": 29.29,
+    "2": 29.29,
+    "3": 29.29,
+    "4": 29.29
+   }
+  },
+  "steps": [
+   {
+    "action": "grasp(peg,right)",
+    "predicted": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)"
+    ],
+    "scores": {
+     "in_socket(peg)": 0.967384537801024,
+     "above(peg,socket)": 4.476149451093647e-10,
+     "in_region(socket,home)": 0.9758709205014843,
+     "grasped(peg,right)": 0.9984294663710838,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 5.551115123125783e-17
+    },
+    "shift_mm": [
+     -0.04,
+     -1.5,
+     -0.0
+    ]
+   },
+   {
+    "action": "approach(socket,left)",
+    "predicted": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "tcp_near(socket,left)"
+    ],
+    "scores": {
+     "in_socket(peg)": 0.9673651700991148,
+     "above(peg,socket)": 4.477060389085352e-10,
+     "in_region(socket,home)": 0.9757935017228341,
+     "grasped(peg,right)": 0.9984295296005068,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.9985777777910287
+    },
+    "shift_mm": [
+     -0.04,
+     -1.52,
+     -0.0
+    ]
+   },
+   {
+    "action": "press(socket,left)",
+    "predicted": [
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "in_socket(peg)",
+     "pressing(socket,left)",
+     "tcp_near(socket,left)"
+    ],
+    "scores": {
+     "in_socket(peg)": 0.9860779184773285,
+     "above(peg,socket)": 4.678834542026777e-10,
+     "in_region(socket,home)": 0.9738824665095314,
+     "grasped(peg,right)": 0.9986055577841946,
+     "pressing(socket,left)": 0.9994241963147943,
+     "tcp_near(socket,left)": 1.0
+    },
+    "shift_mm": [
+     -0.7,
+     1.91,
+     -0.0
+    ]
+   },
+   {
+    "action": "extract(peg,right)",
+    "predicted": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)",
+     "pressing(socket,left)",
+     "tcp_near(socket,left)"
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9735838781316424,
+     "in_region(socket,home)": 0.9667914511453171,
+     "grasped(peg,right)": 0.9984707908360311,
+     "pressing(socket,left)": 0.8602300861361987,
+     "tcp_near(socket,left)": 1.0
+    },
+    "shift_mm": [
+     -0.58,
+     3.14,
+     -0.0
+    ]
+   },
+   {
+    "action": "withdraw(left)",
+    "predicted": [
+     "above(peg,socket)",
+     "grasped(peg,right)",
+     "in_region(socket,home)"
+    ],
+    "scores": {
+     "in_socket(peg)": 0.0,
+     "above(peg,socket)": 0.9755429861778759,
+     "in_region(socket,home)": 0.9675201327515441,
+     "grasped(peg,right)": 0.9984707704571619,
+     "pressing(socket,left)": 0.0,
+     "tcp_near(socket,left)": 0.0
+    },
+    "shift_mm": [
+     -0.57,
+     3.03,
+     -0.0
+    ]
+   }
+  ],
+  "lift": {
+   "stabilized": true,
+   "max_rise_mm": -0.0,
+   "max_tilt_deg": 0.0,
+   "min_step_mean_during": 14.43,
+   "pressing_robust_throughout": false,
+   "min_pressing_during": 0.1526,
+   "pressing_after": 0.8602,
+   "pressing_after_robust": "true",
+   "left_contact": {
+    "socket_impulse": 20.403910853900015,
+    "peg_impulse": 0.0,
+    "max_socket_force_n": 27.680997353297784,
+    "substeps": 500
+   },
+   "scores_after": {
+    "in_socket(peg)": 0.0,
+    "above(peg,socket)": 0.9735838781316424,
+    "in_region(socket,home)": 0.9667914511453171,
+    "grasped(peg,right)": 0.9984707908360311,
+    "pressing(socket,left)": 0.8602300861361987,
+    "tcp_near(socket,left)": 1.0
+   }
+  },
+  "final": {
+   "in_socket(peg)": 0.0,
+   "above(peg,socket)": 0.9755429861778759,
+   "in_region(socket,home)": 0.9675201327515441,
+   "grasped(peg,right)": 0.9984707704571619,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  },
+  "goal_met": true,
+  "max_left_on_peg_n": 0.0,
+  "max_left_on_right_n": 0.0,
+  "forward_again": {
+   "in_socket(peg)": 0.9871353071545166,
+   "above(peg,socket)": 2.009741262298803e-10,
+   "in_region(socket,home)": 0.9644851935162599,
+   "grasped(peg,right)": 0.0,
+   "pressing(socket,left)": 0.0,
+   "tcp_near(socket,left)": 0.0
+  }
+ }
+]

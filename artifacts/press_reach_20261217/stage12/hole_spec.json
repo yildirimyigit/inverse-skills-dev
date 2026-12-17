@@ -1,0 +1,129 @@
+{
+  "hole": "HOLE[pressing(socket,left)]",
+  "target": {
+    "atom": "pressing(socket,left)",
+    "polarity": "positive"
+  },
+  "achieve": "pressing(socket,left)",
+  "object": "socket",
+  "start": [
+    "tcp_near(socket,left)"
+  ],
+  "start_absent": [],
+  "preserve": [
+    "grasped(peg,right)",
+    "in_region(socket,home)",
+    "in_socket(peg)",
+    "tcp_near(socket,left)"
+  ],
+  "preserve_absent": [],
+  "fences": [
+    {
+      "atom": "grasped(peg,right)",
+      "polarity": "positive"
+    },
+    {
+      "atom": "in_region(socket,home)",
+      "polarity": "positive"
+    },
+    {
+      "atom": "in_socket(peg)",
+      "polarity": "positive"
+    },
+    {
+      "atom": "tcp_near(socket,left)",
+      "polarity": "positive"
+    }
+  ],
+  "handoff_state": [
+    "grasped(peg,right)",
+    "in_region(socket,home)",
+    "in_socket(peg)",
+    "tcp_near(socket,left)"
+  ],
+  "handoff_conditions": {
+    "hold": [
+      "grasped(peg,right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "absent": [
+      "pressing(socket,left)"
+    ]
+  },
+  "prefix": [
+    {
+      "name": "grasp(peg,right)",
+      "pre": [
+        "in_socket(peg)"
+      ],
+      "pre_absent": [
+        "grasped(peg,right)"
+      ],
+      "add": [
+        "grasped(peg,right)"
+      ],
+      "delete": [],
+      "hole_for": null
+    },
+    {
+      "name": "approach(socket,left)",
+      "pre": [],
+      "pre_absent": [
+        "tcp_near(socket,left)"
+      ],
+      "add": [
+        "tcp_near(socket,left)"
+      ],
+      "delete": [],
+      "hole_for": null
+    }
+  ],
+  "suffix": [
+    {
+      "name": "extract(peg,right)",
+      "pre": [
+        "grasped(peg,right)",
+        "in_socket(peg)",
+        "pressing(socket,left)"
+      ],
+      "pre_absent": [],
+      "add": [
+        "above(peg,socket)"
+      ],
+      "delete": [
+        "in_socket(peg)"
+      ],
+      "hole_for": null
+    },
+    {
+      "name": "withdraw(left)",
+      "pre": [
+        "tcp_near(socket,left)"
+      ],
+      "pre_absent": [],
+      "add": [],
+      "delete": [
+        "pressing(socket,left)",
+        "tcp_near(socket,left)"
+      ],
+      "hole_for": null
+    }
+  ],
+  "plan": [
+    "grasp(peg,right)",
+    "approach(socket,left)",
+    "HOLE[pressing(socket,left)]",
+    "extract(peg,right)",
+    "withdraw(left)"
+  ],
+  "hole_index": 2,
+  "cost": [
+    1,
+    0,
+    1,
+    1,
+    5
+  ]
+}
