@@ -1,0 +1,459 @@
+{
+  "goal_positive": [
+    "above(peg,socket)",
+    "grasped(peg,right)",
+    "in_region(socket,home)"
+  ],
+  "goal_negative": [
+    "in_socket(peg)",
+    "pressing(socket,left)",
+    "tcp_near(socket,left)"
+  ],
+  "goal_equals_the_hand_written_goal": true,
+  "seeds": [
+    {
+      "seed": 9620,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9621,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9622,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9623,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9624,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9625,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9626,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9627,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9628,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    },
+    {
+      "seed": 9629,
+      "state": [
+        "in_region(socket,home)",
+        "in_socket(peg)"
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "replay_problems": []
+    }
+  ],
+  "plan": [
+    "grasp(peg,right)",
+    "approach(socket,left)",
+    "HOLE[pressing(socket,left)]",
+    "extract(peg,right)",
+    "withdraw(left)"
+  ],
+  "cost": [
+    1,
+    0,
+    1,
+    1,
+    5
+  ],
+  "ties": [],
+  "spec": {
+    "target": {
+      "atom": "pressing(socket,left)",
+      "polarity": "positive"
+    },
+    "preserve": [
+      "grasped(peg,right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "preserve_absent": [],
+    "handoff_conditions": {
+      "hold": [
+        "grasped(peg,right)",
+        "in_region(socket,home)",
+        "in_socket(peg)",
+        "tcp_near(socket,left)"
+      ],
+      "absent": [
+        "pressing(socket,left)"
+      ]
+    },
+    "handoff_state": [
+      "grasped(peg,right)",
+      "in_region(socket,home)",
+      "in_socket(peg)",
+      "tcp_near(socket,left)"
+    ],
+    "prefix": [
+      {
+        "name": "grasp(peg,right)",
+        "pre": [
+          "in_socket(peg)"
+        ],
+        "pre_absent": [
+          "grasped(peg,right)"
+        ],
+        "add": [
+          "grasped(peg,right)"
+        ],
+        "delete": [],
+        "hole_for": null
+      },
+      {
+        "name": "approach(socket,left)",
+        "pre": [],
+        "pre_absent": [
+          "tcp_near(socket,left)"
+        ],
+        "add": [
+          "tcp_near(socket,left)"
+        ],
+        "delete": [],
+        "hole_for": null
+      }
+    ],
+    "suffix": [
+      {
+        "name": "extract(peg,right)",
+        "pre": [
+          "grasped(peg,right)",
+          "in_socket(peg)",
+          "pressing(socket,left)"
+        ],
+        "pre_absent": [],
+        "add": [
+          "above(peg,socket)"
+        ],
+        "delete": [
+          "in_socket(peg)"
+        ],
+        "hole_for": null
+      },
+      {
+        "name": "withdraw(left)",
+        "pre": [
+          "tcp_near(socket,left)"
+        ],
+        "pre_absent": [],
+        "add": [],
+        "delete": [
+          "pressing(socket,left)",
+          "tcp_near(socket,left)"
+        ],
+        "hole_for": null
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "holes": [
+        "above(peg,socket)"
+      ],
+      "admissible": false,
+      "planning_cost": [
+        1,
+        0,
+        2
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "HOLE[above(peg,socket)]"
+      ],
+      "equally_cheap_plans": 1,
+      "upstream_of_each": {
+        "above(peg,socket)": [
+          "grasped(peg,right)",
+          "in_socket(peg)",
+          "not grasped(peg,right)",
+          "pressing(socket,left)"
+        ]
+      },
+      "specs": [
+        {
+          "target": {
+            "atom": "above(peg,socket)",
+            "polarity": "positive"
+          },
+          "start": [
+            "grasped(peg,right)"
+          ],
+          "start_absent": [],
+          "preserve": [
+            "grasped(peg,right)",
+            "in_region(socket,home)"
+          ],
+          "preserve_absent": [
+            "pressing(socket,left)",
+            "tcp_near(socket,left)"
+          ],
+          "handoff_conditions": {
+            "hold": [
+              "grasped(peg,right)",
+              "in_region(socket,home)",
+              "in_socket(peg)"
+            ],
+            "absent": [
+              "above(peg,socket)",
+              "pressing(socket,left)",
+              "tcp_near(socket,left)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "holes": [
+        "pressing(socket,left)"
+      ],
+      "admissible": true,
+      "planning_cost": [
+        1,
+        0,
+        5
+      ],
+      "plan": [
+        "grasp(peg,right)",
+        "approach(socket,left)",
+        "HOLE[pressing(socket,left)]",
+        "extract(peg,right)",
+        "withdraw(left)"
+      ],
+      "equally_cheap_plans": 1,
+      "upstream_of_each": {
+        "pressing(socket,left)": []
+      },
+      "specs": [
+        {
+          "target": {
+            "atom": "pressing(socket,left)",
+            "polarity": "positive"
+          },
+          "start": [
+            "tcp_near(socket,left)"
+          ],
+          "start_absent": [],
+          "preserve": [
+            "grasped(peg,right)",
+            "in_region(socket,home)",
+            "in_socket(peg)",
+            "tcp_near(socket,left)"
+          ],
+          "preserve_absent": [],
+          "handoff_conditions": {
+            "hold": [
+              "grasped(peg,right)",
+              "in_region(socket,home)",
+              "in_socket(peg)",
+              "tcp_near(socket,left)"
+            ],
+            "absent": [
+              "pressing(socket,left)"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "without_upstream_preference": {
+    "holes": [
+      "above(peg,socket)"
+    ],
+    "admissible": false,
+    "planning_cost": [
+      1,
+      0,
+      2
+    ],
+    "plan": [
+      "grasp(peg,right)",
+      "HOLE[above(peg,socket)]"
+    ],
+    "equally_cheap_plans": 1,
+    "upstream_of_each": {
+      "above(peg,socket)": [
+        "grasped(peg,right)",
+        "in_socket(peg)",
+        "not grasped(peg,right)",
+        "pressing(socket,left)"
+      ]
+    },
+    "specs": [
+      {
+        "target": {
+          "atom": "above(peg,socket)",
+          "polarity": "positive"
+        },
+        "start": [
+          "grasped(peg,right)"
+        ],
+        "start_absent": [],
+        "preserve": [
+          "grasped(peg,right)",
+          "in_region(socket,home)"
+        ],
+        "preserve_absent": [
+          "pressing(socket,left)",
+          "tcp_near(socket,left)"
+        ],
+        "handoff_conditions": {
+          "hold": [
+            "grasped(peg,right)",
+            "in_region(socket,home)",
+            "in_socket(peg)"
+          ],
+          "absent": [
+            "above(peg,socket)",
+            "pressing(socket,left)",
+            "tcp_near(socket,left)"
+          ]
+        }
+      }
+    ]
+  },
+  "cheaper_above_hole_refused": true,
+  "library_only": null,
+  "with_scripted_press": [
+    "grasp(peg,right)",
+    "approach(socket,left)",
+    "press(socket,left)",
+    "extract(peg,right)",
+    "withdraw(left)"
+  ],
+  "positive_only_goal": [
+    "grasp(peg,right)",
+    "approach(socket,left)",
+    "HOLE[pressing(socket,left)]",
+    "extract(peg,right)"
+  ],
+  "gates": {
+    "same_plan_on_every_scene_and_it_replays": true,
+    "plan_is_the_intended_plan": true,
+    "target_fences_handoff_are_the_intended_ones": true,
+    "spec_equals_the_hand_written_goal's_spec": true,
+    "library_alone_has_no_plan": true,
+    "spec_symbols_equal_socketpress's": true
+  },
+  "passed": true
+}
