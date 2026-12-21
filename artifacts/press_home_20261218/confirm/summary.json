@@ -1,0 +1,902 @@
+{
+ "episodes": 1450,
+ "scenes": 50,
+ "controller": "reference",
+ "checkpoints": {
+  "with_fences_seed0_1797535165": {
+   "checkpoint": "ckpt_225000",
+   "sha256": "7dd1bb257c4016f9d4702826b68b03acb0f82c67a8c96df4b83cbae04d0c002c"
+  },
+  "with_fences_seed1_1797535165": {
+   "checkpoint": "ckpt_850000",
+   "sha256": "c192e889aeb9fae07c0d7bc0f58d8f2becf63d9b51a0402fdaef52399e3e0943"
+  },
+  "with_fences_seed2_1797535165": {
+   "checkpoint": "ckpt_600000",
+   "sha256": "885160842a222e0d19fea6d6a6d18bdc41c93a61c480fcbb1ed3f8d7d564e6a9"
+  },
+  "with_fences_seed3_1797535165": {
+   "checkpoint": "ckpt_225000",
+   "sha256": "07502737631f3b88a758f6ea4ac4853830341f3658627b8e75d42f128c6fff6c"
+  },
+  "fence_free_seed0_1797576298": {
+   "checkpoint": "ckpt_25000",
+   "sha256": "54f7573758d2c7ddf62d3cdd1f01da441e4dfc8dffb334d303d80715514f12f0"
+  },
+  "fence_free_seed1_1797605544": {
+   "checkpoint": "ckpt_25000",
+   "sha256": "399c364e5e808962c803aa1694fe9f1f810bd25dd19a8c32cf6668ba3aaa1644"
+  },
+  "fence_free_seed2_1797634124": {
+   "checkpoint": "ckpt_25000",
+   "sha256": "bbb88004cf68ea93e7ea0906e60243c4b4731b6b3ca84736c559f76ebd4de40e"
+  },
+  "fence_free_seed3_1797663607": {
+   "checkpoint": "ckpt_25000",
+   "sha256": "d61aa0032c5794137f6ad50bc46e75c195be8007b22916c695b43448928312ce"
+  }
+ },
+ "minutes_per_shard": [
+  26.5,
+  26.8,
+  24.5,
+  24.0
+ ],
+ "read_points": 2900,
+ "read_points_not_robust": [],
+ "phases": {
+  "scripted": {
+   "episodes": 849,
+   "extract_median": 1.2156644273811752,
+   "extract_max": 2.2832838194144864,
+   "withdraw_median": 0.10767079455451165,
+   "withdraw_max": 0.25700000000000145
+  },
+  "main": {
+   "episodes": 187,
+   "extract_median": 1.358023563860363,
+   "extract_max": 2.6655974939964207,
+   "withdraw_median": 0.11045361017187248,
+   "withdraw_max": 0.3100064515457703
+  },
+  "fence-free": {
+   "episodes": 51,
+   "extract_median": 1.9397579745937386,
+   "extract_max": 4.828348061190283,
+   "withdraw_median": 0.13245754036671495,
+   "withdraw_max": 0.3508917211904563
+  }
+ },
+ "groups": {
+  "scripted": {
+   "original": {
+    "episodes": 1050,
+    "contract_held": 849,
+    "complete_goal": 849,
+    "stabilized": 849,
+    "forward_again": 710,
+    "physically_restored": 710,
+    "restored": 710,
+    "held_restored": 710,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 710,
+     "forward again failed": 139,
+     "not extracted": 201
+    },
+    "held_but_not_restored": {
+     "episodes": 139,
+     "handoff_shift_mm": [
+      8.44,
+      11.5
+     ],
+     "end_shift_mm": [
+      9.57,
+      12.86
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    }
+   },
+   "tight": {
+    "episodes": 1050,
+    "contract_held": 554,
+    "complete_goal": 494,
+    "stabilized": 849,
+    "forward_again": 710,
+    "physically_restored": 710,
+    "restored": 494,
+    "held_restored": 494,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 494,
+     "G unmet, physically restored": 216,
+     "forward again failed": 139,
+     "not extracted": 201
+    },
+    "held_but_not_restored": {
+     "episodes": 60,
+     "handoff_shift_mm": [
+      3.78,
+      5.54
+     ],
+     "end_shift_mm": [
+      5.56,
+      6.71
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 216,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      3.78,
+      9.47
+     ],
+     "end_shift_mm": [
+      5.56,
+      10.84
+     ]
+    }
+   }
+  },
+  "scripted, no drag": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 50,
+    "complete_goal": 50,
+    "stabilized": 50,
+    "forward_again": 50,
+    "physically_restored": 50,
+    "restored": 50,
+    "held_restored": 50,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 50
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 50,
+    "complete_goal": 50,
+    "stabilized": 50,
+    "forward_again": 50,
+    "physically_restored": 50,
+    "restored": 50,
+    "held_restored": 50,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 50
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    }
+   }
+  },
+  "with_fences_seed0_1797535165": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 49,
+    "complete_goal": 49,
+    "stabilized": 49,
+    "forward_again": 49,
+    "physically_restored": 49,
+    "restored": 49,
+    "held_restored": 49,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 49,
+     "not extracted": 1
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": true,
+     "stabilized_at_least_40": true
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 49,
+    "complete_goal": 47,
+    "stabilized": 49,
+    "forward_again": 49,
+    "physically_restored": 49,
+    "restored": 47,
+    "held_restored": 47,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 47,
+     "not extracted": 1,
+     "G unmet, physically restored": 2
+    },
+    "held_but_not_restored": {
+     "episodes": 2,
+     "handoff_shift_mm": [
+      4.54,
+      5.05
+     ],
+     "end_shift_mm": [
+      5.85,
+      6.23
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 2,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      4.54,
+      5.05
+     ],
+     "end_shift_mm": [
+      5.85,
+      6.23
+     ]
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": true,
+     "stabilized_at_least_40": true
+    }
+   }
+  },
+  "with_fences_seed1_1797535165": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 42,
+    "complete_goal": 42,
+    "stabilized": 40,
+    "forward_again": 40,
+    "physically_restored": 40,
+    "restored": 40,
+    "held_restored": 40,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not stabilized": 10,
+     "restored": 40
+    },
+    "held_but_not_restored": {
+     "episodes": 2,
+     "handoff_shift_mm": [
+      11.96,
+      13.02
+     ],
+     "end_shift_mm": [
+      11.62,
+      12.7
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": true,
+     "stabilized_at_least_40": true
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 0,
+    "complete_goal": 0,
+    "stabilized": 40,
+    "forward_again": 40,
+    "physically_restored": 40,
+    "restored": 0,
+    "held_restored": 0,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not stabilized": 10,
+     "G unmet, physically restored": 40
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 40,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      5.7,
+      11.69
+     ],
+     "end_shift_mm": [
+      6.0,
+      11.93
+     ]
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": false,
+     "stabilized_at_least_40": true
+    }
+   }
+  },
+  "with_fences_seed2_1797535165": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 48,
+    "complete_goal": 48,
+    "stabilized": 48,
+    "forward_again": 48,
+    "physically_restored": 48,
+    "restored": 48,
+    "held_restored": 48,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 48,
+     "not extracted": 2
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": true,
+     "stabilized_at_least_40": true
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 39,
+    "complete_goal": 36,
+    "stabilized": 48,
+    "forward_again": 48,
+    "physically_restored": 48,
+    "restored": 36,
+    "held_restored": 36,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 36,
+     "G unmet, physically restored": 12,
+     "not extracted": 2
+    },
+    "held_but_not_restored": {
+     "episodes": 3,
+     "handoff_shift_mm": [
+      4.37,
+      5.34
+     ],
+     "end_shift_mm": [
+      5.67,
+      6.62
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 12,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      4.37,
+      8.66
+     ],
+     "end_shift_mm": [
+      5.67,
+      10.13
+     ]
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": false,
+     "stabilized_at_least_40": true
+    }
+   }
+  },
+  "with_fences_seed3_1797535165": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 40,
+    "complete_goal": 40,
+    "stabilized": 35,
+    "forward_again": 34,
+    "physically_restored": 33,
+    "restored": 33,
+    "held_restored": 33,
+    "rejected_restored": 0,
+    "outcomes": {
+     "restored": 33,
+     "not stabilized": 5,
+     "not extracted": 10,
+     "forward again failed": 2
+    },
+    "held_but_not_restored": {
+     "episodes": 7,
+     "handoff_shift_mm": [
+      8.9,
+      12.57
+     ],
+     "end_shift_mm": [
+      10.02,
+      12.59
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 0,
+     "unmet": [],
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": true,
+     "stabilized_at_least_40": false
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 0,
+    "complete_goal": 0,
+    "stabilized": 35,
+    "forward_again": 34,
+    "physically_restored": 33,
+    "restored": 0,
+    "held_restored": 0,
+    "rejected_restored": 0,
+    "outcomes": {
+     "G unmet, physically restored": 33,
+     "not stabilized": 5,
+     "not extracted": 10,
+     "forward again failed": 2
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 33,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      5.84,
+      12.48
+     ],
+     "end_shift_mm": [
+      6.44,
+      12.34
+     ]
+    },
+    "stage4_marks": {
+     "complete_goal_at_least_40": false,
+     "stabilized_at_least_40": false
+    }
+   }
+  },
+  "fence_free_seed0_1797576298": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 3,
+    "complete_goal": 3,
+    "stabilized": 5,
+    "forward_again": 4,
+    "physically_restored": 4,
+    "restored": 3,
+    "held_restored": 3,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 45,
+     "restored": 3,
+     "G unmet, physically restored": 1,
+     "forward again failed": 1
+    },
+    "held_but_not_restored": {
+     "episodes": 0,
+     "handoff_shift_mm": null,
+     "end_shift_mm": null
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 1,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      24.21,
+      24.21
+     ],
+     "end_shift_mm": [
+      26.25,
+      26.25
+     ]
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 1,
+    "complete_goal": 0,
+    "stabilized": 5,
+    "forward_again": 4,
+    "physically_restored": 4,
+    "restored": 0,
+    "held_restored": 0,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 45,
+     "G unmet, physically restored": 4,
+     "forward again failed": 1
+    },
+    "held_but_not_restored": {
+     "episodes": 1,
+     "handoff_shift_mm": [
+      4.8,
+      4.8
+     ],
+     "end_shift_mm": [
+      6.31,
+      6.31
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 4,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      4.8,
+      24.21
+     ],
+     "end_shift_mm": [
+      6.31,
+      26.25
+     ]
+    }
+   }
+  },
+  "fence_free_seed1_1797605544": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 3,
+    "complete_goal": 3,
+    "stabilized": 4,
+    "forward_again": 6,
+    "physically_restored": 3,
+    "restored": 1,
+    "held_restored": 1,
+    "rejected_restored": 0,
+    "outcomes": {
+     "forward again failed": 1,
+     "not extracted": 43,
+     "not stabilized": 3,
+     "G unmet, physically restored": 2,
+     "restored": 1
+    },
+    "held_but_not_restored": {
+     "episodes": 2,
+     "handoff_shift_mm": [
+      3.04,
+      9.26
+     ],
+     "end_shift_mm": [
+      4.13,
+      10.94
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 2,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      25.07,
+      26.95
+     ],
+     "end_shift_mm": [
+      27.01,
+      28.36
+     ]
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 1,
+    "complete_goal": 1,
+    "stabilized": 4,
+    "forward_again": 6,
+    "physically_restored": 3,
+    "restored": 0,
+    "held_restored": 0,
+    "rejected_restored": 0,
+    "outcomes": {
+     "forward again failed": 1,
+     "not extracted": 43,
+     "not stabilized": 3,
+     "G unmet, physically restored": 3
+    },
+    "held_but_not_restored": {
+     "episodes": 1,
+     "handoff_shift_mm": [
+      3.04,
+      3.04
+     ],
+     "end_shift_mm": [
+      4.13,
+      4.13
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 3,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      6.11,
+      26.95
+     ],
+     "end_shift_mm": [
+      7.4,
+      28.36
+     ]
+    }
+   }
+  },
+  "fence_free_seed2_1797634124": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 8,
+    "complete_goal": 8,
+    "stabilized": 11,
+    "forward_again": 11,
+    "physically_restored": 8,
+    "restored": 4,
+    "held_restored": 4,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 35,
+     "G unmet, physically restored": 4,
+     "restored": 4,
+     "not stabilized": 4,
+     "forward again failed": 3
+    },
+    "held_but_not_restored": {
+     "episodes": 4,
+     "handoff_shift_mm": [
+      3.21,
+      9.28
+     ],
+     "end_shift_mm": [
+      3.48,
+      10.69
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 4,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      18.82,
+      27.72
+     ],
+     "end_shift_mm": [
+      20.44,
+      29.48
+     ]
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 4,
+    "complete_goal": 1,
+    "stabilized": 11,
+    "forward_again": 11,
+    "physically_restored": 8,
+    "restored": 0,
+    "held_restored": 0,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 35,
+     "G unmet, physically restored": 8,
+     "not stabilized": 4,
+     "forward again failed": 3
+    },
+    "held_but_not_restored": {
+     "episodes": 4,
+     "handoff_shift_mm": [
+      3.21,
+      5.16
+     ],
+     "end_shift_mm": [
+      3.48,
+      7.18
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 8,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      4.32,
+      27.72
+     ],
+     "end_shift_mm": [
+      5.94,
+      29.48
+     ]
+    }
+   }
+  },
+  "fence_free_seed3_1797663607": {
+   "original": {
+    "episodes": 50,
+    "contract_held": 21,
+    "complete_goal": 19,
+    "stabilized": 18,
+    "forward_again": 15,
+    "physically_restored": 12,
+    "restored": 11,
+    "held_restored": 11,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 26,
+     "forward again failed": 6,
+     "restored": 11,
+     "not stabilized": 6,
+     "G unmet, physically restored": 1
+    },
+    "held_but_not_restored": {
+     "episodes": 10,
+     "handoff_shift_mm": [
+      3.86,
+      12.89
+     ],
+     "end_shift_mm": [
+      3.63,
+      15.13
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 1,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      19.23,
+      19.23
+     ],
+     "end_shift_mm": [
+      20.41,
+      20.41
+     ]
+    }
+   },
+   "tight": {
+    "episodes": 50,
+    "contract_held": 5,
+    "complete_goal": 2,
+    "stabilized": 18,
+    "forward_again": 15,
+    "physically_restored": 12,
+    "restored": 1,
+    "held_restored": 1,
+    "rejected_restored": 0,
+    "outcomes": {
+     "not extracted": 26,
+     "forward again failed": 6,
+     "restored": 1,
+     "not stabilized": 6,
+     "G unmet, physically restored": 11
+    },
+    "held_but_not_restored": {
+     "episodes": 4,
+     "handoff_shift_mm": [
+      3.86,
+      5.49
+     ],
+     "end_shift_mm": [
+      3.63,
+      7.69
+     ]
+    },
+    "g_unmet_physically_restored": {
+     "episodes": 11,
+     "unmet": [
+      "in_region(socket,home)"
+     ],
+     "handoff_shift_mm": [
+      4.54,
+      19.23
+     ],
+     "end_shift_mm": [
+      5.93,
+      20.41
+     ]
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "original": {
+   "scripted": {
+    "held": 849,
+    "physically_restored": 710,
+    "restored": 710,
+    "assessable": true,
+    "sound": false,
+    "coherent": false
+   },
+   "learned": {
+    "held": 179,
+    "physically_restored": 170,
+    "restored": 170,
+    "assessable": true,
+    "sound": false,
+    "coherent": false
+   },
+   "reference": {
+    "held_and_restored": 50,
+    "of": 50,
+    "ok": true
+   },
+   "sufficient": false
+  },
+  "tight": {
+   "scripted": {
+    "held": 554,
+    "physically_restored": 554,
+    "restored": 494,
+    "assessable": true,
+    "sound": true,
+    "coherent": false
+   },
+   "learned": {
+    "held": 88,
+    "physically_restored": 88,
+    "restored": 83,
+    "assessable": true,
+    "sound": true,
+    "coherent": false
+   },
+   "reference": {
+    "held_and_restored": 50,
+    "of": 50,
+    "ok": true
+   },
+   "sufficient": false
+  }
+ }
+}
